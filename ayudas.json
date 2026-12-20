@@ -1,5 +1,50 @@
 [
  {
+  "id": "950115",
+  "plazo_pendiente": false,
+  "categoria": "Consumo local",
+  "organismo": "ORIHUELA",
+  "publicada": "2026-12-19",
+  "presupuesto": 1236833,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950115",
+  "sigue_siendo_relevante": true,
+  "titulo": "Bono Consumo Orihuela 2026: 50% de ayuda en compras",
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Personas físicas que compran en el comercio de proximidad de Orihuela. Hay un día previo de venta presencial reservado al bono sénior, para mayores de 65 años o personas con brecha digital.",
+  "cuantia": "El Ayuntamiento paga el 50 % del valor del bono. Cada persona puede comprar hasta 200 € nominales de bonos, pagando la mitad, con una ayuda máxima de 100 €. Valores de bono: 10, 20, 50 y 200 €.",
+  "requisitos": [
+   "Ser persona física que no desarrolla actividad económica",
+   "Comprar los bonos dentro de la campaña (máximo dos semanas en diciembre de 2026)",
+   "Pagar la mitad del valor nominal del bono",
+   "Gastar los bonos en comercios de Orihuela adheridos al programa",
+   "Bono sénior: ser mayor de 65 años y/o tener brecha digital (venta presencial previa)"
+  ],
+  "plazo_texto": "La compra de bonos empieza el día siguiente a la publicación del extracto en el BOP de Alicante. La campaña dura como máximo dos semanas y termina a más tardar el 31 de diciembre de 2026. Según bases, el calendario exacto de venta.",
+  "plazo_fin": "2026-12-31",
+  "como_solicitar": "A través de los medios habilitados por el Ayuntamiento, gestionados por la Cámara de Comercio de Alicante; consultar las bases y el calendario de venta en la sede electrónica de Orihuela.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Alicante",
+   "municipio": "Orihuela"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null
+  },
+  "confianza": "media"
+ },
+ {
   "id": "950068",
   "plazo_pendiente": true,
   "categoria": "Educación y becas",
@@ -944,6 +989,52 @@
    "requiere_autonomo": null,
    "meses_empadronamiento": null,
    "limite_ingresos": "Ingresos mensuales iguales o inferiores al doble del IPREM vigente, sin pagas extraordinarias"
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "950098",
+  "plazo_pendiente": true,
+  "categoria": "Familia y natalidad",
+  "organismo": "CASINOS",
+  "publicada": "2026-12-18",
+  "presupuesto": 12900,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950098",
+  "sigue_siendo_relevante": true,
+  "titulo": "Cheque Bebé por nacimiento, adopción o acogida en Casinos",
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Madres, padres, adoptantes o familias acogedoras de un menor nacido, adoptado o acogido (más de 6 meses) entre el 1 de marzo de 2025 y el último día de febrero de 2026, empadronados en Casinos.",
+  "cuantia": "Hasta 700 € por menor. Se gasta en comercios de Casinos adheridos y se justifica con facturas o tickets.",
+  "requisitos": [
+   "Nacimiento, adopción o acogimiento entre el 1 de marzo de 2025 y el último día de febrero de 2026",
+   "El menor debe estar empadronado en Casinos y vivir con quien solicita",
+   "Quien solicita debe llevar al menos 24 meses empadronado en Casinos",
+   "Solo una solicitud por unidad familiar; en custodia compartida, un progenitor renuncia a favor del otro",
+   "Estar al corriente con Hacienda, la Seguridad Social y el Ayuntamiento",
+   "No estar privado de la patria potestad ni condenado por violencia de género"
+  ],
+  "plazo_texto": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia. Las ayudas se dan por orden de solicitud hasta agotar el crédito (12.900 €).",
+  "plazo_fin": null,
+  "como_solicitar": "Con el impreso normalizado (Anexo 1) y la documentación, en el Ayuntamiento de Casinos (presencial o por sede electrónica).",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Valencia",
+   "municipio": "Casinos"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": true,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": 24,
+   "limite_ingresos": null
   },
   "confianza": "alta"
  },
