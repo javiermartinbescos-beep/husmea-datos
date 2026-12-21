@@ -1,0 +1,1041 @@
+{
+ "fecha": "2026-12-21",
+ "boletines": [
+  {
+   "clave": "bocm",
+   "nombre": "BOCM Madrid",
+   "comunidad": "Madrid",
+   "provincia": "Madrid",
+   "web": "https://www.bocm.es/rss",
+   "feeds": [
+    {
+     "url": "https://www.bocm.es/boletines.rss",
+     "items": 20,
+     "empleo": 0,
+     "ejemplos_empleo": [],
+     "ejemplos": [
+      "BOCM - Nº 305",
+      "BOCM - Nº 304",
+      "BOCM - Nº 303"
+     ],
+     "raiz": "rss"
+    },
+    {
+     "url": "https://www.bocm.es/ultimo-boletin.xml",
+     "items": 72,
+     "empleo": 34,
+     "ejemplos_empleo": [
+      "Orden Nº 1 / Boletín Nº 305 año 2026 — Convocatoria proceso selectivo – Orden 2753/2026, de 2 de diciembre, de la Consejería de Economía, Hacienda y Empleo, po",
+      "Orden Nº 2 / Boletín Nº 305 año 2026 — Puesto libre designación – Orden de 11 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que ",
+      "Orden Nº 3 / Boletín Nº 305 año 2026 — Aspirantes proceso selectivo – Resolución de 10 de diciembre de 2026, de la Dirección General de Función Pública, por la",
+      "Orden Nº 4 / Boletín Nº 305 año 2026 — Aspirantes proceso selectivo – Resolución de 10 de diciembre de 2026, de la Dirección General de Función Pública, por la"
+     ],
+     "ejemplos": [
+      "Orden Nº 1 / Boletín Nº 305 año 2026",
+      "Orden Nº 2 / Boletín Nº 305 año 2026",
+      "Orden Nº 3 / Boletín Nº 305 año 2026"
+     ],
+     "raiz": "rss"
+    },
+    {
+     "url": "https://www.bocm.es/sumarios.rss",
+     "items": 20,
+     "empleo": 0,
+     "ejemplos_empleo": [],
+     "ejemplos": [
+      "Boletín Nº 305 del 21 Diciembre 2026",
+      "Boletín Nº 304 del 19 Diciembre 2026",
+      "Boletín Nº 303 del 18 Diciembre 2026"
+     ],
+     "raiz": "rss"
+    },
+    {
+     "url": "https://www.bocm.es/rss",
+     "error": "ParseError: mismatched tag: line 54, column 8"
+    }
+   ],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://www.bocm.es/rss",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bopa",
+   "nombre": "BOPA Asturias",
+   "comunidad": "Asturias",
+   "provincia": "Asturias",
+   "web": "https://miprincipado.asturias.es/bopa",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "clave": "boc-cantabria",
+   "nombre": "BOC Cantabria",
+   "comunidad": "Cantabria",
+   "provincia": "Cantabria",
+   "web": "https://boc.cantabria.es/boces/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "clave": "bor",
+   "nombre": "BOR La Rioja",
+   "comunidad": "La Rioja",
+   "provincia": "La Rioja",
+   "web": "https://web.larioja.org/bor-portada",
+   "feeds": [],
+   "enlaces_empleo": [
+    {
+     "texto": "Empleo y formación",
+     "url": "https://www.larioja.org/empleo-formacion/"
+    },
+    {
+     "texto": "Relaciones Laborales y Salud Laboral",
+     "url": "https://www.larioja.org/relaciones-laborales/"
+    },
+    {
+     "texto": "Presupuestos",
+     "url": "https://web.larioja.org/presupuestos"
+    },
+    {
+     "texto": "Oposiciones",
+     "url": "https://www.larioja.org/empleo-publico/es/oposiciones-rioja/oposiciones"
+    },
+    {
+     "texto": "Bolsa de empleo",
+     "url": "https://www.larioja.org/empleo-publico/es/bolsas-empleo-temporal/bolsas-empleo"
+    },
+    {
+     "texto": "Selección de Gerente de la Sociedad de Cuidados Integrales S.A.U.",
+     "url": "https://www.qualisconsultores.es/oferta-publica-de-empleo-procesos-en-curso"
+    }
+   ],
+   "error": null,
+   "web_final": "https://web.larioja.org/bor-portada",
+   "estado": 200,
+   "enlaces_empleo_total": 11
+  },
+  {
+   "clave": "borm",
+   "nombre": "BORM Murcia",
+   "comunidad": "Murcia",
+   "provincia": "Murcia",
+   "web": "https://www.borm.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://www.borm.es/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bon",
+   "nombre": "BON Navarra",
+   "comunidad": "Navarra",
+   "provincia": "Navarra",
+   "web": "https://bon.navarra.es/es/",
+   "feeds": [],
+   "enlaces_empleo": [
+    {
+     "texto": "RECURSO DE ALZADA frente a los resultados definitivos de la fase de concurso de la convocatoria para la provisión, mediante concurso-oposici",
+     "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/255/0"
+    },
+    {
+     "texto": "RESOLUCIÓN 496E/2026, de 27 de noviembre, del director general de Fomento Empresarial e Infraestructuras, por la que se aprueba la convocato",
+     "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/255/1"
+    },
+    {
+     "texto": "RESOLUCIÓN 2951/2026, de 1 de diciembre de 2026, del vicerrector de Investigación de la Universidad Pública de Navarra, por la que se aprueb",
+     "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/255/5"
+    },
+    {
+     "texto": "Oferta pública de empleo para 2026",
+     "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/255/6"
+    },
+    {
+     "texto": "Aprobación inicial del presupuesto de 2027",
+     "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/255/7"
+    },
+    {
+     "texto": "Aprobación definitiva del presupuesto de 2026",
+     "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/255/8"
+    }
+   ],
+   "error": null,
+   "web_final": "https://bon.navarra.es/es/",
+   "estado": 200,
+   "enlaces_empleo_total": 34
+  },
+  {
+   "clave": "boib",
+   "nombre": "BOIB Baleares",
+   "comunidad": "Illes Balears",
+   "provincia": "Illes Balears",
+   "web": "https://www.caib.es/eboibfront/es",
+   "feeds": [
+    {
+     "url": "https://www.caib.es/eboibfront/es",
+     "error": "ParseError: undefined entity: line 18, column 4"
+    }
+   ],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://www.caib.es/eboibfront/es",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bocce",
+   "nombre": "BOCCE Ceuta",
+   "comunidad": "Ceuta",
+   "provincia": "Ceuta",
+   "web": "https://www.ceuta.es/ceuta/bocce",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "clave": "bome",
+   "nombre": "BOME Melilla",
+   "comunidad": "Melilla",
+   "provincia": "Melilla",
+   "web": "https://bomemelilla.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://bomemelilla.es/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "boja",
+   "nombre": "BOJA Andalucía",
+   "comunidad": "Andalucía",
+   "provincia": "",
+   "web": "https://juntadeandalucia.es/informacion/fuentesweb.html",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "TimeoutError: The read operation timed out"
+  },
+  {
+   "clave": "dogv",
+   "nombre": "DOGV Comunitat Valenciana",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "",
+   "web": "https://dogv.gva.es/es/",
+   "feeds": [],
+   "enlaces_empleo": [
+    {
+     "texto": "Plataforma de Contratación de la Generalitat",
+     "url": "https://www.contratacion.gva.es/WebContrataP/filtro.jsp?language=C&MODO=P"
+    }
+   ],
+   "error": null,
+   "web_final": "https://dogv.gva.es/es/inici/",
+   "estado": 200,
+   "enlaces_empleo_total": 1
+  },
+  {
+   "clave": "bopv",
+   "nombre": "BOPV País Vasco",
+   "comunidad": "País Vasco",
+   "provincia": "",
+   "web": "https://www.euskadi.eus/bopv2/datos/Ultimo.shtml",
+   "feeds": [
+    {
+     "url": "https://www.euskadi.eus/bopv2/datos/Ultimo.xml",
+     "items": 30,
+     "empleo": 23,
+     "ejemplos_empleo": [
+      "RESOLUCIÓN 5112/2026, de 17 de noviembre, del director gerente de la Organización Sanitaria Integrada Araba, por la que se nombra temporalme",
+      "RESOLUCIÓN 1929/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las re",
+      "RESOLUCIÓN 1930/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las re",
+      "RESOLUCIÓN 1931/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las re"
+     ],
+     "ejemplos": [
+      "RESOLUCIÓN 916/2026, de 9 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Goierri-Alto Urola, por la que se declara el cese del supervisor del Servicio de Reanimación en la Organización Sanitaria Integrada Goierri-Alto Urola de Osakidetza-Servicio vasco de salud.",
+      "RESOLUCIÓN 5112/2026, de 17 de noviembre, del director gerente de la Organización Sanitaria Integrada Araba, por la que se nombra temporalmente, por un plazo de cuatro años prorrogables, jefa de Sección Sanitaria de Neurología en la Organización Sanitaria Integrada Araba de Osakidetza-Servicio vasco de salud.",
+      "RESOLUCIÓN 631/2026, de 23 de noviembre, del director gerente de Emergencias por la que se nombra, mediante libre designación, supervisora de Coordinación en Emergencias de Osakidetza-Servicio vasco de salud."
+     ],
+     "raiz": "rss"
+    }
+   ],
+   "enlaces_empleo": [
+    {
+     "texto": "RESOLUCIÓN 5112/2026, de 17 de noviembre, del director gerente de la Organización Sanitaria Integrada Araba, por la que se nombra temporalme",
+     "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605391a.shtml"
+    },
+    {
+     "texto": "RESOLUCIÓN 1929/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las re",
+     "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605393a.shtml"
+    },
+    {
+     "texto": "RESOLUCIÓN 1930/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las re",
+     "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605394a.shtml"
+    },
+    {
+     "texto": "RESOLUCIÓN 1931/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las re",
+     "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605395a.shtml"
+    },
+    {
+     "texto": "RESOLUCIÓN 1932/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las re",
+     "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605396a.shtml"
+    },
+    {
+     "texto": "RESOLUCIÓN 1933/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las re",
+     "url": "https://www.euskadi.eus/bopv2/datos/2026/12/2605397a.shtml"
+    }
+   ],
+   "error": null,
+   "web_final": "https://www.euskadi.eus/bopv2/datos/Ultimo.shtml",
+   "estado": 200,
+   "enlaces_empleo_total": 27
+  },
+  {
+   "clave": "boa",
+   "nombre": "BOA Aragón",
+   "comunidad": "Aragón",
+   "provincia": "",
+   "web": "https://www.boa.aragon.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://www.boa.aragon.es/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "docm",
+   "nombre": "DOCM Castilla-La Mancha",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "",
+   "web": "https://docm.jccm.es/docm/",
+   "feeds": [],
+   "enlaces_empleo": [
+    {
+     "texto": "Empleo público",
+     "url": "https://empleopublico.castillalamancha.es/"
+    },
+    {
+     "texto": "Relación de Puestos de Trabajo. Resolución de 14/12/2026",
+     "url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/21/pdf/2026_9008.pdf&tipo=rutaDocm"
+    },
+    {
+     "texto": "Relación de Puestos de Trabajo. Resolución de 14/12/2026",
+     "url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/21/pdf/2026_9007.pdf&tipo=rutaDocm"
+    },
+    {
+     "texto": "Relación de Puestos de Trabajo. Resolución de 14/12/2026",
+     "url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/21/pdf/2026_9005.pdf&tipo=rutaDocm"
+    },
+    {
+     "texto": "Relación de Puestos de Trabajo. Resolución de 14/12/2026",
+     "url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/21/pdf/2026_9003.pdf&tipo=rutaDocm"
+    },
+    {
+     "texto": "Relación de Puestos de Trabajo. Resolución de 14/12/2026",
+     "url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/12/21/pdf/2026_9002.pdf&tipo=rutaDocm"
+    }
+   ],
+   "error": null,
+   "web_final": "https://docm.jccm.es/docm/",
+   "estado": 200,
+   "enlaces_empleo_total": 15
+  },
+  {
+   "clave": "bop-almeria",
+   "nombre": "BOP Almería",
+   "comunidad": "Andalucía",
+   "provincia": "Almería",
+   "web": "https://www.dipalme.org/Servicios/cmsdipro/index.nsf/bop.xsp",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://www.dipalme.org/Servicios/cmsdipro/index.nsf/bop.xsp",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-cadiz",
+   "nombre": "BOP Cádiz",
+   "comunidad": "Andalucía",
+   "provincia": "Cádiz",
+   "web": "https://www.bopcadiz.es/",
+   "feeds": [],
+   "enlaces_empleo": [
+    {
+     "texto": "447.976.- Área de Función Pública y Recursos Humanos. Relación provisional de personas admitidas al concurso convocado para la provisión, co",
+     "url": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2026/12_diciembre/BOP243_21-12-26.pdf#page=0"
+    },
+    {
+     "texto": "447.988.- Área de Función Pública y Recursos Humanos. Relación provisional de personas admitidas al concurso convocado para la provisión, co",
+     "url": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2026/12_diciembre/BOP243_21-12-26.pdf#page=1"
+    },
+    {
+     "texto": "439.453.- Ayuntamiento de Zahara de la Sierra. Aprobación definitiva del presupuesto general para 2027.",
+     "url": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2026/12_diciembre/BOP243_21-12-26.pdf#page=3"
+    },
+    {
+     "texto": "440.395.- Ayuntamiento de Espera. Convocatoria para la provisión, como personal laboral, mediante el sistema de acceso por promoción interna",
+     "url": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2026/12_diciembre/BOP243_21-12-26.pdf#page=5"
+    },
+    {
+     "texto": "440.397.- Ayuntamiento de Espera. Convocatoria para la provisión, como personal laboral, mediante el sistema de acceso por promoción interna",
+     "url": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2026/12_diciembre/BOP243_21-12-26.pdf#page=6"
+    },
+    {
+     "texto": "440.398.- Ayuntamiento de Espera. Convocatoria la provisión, como personal laboral, mediante el sistema de selección por oposición libre, de",
+     "url": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2026/12_diciembre/BOP243_21-12-26.pdf#page=8"
+    }
+   ],
+   "error": null,
+   "web_final": "https://www.bopcadiz.es/",
+   "estado": 200,
+   "enlaces_empleo_total": 9
+  },
+  {
+   "clave": "bop-cordoba",
+   "nombre": "BOP Córdoba",
+   "comunidad": "Andalucía",
+   "provincia": "Córdoba",
+   "web": "https://bop.dipucordoba.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://bop.dipucordoba.es/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-granada",
+   "nombre": "BOP Granada",
+   "comunidad": "Andalucía",
+   "provincia": "Granada",
+   "web": "https://bop.dipgra.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://bop.dipgra.es/publica/consulta-de-bops/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-huelva",
+   "nombre": "BOP Huelva",
+   "comunidad": "Andalucía",
+   "provincia": "Huelva",
+   "web": "https://www.diphuelva.es/bop/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "HTTPError: HTTP Error 404: 404"
+  },
+  {
+   "clave": "bop-jaen",
+   "nombre": "BOP Jaén",
+   "comunidad": "Andalucía",
+   "provincia": "Jaén",
+   "web": "https://bop.dipujaen.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "clave": "bop-malaga",
+   "nombre": "BOP Málaga",
+   "comunidad": "Andalucía",
+   "provincia": "Málaga",
+   "web": "https://www.bopmalaga.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "clave": "bop-sevilla",
+   "nombre": "BOP Sevilla",
+   "comunidad": "Andalucía",
+   "provincia": "Sevilla",
+   "web": "https://bopsevilla.dipusevilla.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://bopsevilla.dipusevilla.es/publica/consulta-de-bops/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-huesca",
+   "nombre": "BOP Huesca",
+   "comunidad": "Aragón",
+   "provincia": "Huesca",
+   "web": "https://bop.dphuesca.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "TimeoutError: The read operation timed out"
+  },
+  {
+   "clave": "bop-teruel",
+   "nombre": "BOP Teruel",
+   "comunidad": "Aragón",
+   "provincia": "Teruel",
+   "web": "https://bop.dpteruel.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "RemoteDisconnected: Remote end closed connection without response"
+  },
+  {
+   "clave": "bop-zaragoza",
+   "nombre": "BOP Zaragoza",
+   "comunidad": "Aragón",
+   "provincia": "Zaragoza",
+   "web": "https://bop.dpz.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "clave": "bop-laspalmas",
+   "nombre": "BOP Las Palmas",
+   "comunidad": "Canarias",
+   "provincia": "Las Palmas",
+   "web": "https://www.boplaspalmas.net/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://www.boplaspalmas.net/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-tenerife",
+   "nombre": "BOP Santa Cruz de Tenerife",
+   "comunidad": "Canarias",
+   "provincia": "Santa Cruz de Tenerife",
+   "web": "https://www.bopsantacruzdetenerife.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://www.bopsantacruzdetenerife.es/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-avila",
+   "nombre": "BOP Ávila",
+   "comunidad": "Castilla y León",
+   "provincia": "Ávila",
+   "web": "https://www.diputacionavila.es/boletin-oficial/",
+   "feeds": [
+    {
+     "url": "https://www.diputacionavila.es/boletin-oficial/portal-web/rss.html",
+     "error": "ParseError: undefined entity: line 4, column 9"
+    },
+    {
+     "url": "https://www.diputacionavila.es/recursos-humanos/representantes-sindicales/",
+     "error": "ParseError: undefined entity: line 8, column 1"
+    },
+    {
+     "url": "https://www.diputacionavila.es/portal-web/rss.html",
+     "error": "ParseError: undefined entity: line 4, column 23"
+    },
+    {
+     "url": "https://www.diputacionavila.es/bop/rss.xml",
+     "items": 22,
+     "empleo": 13,
+     "ejemplos_empleo": [
+      "AYUNTAMIENTO DE SOTALBO - 2567/26 — APROBACIÓN DEFINITIVA DEL PRESUPUESTO GENERAL DEL 2027",
+      "AYUNTAMIENTO DE FUENTE EL SAUZ - 2570/26 — APROBACIÓN DEFINITIVA DEL PRESUPUESTO GENERAL DEL EJERCICIO 2027",
+      "AYUNTAMIENTO DE MUÑANA - 2590/26 — CONVOCATORIA DE CONCURSO PARA LA ADJUDICACIÓN DE CONTRATOS DE ARRENDAMIENTO DE PRADOS MUNICIPALES",
+      "AYUNTAMIENTO DE MUÑANA - 2592/26 — CONVOCATORIA DE CONCURSO PÚBLICO PARA EL ARRENDAMIENTO SUPERFICIES FORRAJERAS"
+     ],
+     "ejemplos": [
+      "AYUNTAMIENTO DE SAN GARCIA DE INGELMOS - 2543/26",
+      "AYUNTAMIENTO DE LA CARRERA - 2566/26",
+      "AYUNTAMIENTO DE SOTALBO - 2567/26"
+     ],
+     "raiz": "rss"
+    }
+   ],
+   "enlaces_empleo": [
+    {
+     "texto": "Presupuestos",
+     "url": "https://www.diputacionavila.es/economia-y-hacienda/presupuestos/"
+    },
+    {
+     "texto": "Relación de Puestos de Trabajo (R.P.T.)",
+     "url": "https://www.diputacionavila.es/recursos-humanos/relacion-de-puestos-de-trabajo/"
+    },
+    {
+     "texto": "Plantilla de personal",
+     "url": "https://www.diputacionavila.es/recursos-humanos/plantilla-de-personal/"
+    },
+    {
+     "texto": "Oferta de empleo público",
+     "url": "https://www.diputacionavila.es/recursos-humanos/oferta-de-empleo-publico/"
+    },
+    {
+     "texto": "Estabilización de empleo temporal",
+     "url": "https://www.diputacionavila.es/recursos-humanos/estabilizacion-de-empleo-temporal/"
+    },
+    {
+     "texto": "Oferta de empleo temporal",
+     "url": "https://www.diputacionavila.es/recursos-humanos/oferta-de-empleo-temporal/"
+    }
+   ],
+   "error": null,
+   "web_final": "https://www.diputacionavila.es/boletin-oficial/",
+   "estado": 200,
+   "enlaces_empleo_total": 24
+  },
+  {
+   "clave": "bop-burgos",
+   "nombre": "BOP Burgos",
+   "comunidad": "Castilla y León",
+   "provincia": "Burgos",
+   "web": "https://bopbur.diputaciondeburgos.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "clave": "bop-leon",
+   "nombre": "BOP León",
+   "comunidad": "Castilla y León",
+   "provincia": "León",
+   "web": "https://www.dipuleon.es/bop",
+   "feeds": [
+    {
+     "url": "https://www.dipuleon.es/Contenidos_RSS/",
+     "error": "HTTPError: HTTP Error 404: Not Found"
+    }
+   ],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://bop.dipuleon.es/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-palencia",
+   "nombre": "BOP Palencia",
+   "comunidad": "Castilla y León",
+   "provincia": "Palencia",
+   "web": "https://www.diputaciondepalencia.es/bop",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "clave": "bop-salamanca",
+   "nombre": "BOP Salamanca",
+   "comunidad": "Castilla y León",
+   "provincia": "Salamanca",
+   "web": "https://bop.dipsanet.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "clave": "bop-segovia",
+   "nombre": "BOP Segovia",
+   "comunidad": "Castilla y León",
+   "provincia": "Segovia",
+   "web": "https://www.dipsegovia.es/bop",
+   "feeds": [],
+   "enlaces_empleo": [
+    {
+     "texto": "Formación y Empleo",
+     "url": "https://www.dipsegovia.es/ayuntamientos/formacion-y-empleo"
+    },
+    {
+     "texto": "Empleo Público",
+     "url": "https://www.dipsegovia.es/empleo-p%C3%BAblico"
+    }
+   ],
+   "error": null,
+   "web_final": "https://www.dipsegovia.es/bop",
+   "estado": 200,
+   "enlaces_empleo_total": 2
+  },
+  {
+   "clave": "bop-soria",
+   "nombre": "BOP Soria",
+   "comunidad": "Castilla y León",
+   "provincia": "Soria",
+   "web": "https://bop.dipsoria.es/",
+   "feeds": [
+    {
+     "url": "https://bop.dipsoria.es/index.php/mod.global/mem.rssHome",
+     "items": 1,
+     "empleo": 0,
+     "ejemplos_empleo": [],
+     "ejemplos": [
+      ""
+     ],
+     "raiz": "rss"
+    }
+   ],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://bop.dipsoria.es/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-valladolid",
+   "nombre": "BOP Valladolid",
+   "comunidad": "Castilla y León",
+   "provincia": "Valladolid",
+   "web": "https://bop.sede.diputaciondevalladolid.es/es",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "clave": "bop-zamora",
+   "nombre": "BOP Zamora",
+   "comunidad": "Castilla y León",
+   "provincia": "Zamora",
+   "web": "https://www.diputaciondezamora.es/bop",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "HTTPError: HTTP Error 404: 404"
+  },
+  {
+   "clave": "bop-albacete",
+   "nombre": "BOP Albacete",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "Albacete",
+   "web": "https://www.dipualba.es/bop",
+   "feeds": [
+    {
+     "url": "https://web.dipualba.es/feed/",
+     "items": 10,
+     "empleo": 0,
+     "ejemplos_empleo": [],
+     "ejemplos": [
+      "La Diputación de Albacete despide el XIX Circuito Provincial de BTT y prepara un 20º aniversario cargado de novedades y sorpresas para seguir impulsando el ciclismo en la provincia",
+      "Cenizate se vuelca con el XXV Encuentro de Aguilanderos de la Diputación de Albacete, una cita para celebrar y mantener viva una tradición “que es patrimonio provincial”",
+      "El Consorcio del Circuito de Velocidad de Albacete apoya la II edición del Cross Country como un ejemplo más de su firme compromiso con los deportes de motor"
+     ],
+     "raiz": "rss"
+    },
+    {
+     "url": "https://web.dipualba.es/comments/feed/",
+     "items": 0,
+     "empleo": 0,
+     "ejemplos_empleo": [],
+     "ejemplos": [],
+     "raiz": "rss"
+    }
+   ],
+   "enlaces_empleo": [
+    {
+     "texto": "El presidente provincial destaca el impulso al regadío en la Sierra del Segura como motor de desarrollo, empleo y futuro para sus pueblos",
+     "url": "https://web.dipualba.es/el-presidente-provincial-destaca-el-impulso-al-regadio-en-la-sierra-del-segura-como-motor-de-desarrollo-empleo-y-futuro-para-sus-pueblos/"
+    },
+    {
+     "texto": "Desplazarse hacia arriba",
+     "url": "https://web.dipualba.es/#top"
+    }
+   ],
+   "error": null,
+   "web_final": "https://web.dipualba.es/",
+   "estado": 200,
+   "enlaces_empleo_total": 2
+  },
+  {
+   "clave": "bop-ciudadreal",
+   "nombre": "BOP Ciudad Real",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "Ciudad Real",
+   "web": "https://bop.dipucr.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+  },
+  {
+   "clave": "bop-cuenca",
+   "nombre": "BOP Cuenca",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "Cuenca",
+   "web": "https://bop.dipucuenca.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "clave": "bop-guadalajara",
+   "nombre": "BOP Guadalajara",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "Guadalajara",
+   "web": "https://boletin.dguadalajara.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://boletin.dguadalajara.es/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-toledo",
+   "nombre": "BOP Toledo",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "Toledo",
+   "web": "https://bop.diputoledo.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://bop.diputoledo.es/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-alicante",
+   "nombre": "BOP Alicante",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Alicante",
+   "web": "https://www.dip-alicante.es/bop2/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "clave": "bop-castellon",
+   "nombre": "BOP Castellón",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Castellón",
+   "web": "https://bop.dipcas.es/",
+   "feeds": [
+    {
+     "url": "https://bop.dipcas.es/PortalBOP/",
+     "items": 0,
+     "empleo": 0,
+     "ejemplos_empleo": [],
+     "ejemplos": [],
+     "raiz": "html"
+    }
+   ],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://bop.dipcas.es/PortalBOP/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-valencia",
+   "nombre": "BOP Valencia",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Valencia",
+   "web": "https://bop.dival.es/",
+   "feeds": [
+    {
+     "url": "https://bop.dival.es/bop/",
+     "error": "ParseError: junk after document element: line 18, column 82"
+    }
+   ],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://bop.dival.es/bop/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-badajoz",
+   "nombre": "BOP Badajoz",
+   "comunidad": "Extremadura",
+   "provincia": "Badajoz",
+   "web": "https://www.dip-badajoz.es/bop/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "clave": "bop-caceres",
+   "nombre": "BOP Cáceres",
+   "comunidad": "Extremadura",
+   "provincia": "Cáceres",
+   "web": "https://bop.dip-caceres.es/",
+   "feeds": [],
+   "enlaces_empleo": [
+    {
+     "texto": "Empleo público",
+     "url": "https://bop.dip-caceres.es/bop/index.html#tabEmpleo"
+    }
+   ],
+   "error": null,
+   "web_final": "https://bop.dip-caceres.es/bop/index.html",
+   "estado": 200,
+   "enlaces_empleo_total": 1
+  },
+  {
+   "clave": "bop-coruna",
+   "nombre": "BOP A Coruña",
+   "comunidad": "Galicia",
+   "provincia": "A Coruña",
+   "web": "https://bop.dacoruna.gal/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://bop.dacoruna.gal/bopportal/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-lugo",
+   "nombre": "BOP Lugo",
+   "comunidad": "Galicia",
+   "provincia": "Lugo",
+   "web": "https://www.deputacionlugo.gal/bop",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "clave": "bop-ourense",
+   "nombre": "BOP Ourense",
+   "comunidad": "Galicia",
+   "provincia": "Ourense",
+   "web": "https://bop.depourense.es/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://bop.depourense.es/portal/",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bop-pontevedra",
+   "nombre": "BOP Pontevedra",
+   "comunidad": "Galicia",
+   "provincia": "Pontevedra",
+   "web": "https://boppo.depo.gal/",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "clave": "botha",
+   "nombre": "BOTHA Álava",
+   "comunidad": "País Vasco",
+   "provincia": "Álava",
+   "web": "https://www.araba.eus/botha/",
+   "feeds": [],
+   "enlaces_empleo": [
+    {
+     "texto": "Acuerdo 865/2026, de 9 de diciembre, del Consejo de Gobierno Foral. Aprobar la convocatoria de una línea de subvenciones destinadas a hacer ",
+     "url": "https://www.araba.eus/botha/Busquedas/Resultado.aspx?File=Boletines/2026/147/2026_147_03588_C.xml&hl="
+    },
+    {
+     "texto": "Aprobación definitiva de la ordenanza fiscal reguladora del Impuesto sobre Estancias Turísticas en Baños de Ebro",
+     "url": "https://www.araba.eus/botha/Busquedas/Resultado.aspx?File=Boletines/2026/147/2026_147_03576_C.xml&hl="
+    },
+    {
+     "texto": "Aprobación definitiva de ordenanza fiscal reguladora del Impuesto sobre Estancias Turísticas en el municipio de Lagrán",
+     "url": "https://www.araba.eus/botha/Busquedas/Resultado.aspx?File=Boletines/2026/147/2026_147_03572_C.xml&hl="
+    },
+    {
+     "texto": "Aprobación definitiva de la ordenanza fiscal reguladora del Impuesto sobre Estancias Turísticas en Samaniego",
+     "url": "https://www.araba.eus/botha/Busquedas/Resultado.aspx?File=Boletines/2026/147/2026_147_03577_C.xml&hl="
+    },
+    {
+     "texto": "Exposición pública Impuesto sobre Vehículos de Tracción Mecánica 2026",
+     "url": "https://www.araba.eus/botha/Busquedas/Resultado.aspx?File=Boletines/2026/147/2026_147_03571_C.xml&hl="
+    },
+    {
+     "texto": "Aprobación definitiva de la creación de la ordenanza fiscal reguladora del Impuesto sobre Estancias Turísticas de Urkabustaiz",
+     "url": "https://www.araba.eus/botha/Busquedas/Resultado.aspx?File=Boletines/2026/147/2026_147_03586_C.xml&hl="
+    }
+   ],
+   "error": null,
+   "web_final": "https://www.araba.eus/botha/Inicio/SGBO5001.aspx?Idi=es",
+   "estado": 200,
+   "enlaces_empleo_total": 19
+  },
+  {
+   "clave": "bob",
+   "nombre": "BOB Bizkaia",
+   "comunidad": "País Vasco",
+   "provincia": "Bizkaia",
+   "web": "https://www.bizkaia.eus/bao",
+   "feeds": [],
+   "enlaces_empleo": [],
+   "error": null,
+   "web_final": "https://www.bizkaia.eus/bao",
+   "estado": 200,
+   "enlaces_empleo_total": 0
+  },
+  {
+   "clave": "bog",
+   "nombre": "BOG Gipuzkoa",
+   "comunidad": "País Vasco",
+   "provincia": "Gipuzkoa",
+   "web": "https://egoitza.gipuzkoa.eus/es/gao",
+   "feeds": [],
+   "enlaces_empleo": [
+    {
+     "texto": "Ejercicio de derechos",
+     "url": "https://egoitza.gipuzkoa.eus/es/proteccion-datos/ejercicio-derechos"
+    },
+    {
+     "texto": "Código de conducta del personal",
+     "url": "https://egoitza.gipuzkoa.eus/es/atencion/codigo-conducta"
+    },
+    {
+     "texto": "Impuestos y tributos",
+     "url": "https://egoitza.gipuzkoa.eus/es/atencion/cartas/impuestos"
+    },
+    {
+     "texto": "Empleo público",
+     "url": "https://egoitza.gipuzkoa.eus/es/empleo-publico"
+    },
+    {
+     "texto": "Ejercicio de derechos",
+     "url": "https://egoitza.gipuzkoa.eus/es/proteccion-datos/ejercicio-derechos"
+    },
+    {
+     "texto": "Código de conducta del personal",
+     "url": "https://egoitza.gipuzkoa.eus/es/atencion/codigo-conducta"
+    }
+   ],
+   "error": null,
+   "web_final": "https://egoitza.gipuzkoa.eus/es/bog",
+   "estado": 200,
+   "enlaces_empleo_total": 9
+  }
+ ],
+ "ministerio": 139,
+ "canales_actuales": [
+  {
+   "clave": "boc-canarias",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "clave": "dog-galicia",
+   "items": 8,
+   "empleo": 7
+  },
+  {
+   "clave": "bocyl-cyl",
+   "items": 1,
+   "empleo": 0
+  },
+  {
+   "clave": "bocyl-local",
+   "items": 1,
+   "empleo": 1
+  },
+  {
+   "clave": "bocm-madrid",
+   "items": 72,
+   "empleo": 34
+  },
+  {
+   "clave": "doe-extremadura",
+   "items": 0,
+   "empleo": 0
+  }
+ ]
+}
