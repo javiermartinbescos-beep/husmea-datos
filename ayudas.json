@@ -1,5 +1,171 @@
 [
  {
+  "id": "950537",
+  "plazo_pendiente": true,
+  "categoria": "Consumo local",
+  "organismo": "MADRID",
+  "publicada": "2026-12-21",
+  "presupuesto": 1480000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950537",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones a mercados municipales y galerías de alimentación, Madrid 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "comunidades_propietarios"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "Concesionarios, comerciantes y titulares de locales en mercados municipales y galerías de alimentación de Madrid",
+  "para_quien": "Autónomos y pymes con local en un mercado municipal o galería de alimentación de Madrid, concesionarios de mercados, asociaciones de comerciantes y titulares de galerías (también comunidades de propietarios o de bienes). Las pymes deben tener menos de 250 trabajadores.",
+  "cuantia": "Inversión: hasta el 80 % del presupuesto aprobado (30 % si el local supera 500 m²). Galerías de alimentación y sus locales: hasta el 50 %. Concesionarios: hasta el 95 % en actuaciones concretas. Gastos corrientes: hasta el 50 %, con tope general de 10.000 €. Galerías: máximo 50.000 € por galería y 25.000 € por local. Crédito total: 5.570.000 €.",
+  "requisitos": [
+   "Ser concesionario, usuario o titular de un local en un mercado municipal, o titular o comerciante de una galería de alimentación de Madrid",
+   "Ser autónomo, pyme o entidad sin ánimo de lucro (pymes: menos de 250 trabajadores y facturación anual de hasta 50 millones €)",
+   "Inversión mínima de 2.000 € en locales y 3.000 € en mercados y galerías",
+   "Galerías: al menos 5 establecimientos activos, 4 de ellos de menos de 500 m²",
+   "Estar al corriente con Hacienda y la Seguridad Social",
+   "Gasto realizado entre el 1 de julio de 2026 y el 31 de diciembre de 2027"
+  ],
+  "plazo_texto": "20 días naturales desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía telemática en la sede electrónica del Ayuntamiento de Madrid (sede.madrid.es), con memoria del proyecto, presupuestos y declaración responsable. Las personas físicas también pueden presentarla en registros presenciales.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Madrid",
+   "provincia": "Madrid",
+   "municipio": "Madrid"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "950398",
+  "plazo_pendiente": true,
+  "categoria": "Cultura y deporte",
+  "organismo": "MADRID",
+  "publicada": "2026-12-21",
+  "presupuesto": 835000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950398",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones a compañías de teatro, circo, danza y títeres de Madrid",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Empresas privadas (personas físicas con actividad económica o personas jurídicas) y entidades sin ánimo de lucro dedicadas a producir artes escénicas (teatro, circo, danza y títeres) en la ciudad de Madrid.",
+  "cuantia": "Máximo 15.000 € por entidad, o el importe solicitado si es menor. Presupuesto total: 835.000 €.",
+  "requisitos": [
+   "Dedicarse a producir artes escénicas: persona física dada de alta en el IAE de artes escénicas, o persona jurídica con ese objeto social.",
+   "Persona física con domicilio fiscal en Madrid; persona jurídica con sede social en Madrid.",
+   "Teatro: actividad en los 4 años anteriores, con al menos 1 producción y 15 exhibiciones (7 remuneradas).",
+   "Circo, danza y títeres: actividad en los 3 años anteriores, con al menos 1 producción y 7 exhibiciones (3 remuneradas).",
+   "Obtener al menos 50 puntos sobre 100 en la valoración.",
+   "No tener pendiente de justificar otras subvenciones del Ayuntamiento de Madrid ni estar al corriente de deudas con Hacienda y Seguridad Social."
+  ],
+  "plazo_texto": "10 días desde el día siguiente a la publicación del extracto en el BOCM. Fecha exacta aún sin determinar.",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía electrónica en la sede electrónica del Ayuntamiento de Madrid (sede.madrid.es); las personas físicas también pueden presentarla en oficinas de registro.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Madrid",
+   "provincia": "Madrid",
+   "municipio": "Madrid"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "950378",
+  "plazo_pendiente": true,
+  "categoria": "Cultura y deporte",
+  "organismo": "MADRID",
+  "publicada": "2026-12-21",
+  "presupuesto": 1755000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950378",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones a salas de teatro y cine en Madrid",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Empresas privadas y autónomos que gestionan en la ciudad de Madrid una sala de artes escénicas (aforo mínimo de 251 localidades) o una sala de cine con programación estable.",
+  "cuantia": "Hasta el 30% del presupuesto de gastos subvencionables. Máximo 150.000 € por entidad en salas escénicas y 50.000 € en salas de cine. Presupuesto total: 1.755.000 €.",
+  "requisitos": [
+   "Gestionar la sala en la ciudad de Madrid (como propietario, arrendatario, cesionario u otro título válido)",
+   "Comprometerse por declaración responsable a mantener la sala abierta con programación estable durante todo 2027",
+   "Sala escénica con aforo mínimo de 251 localidades, o sala de cine con entrada de pago",
+   "No gestionar espacios de titularidad pública ni tener mayoría de capital público",
+   "Estar al corriente con Hacienda y la Seguridad Social, y sin subvenciones municipales pendientes de justificar",
+   "Obtener al menos 50 puntos sobre 100 en la valoración"
+  ],
+  "plazo_texto": "10 días desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM (la convocatoria se aprobó el 6 de noviembre de 2026).",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía electrónica en la sede electrónica del Ayuntamiento de Madrid (sede.madrid.es), con una solicitud por espacio (máximo cuatro por entidad).",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Madrid",
+   "provincia": "Madrid",
+   "municipio": "Madrid"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "950366",
   "plazo_pendiente": false,
   "categoria": "Autónomos y empresas",
@@ -654,6 +820,58 @@
   "confianza": "alta"
  },
  {
+  "id": "950338",
+  "plazo_pendiente": true,
+  "categoria": "Educación y becas",
+  "organismo": "POBLA DE FARNALS, LA",
+  "publicada": "2026-12-21",
+  "presupuesto": 4500,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950338",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayuda material escolar infantil CEIP Cervantes, La Pobla de Farnals",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "publico": "particulares",
+  "solo_para": "Alumnos de segundo ciclo de Infantil del CEIP Cervantes",
+  "para_quien": "Familias de menores escolarizados en el segundo ciclo de Educación Infantil del CEIP Cervantes, en La Pobla de Farnals.",
+  "cuantia": "50 € por solicitante (importe único). Sumada a otras ayudas, no puede superar el coste del material.",
+  "requisitos": [
+   "Menor escolarizado en el segundo ciclo de Infantil del CEIP Cervantes",
+   "Centro situado en La Pobla de Farnals",
+   "Resto de requisitos según apartado 6º de las Bases de 2017",
+   "Presentar la solicitud en modelo normalizado con la documentación del apartado 7º de las Bases"
+  ],
+  "plazo_texto": "20 días naturales desde el día siguiente a la publicación de la convocatoria en el BOP de Valencia. La fecha exacta depende de esa publicación.",
+  "plazo_fin": null,
+  "como_solicitar": "Con el modelo normalizado del Ayuntamiento, por cualquiera de las vías de la Ley 39/2015 (sede electrónica: www.lapobladefarnals.es).",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Valencia",
+   "municipio": "La Pobla de Farnals"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": true,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
   "id": "950317",
   "plazo_pendiente": false,
   "categoria": "Vivienda",
@@ -760,6 +978,60 @@
   "confianza": "alta"
  },
  {
+  "id": "950280",
+  "plazo_pendiente": true,
+  "categoria": "Educación y becas",
+  "organismo": "ORBA",
+  "publicada": "2026-12-21",
+  "presupuesto": 3000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950280",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas al transporte escolar en Orba 2025-2026",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Familias de Orba con hijos que estudian secundaria, bachillerato, ciclos formativos o FP fuera del municipio, a más de 2,5 km del Ayuntamiento.",
+  "cuantia": "Entre el 10 % y el 100 % del coste de las nueve mensualidades de transporte del curso, según la puntuación obtenida. No se paga la matrícula. Presupuesto total: 3.000 €, con reparto proporcional si no alcanza.",
+  "requisitos": [
+   "Alumno y ambos progenitores o tutores empadronados en Orba desde hace más de un año y durante todo el curso",
+   "Estudiar fuera del municipio a más de 2,5 km del Ayuntamiento de Orba",
+   "Matrícula en al menos el 50 % del curso 2025-2026 y asistencia habitual",
+   "Renta per cápita de la unidad familiar de 2025 no superior a 10.500 €",
+   "Estar al corriente con Hacienda y la Seguridad Social",
+   "Una sola ayuda por alumno"
+  ],
+  "plazo_texto": "10 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Alicante.",
+  "plazo_fin": null,
+  "como_solicitar": "Solicitud con el anexo I y la documentación, presentada en el Registro de Entrada del Ayuntamiento de Orba, firmada por padres o tutores.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Alicante",
+   "municipio": "Orba"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": true,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": true,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": 12,
+   "limite_ingresos": "Renta per cápita anual de la unidad familiar de hasta 10.500 € (ejercicio 2025)",
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "950255",
   "plazo_pendiente": false,
   "categoria": "Educación y becas",
@@ -807,6 +1079,170 @@
    "meses_empadronamiento": null,
    "limite_ingresos": null,
    "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "950249",
+  "plazo_pendiente": true,
+  "categoria": "Vivienda",
+  "organismo": "PALAFRUGELL",
+  "publicada": "2026-12-21",
+  "presupuesto": 250000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950249",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvención rehabilitación de viviendas y comunidades en Palafrugell",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "propietarios_vivienda",
+   "comunidades_propietarios",
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Propietarios o usufructuarios de viviendas vacías en el núcleo de Palafrugell que las cedan a la Bolsa de Alquiler Social (Línea 1), y comunidades de propietarios de edificios plurifamiliares del núcleo de Palafrugell (Línea 2).",
+  "cuantia": "Línea 1: 100% del gasto de las obras, sin impuestos, hasta 8.000,00 €. Línea 2: 50% del gasto, sin impuestos, hasta 10.000,00 € (rehabilitar elementos comunes) o hasta 20.000,00 € (instalar ascensor). Presupuesto total: 250.000,00 €.",
+  "requisitos": [
+   "Vivienda o edificio en el núcleo de Palafrugell (se excluyen núcleos costeros y rurales).",
+   "Línea 1: ser propietario o usufructuario inscrito, vivienda vacía y solicitud firmada de inclusión en la Bolsa de Alquiler Social.",
+   "Línea 1: alquilar en la Bolsa al menos 5 años (personas físicas) o 7 años (personas jurídicas).",
+   "Línea 2: comunidad constituida en propiedad horizontal, con IITE y Certificado de Aptitud en vigor.",
+   "Línea 2: al menos el 50% de las viviendas del edificio son residencia habitual; ascensor solo en edificios de PB+3 o más sin ascensor.",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social."
+  ],
+  "plazo_texto": "Dos meses desde el día siguiente a la publicación de la convocatoria en el BOP de Girona.",
+  "plazo_fin": null,
+  "como_solicitar": "Por la sede electrónica del Ayuntamiento de Palafrugell con el modelo normalizado; solo las personas físicas no obligadas a la vía electrónica pueden hacerlo presencialmente en el Área de Vivienda o la OAC.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Cataluña",
+   "provincia": "Girona",
+   "municipio": "Palafrugell"
+  },
+  "criterios": {
+   "edad_min": 18,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": true,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "950175",
+  "plazo_pendiente": false,
+  "categoria": "Ayudas sociales",
+  "organismo": "DIPUTACIÓN PROV. DE CIUDAD REAL",
+  "publicada": "2026-12-21",
+  "presupuesto": 1250000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950175",
+  "sigue_siendo_relevante": true,
+  "titulo": "Plan de Emergencia Social 2027 en Ciudad Real",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Personas mayores de edad y familias empadronadas en un municipio de la provincia de Ciudad Real, en situación de emergencia social y con pocos recursos económicos.",
+  "cuantia": "Ayuda en especie (cheques de 30,00 € cada uno). Alimentación e higiene: de 300,00 € a 600,00 € al trimestre según los miembros de la familia, más 90,00 € por menor de 3 años (máximo 180,00 €). Casos excepcionales: lo fijan los Servicios Sociales de la Diputación.",
+  "requisitos": [
+   "Estar empadronado en el municipio de la provincia de Ciudad Real desde el que se pide y ser mayor de edad",
+   "Estar en situación de emergencia social y sin medios económicos suficientes",
+   "Ingresos de la unidad familiar por debajo del baremo: de 660,00 € al mes (1 persona) a 1.286,15 € (8 o más); hasta 450,00 € más si hay gastos de alquiler o hipoteca de la vivienda habitual",
+   "No tener bienes muebles o inmuebles, salvo la vivienda habitual, que permitan atender la necesidad",
+   "No haber recibido otras ayudas para la misma finalidad que superen el baremo",
+   "Cumplir los compromisos sociales pactados con Servicios Sociales"
+  ],
+  "plazo_texto": "Abierto del 2 de enero al 15 de diciembre de 2027. Se resuelve cada quince días.",
+  "plazo_fin": "2027-12-15",
+  "como_solicitar": "Se pide en los Servicios Sociales de tu ayuntamiento, cuyo trabajador social tramita la solicitud por la sede electrónica de la Diputación (https://sede.dipucr.es).",
+  "zona": {
+   "ambito": "provincial",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "Ciudad Real",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": 18,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": "Ingresos mensuales de la unidad familiar (14 pagas prorrateadas): 660,00 € (1 miembro), 726,00 € (2), 798,60 € (3), 878,46 € (4), 966,31 € (5), 1.062,94 € (6), 1.169,23 € (7), 1.286,15 € (8 o más). Techo ampliable hasta 450,00 € más con gastos de alquiler o amortización de la vivienda habitual.",
+   "limite_patrimonio": "No ser propietario ni usufructuario de bienes muebles o inmuebles, salvo la vivienda habitual, cuyo valor permita atender la necesidad. Se tienen en cuenta cuentas y depósitos.",
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "950163",
+  "plazo_pendiente": false,
+  "categoria": "Ayudas sociales",
+  "organismo": "MASSANASSA",
+  "publicada": "2026-12-21",
+  "presupuesto": 100000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950163",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas de emergencia social del Ayuntamiento de Massanassa 2027",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Personas y familias empadronadas en Massanassa en situación de grave necesidad que no pueden afrontar con sus propios recursos gastos básicos y urgentes.",
+  "cuantia": "Según el tipo de ayuda: hasta el 70% del IPREM mensual (suministros, vivienda, necesidades básicas, hasta 3 mensualidades), 50% del IPREM mensual (desplazamientos) o 60% del IPREM anual (acciones extraordinarias y barreras antiinundación). El importe concreto depende de la puntuación del baremo. Crédito total: 100.000 €.",
+  "requisitos": [
+   "Estar empadronado y residir en Massanassa al menos 12 meses (con excepciones en situaciones de riesgo)",
+   "Renta per cápita anual de la unidad familiar que no supere 1,5 veces el IPREM (12 pagas)",
+   "Haber justificado las ayudas anteriores y no haber incumplido el programa de intervención social en los últimos 12 meses",
+   "Aceptar y cumplir el programa de intervención social con el trabajador/a social",
+   "Si hay desempleo: estar inscrito en LABORA y buscar empleo activamente",
+   "Obtener al menos 15 puntos en el baremo"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación del extracto en el BOP hasta el 31 de octubre de 2027. Excepcionalmente, hasta el 30 de noviembre de 2027 si la necesidad surge después y se acredita, y mientras quede presupuesto.",
+  "plazo_fin": "2027-10-31",
+  "como_solicitar": "Con el modelo normalizado en el Registro auxiliar del Ayuntamiento (Calle Mayor 15) o por los medios del art. 16.4 de la Ley 39/2015, incluida la sede electrónica.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Valencia",
+   "municipio": "Massanassa"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": 12,
+   "limite_ingresos": "Renta per cápita anual de la unidad familiar no superior a 1,5 veces el IPREM (12 pagas)",
+   "limite_patrimonio": "Se restan 4 puntos si los inmuebles distintos a la vivienda habitual superan 15.000 € de valor catastral",
    "requiere_vivienda_rural": null,
    "requiere_explotacion": null
   },
@@ -865,6 +1301,59 @@
    "requiere_explotacion": null
   },
   "confianza": "media"
+ },
+ {
+  "id": "950557",
+  "plazo_pendiente": true,
+  "categoria": "Empleo y oposiciones",
+  "organismo": "GIJÓN",
+  "publicada": "2026-12-21",
+  "presupuesto": 190000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950557",
+  "sigue_siendo_relevante": true,
+  "titulo": "Becas Contigo 2026-2027 para cursos de formación en Gijón",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "publico": "particulares",
+  "solo_para": "Alumnado desempleado de cursos presenciales del Programa Competente del Plan Local de Formación de Gijón",
+  "para_quien": "Personas desempleadas empadronadas en Gijón/Xixón que asisten a cursos presenciales de más de 60 horas del Programa Competente del Plan Local de Formación.",
+  "cuantia": "1,50 €/hora de curso presencial (incluidas prácticas). 3,00 €/hora si eres víctima de violencia de género o de trata, hijo/a menor de 26 años de una víctima, madre o padre de un hijo/a menor de 6 años, o tienes una discapacidad del 33% o más. Máximo 2.900,00 € por persona y año. Presupuesto total: 190.000,00 €.",
+  "requisitos": [
+   "Estar empadronado/a en Gijón/Xixón en la fecha de inicio del curso",
+   "Estar en desempleo en la fecha de inicio del curso",
+   "Cursar una acción del Programa Competente de más de 60 horas presenciales",
+   "Asistir al menos al 75% de las horas y obtener la calificación de «apto/a»",
+   "No cobrar otra ayuda para la misma finalidad"
+  ],
+  "plazo_texto": "20 días naturales a contar desde el día siguiente al inicio del curso. Cada curso tiene su propio plazo según su fecha de inicio.",
+  "plazo_fin": null,
+  "como_solicitar": "En las Oficinas de Atención a la Ciudadanía de Gijón o por la sede electrónica del Ayuntamiento («Solicitud de beca de asistencia – Plan local de formación»), con el modelo de solicitud y el fichero de acreedores.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Asturias",
+   "provincia": "Asturias",
+   "municipio": "Gijón/Xixón"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": true,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
  },
  {
   "id": "950115",
@@ -1221,6 +1710,60 @@
    "particulares"
   ],
   "sectores_agrarios": []
+ },
+ {
+  "id": "949988",
+  "plazo_pendiente": true,
+  "categoria": "Cultura y deporte",
+  "organismo": "SAN VICENTE DEL RASPEIG/SANT VICENT DEL RASPEIG",
+  "publicada": "2026-12-18",
+  "presupuesto": 20986,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949988",
+  "sigue_siendo_relevante": true,
+  "titulo": "Premios Reinas y Cortes de Honor Fiestas San Vicente del Raspeig 2027",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Niñas, niños y mujeres empadronados en San Vicente del Raspeig que quieran ser Reina, Dama de Honor, Acompañante o Paje de las Fiestas Patronales 2027.",
+  "cuantia": "Premios en especie (indumentaria tradicional a medida): Reina de las Fiestas 2.300 €; Dama de Honor 1.750 €; Reina de la Primavera 2.100 €; Dama de la Primavera 1.450 €; Acompañante 437,90 €; Pajes 150 € (niñas) o 100 € (niños). Total 18.137,90 € más IRPF que asume el Ayuntamiento.",
+  "requisitos": [
+   "Estar empadronada/o en San Vicente del Raspeig al menos 1 año al cierre del plazo",
+   "Reina y Damas de las Fiestas: 18 años cumplidos a 1 de enero de 2027",
+   "Reina, Damas y Acompañante de la Primavera: entre 6 y 12 años a 1 de enero de 2027",
+   "Pajes: 5 años como máximo a 1 de enero de 2027",
+   "No haber sido antes Reina de las Fiestas o de la Primavera (según el cargo)",
+   "Menores: autorización firmada por ambos progenitores o tutores"
+  ],
+  "plazo_texto": "3 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOP.",
+  "plazo_fin": null,
+  "como_solicitar": "Por instancia general en la Sede Electrónica del Ayuntamiento, con declaración responsable, DNI, una fotografía y autorización si es menor.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Alicante",
+   "municipio": "San Vicente del Raspeig"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": 12,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
  },
  {
   "id": "949983",
@@ -2128,6 +2671,69 @@
   "sectores_agrarios": []
  },
  {
+  "id": "950101",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "BETANCURIA",
+  "publicada": "2026-12-18",
+  "presupuesto": 40000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950101",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones ganadería y agricultura Betancuria 2026",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "agricultura",
+   "vacuno",
+   "ovino_caprino",
+   "porcino",
+   "avicola",
+   "apicultura",
+   "equino"
+  ],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Autónomos y empresarios individuales empadronados en Betancuria desde hace 6 meses y dados de alta en actividad ganadera o agraria. También empresas del sector con sede social en Betancuria.",
+  "cuantia": "Hasta el 100% del coste del proyecto, con un máximo de 8.000,00 € por solicitante. Crédito total: 40.000,00 €.",
+  "requisitos": [
+   "Autónomo o empresario individual empadronado en Betancuria al menos 6 meses seguidos, dado de alta en actividad ganadera o agraria",
+   "O empresa del sector ganadero o agrario con sede social en Betancuria",
+   "Estar al corriente con Hacienda, Seguridad Social y el Ayuntamiento",
+   "No tener pendientes justificaciones de subvenciones anteriores",
+   "Gastos realizados y pagados entre el 1 de junio de 2026 y el 30 de abril de 2027"
+  ],
+  "plazo_texto": "10 días hábiles desde la publicación del extracto en el Boletín Oficial de la Provincia de Las Palmas.",
+  "plazo_fin": null,
+  "como_solicitar": "Con el Anexo I y el Anexo II dirigidos al Alcalde, en la sede electrónica o en la Oficina de Desarrollo Local de Betancuria (Casa del Zapatero, de 9:00 a 13:00 h).",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Canarias",
+   "provincia": "Las Palmas",
+   "municipio": "Betancuria"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": 6,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "950088",
   "plazo_pendiente": false,
   "categoria": "Campo y ganadería",
@@ -2243,6 +2849,60 @@
    "requiere_explotacion": null
   },
   "confianza": "alta"
+ },
+ {
+  "id": "949859",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "VANDELLÒS I L'HOSPITALET DE L'INFANT",
+  "publicada": "2026-12-18",
+  "presupuesto": 23917.74,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949859",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones a proyectos innovadores en Vandellòs i l'Hospitalet de l'Infant",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica que implanten proyectos innovadores o nuevas actividades estratégicas en el municipio de Vandellòs i l'Hospitalet de l'Infant.",
+  "cuantia": "Presupuesto total de 23.917,74 €. El importe por solicitud se fija según las bases y la valoración.",
+  "requisitos": [
+   "Tener actividad económica (pyme o persona física) y desarrollar el proyecto en el municipio",
+   "Haber hecho inversiones entre el 1 de octubre de 2025 y el 30 de septiembre de 2026",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social (o autorizar al Ayuntamiento a consultarlo)",
+   "Presentar declaración responsable de cumplir el artículo 13 de la Ley General de Subvenciones",
+   "Aportar facturas y justificantes de pago de las inversiones"
+  ],
+  "plazo_texto": "10 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOPT. Las solicitudes de la primera convocatoria pasan de oficio a esta.",
+  "plazo_fin": null,
+  "como_solicitar": "Con el modelo normalizado en la sede electrónica del Ayuntamiento (https://vandellos-hospitalet.eadministracio.cat/info.0); quien no esté obligado a ir por vía electrónica puede usar otros canales del art. 16.4 de la Ley 39/2015.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Cataluña",
+   "provincia": "Tarragona",
+   "municipio": "Vandellòs i l'Hospitalet de l'Infant"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
  },
  {
   "id": "949852",
@@ -2953,6 +3613,57 @@
   "confianza": "alta"
  },
  {
+  "id": "949789",
+  "plazo_pendiente": false,
+  "categoria": "Transporte",
+  "organismo": "BEASAIN",
+  "publicada": "2026-12-18",
+  "presupuesto": 6000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949789",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones programa Auzo-Taxi 2027 en Beasain",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas que desarrollan una actividad económica. Los detalles concretos figuran en las bases.",
+  "cuantia": "Según bases. El presupuesto total de la convocatoria es de 6.000 €.",
+  "requisitos": [
+   "Ser pyme o persona física con actividad económica",
+   "Cumplir las condiciones del programa Auzo-Taxi, según bases"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación en el BOG hasta el 31/12/2027, o hasta que se agote la partida.",
+  "plazo_fin": "2027-12-31",
+  "como_solicitar": "Según bases. No consta sede electrónica en los datos disponibles; consulta con el Ayuntamiento de Beasain.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "País Vasco",
+   "provincia": "Gipuzkoa",
+   "municipio": "Beasain"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "baja"
+ },
+ {
   "id": "949743",
   "plazo_pendiente": true,
   "categoria": "Campo y ganadería",
@@ -3008,6 +3719,63 @@
    "requiere_explotacion": true
   },
   "confianza": "media"
+ },
+ {
+  "id": "949741",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "CANARIAS",
+  "publicada": "2026-12-18",
+  "presupuesto": 225000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949741",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayuda a cultivos forrajeros 2027 en Canarias",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "agricultura"
+  ],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Productores con superficies de cultivos forrajeros en Canarias que sean agricultor activo en la campaña 2027.",
+  "cuantia": "Hasta 600 € por hectárea. Complemento del 10% para quienes hayan recibido la ayuda de instalación de jóvenes agricultores en la campaña en curso o en las cuatro anteriores y mantengan esa condición en 2027. Presupuesto total: 225.000,00 €.",
+  "requisitos": [
+   "Tener superficie productiva en Canarias de al menos 0,3 ha (3.000 m2) por solicitud",
+   "Cultivar trigo, cebada, avena, centeno, maíz, alforfón, guisantes, habas, altramuces, veza, alfalfa, pasto de Sudán, ray-grass, tagasaste u otras forrajeras",
+   "Tener las parcelas identificadas en el SIGPAC con usos admisibles",
+   "Ser agricultor activo en la campaña 2027 (declaración responsable entre el 1 de enero y el 31 de julio)",
+   "Acreditar la titularidad de las superficies si se pide en los controles"
+  ],
+  "plazo_texto": "45 días naturales desde el día siguiente a la publicación del extracto de la Orden en el BOC.",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía electrónica en la Sede Electrónica del Gobierno de Canarias, con el modelo normalizado de solicitud.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Canarias",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "alta"
  },
  {
   "id": "949735",
@@ -3932,6 +4700,61 @@
   "sectores_agrarios": []
  },
  {
+  "id": "949617",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "COMUNIDAD FORAL DE NAVARRA",
+  "publicada": "2026-12-17",
+  "presupuesto": 200000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949617",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones a pymes turísticas de Navarra para certificaciones y promoción",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "pymes",
+   "autonomos"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "Pymes turísticas inscritas en el Registro de Turismo de Navarra",
+  "para_quien": "Pymes y personas físicas con actividad turística en Navarra: alojamientos, restaurantes, agencias de viaje y empresas de turismo activo o cultural, inscritas en el Registro de Turismo de Navarra.",
+  "cuantia": "Subvención a fondo perdido del 60% del gasto (sin IVA). Máximo 3.000 € por cada tipo de actuación (certificaciones, campañas digitales, web y consultoría). Presupuesto total: 200.000 € para 2027 y 2028.",
+  "requisitos": [
+   "Ser pyme y figurar como titular en el Registro de Turismo de Navarra",
+   "Tener página web propia y correo electrónico operativo",
+   "Estar dada de alta en el IAE del epígrafe que corresponda a su actividad turística",
+   "Estar al corriente con Hacienda y la Seguridad Social",
+   "Gasto mínimo de 1.500 € en cada actuación de comunicación, web o consultoría",
+   "Restaurantes: carta en al menos tres idiomas y no estar en polígonos industriales o comerciales"
+  ],
+  "plazo_texto": "Convocatoria 2027: un mes desde el día siguiente a la publicación en el Boletín Oficial de Navarra. Convocatoria 2028: del 15 de enero al 15 de febrero de 2028, ambos inclusive.",
+  "plazo_fin": null,
+  "como_solicitar": "Por internet en la ficha de la ayuda del Catálogo de Trámites del Portal del Gobierno de Navarra, dirigida a la Dirección General de Turismo. Las personas físicas también pueden presentarla en un registro presencial.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Navarra",
+   "provincia": "Navarra",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "949604",
   "plazo_pendiente": false,
   "categoria": "Cultura y deporte",
@@ -4320,6 +5143,294 @@
   "confianza": "alta"
  },
  {
+  "id": "949483",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "GALICIA",
+  "publicada": "2026-12-17",
+  "presupuesto": 44168000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949483",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a jóvenes agricultores en Galicia 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "explotaciones_agrarias",
+   "pymes"
+  ],
+  "sectores_agrarios": [
+   "agricultura",
+   "jovenes_agricultores"
+  ],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Personas jóvenes que se instalan como titulares de una explotación agraria en Galicia, o como socias de una explotación. Incluye ayudas a la instalación y a inversiones en la explotación.",
+  "cuantia": "Presupuesto total de 44.168.000 €. Instalación de jóvenes: 12.690.000 €. Inversiones por clima y recursos: 9.743.000 €. Modernización de explotaciones: 21.735.000 €. La cuantía por persona: según bases y anexos.",
+  "requisitos": [
+   "Ser joven agricultor/a y establecerse en una explotación agraria en Galicia (mínimo 18 años)",
+   "Tener la actividad agraria como actividad principal y ejercerla en la explotación",
+   "Tener capacitación profesional suficiente (salvo en la ayuda de instalación)",
+   "Presentar un plan empresarial viable económicamente",
+   "Inversión elegible mínima de 15.000 € en las inversiones por clima y recursos",
+   "Mantener las inversiones 5 años desde el pago final"
+  ],
+  "plazo_texto": "Un mes desde el día siguiente a la publicación de la orden en el DOG. La orden es del 14 de diciembre de 2026 y la fecha exacta de publicación no consta.",
+  "plazo_fin": null,
+  "como_solicitar": "Solo por vía electrónica con el formulario (anexo I, II o III) en la sede electrónica de la Xunta (https://sede.xunta.gal), a través de la aplicación MELLES.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": 18,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "949447",
+  "plazo_pendiente": false,
+  "categoria": "Campo y ganadería",
+  "organismo": "GALICIA",
+  "publicada": "2026-12-17",
+  "presupuesto": 7000000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949447",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a inversiones en bodegas y vino en Galicia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [
+   "agricultura"
+  ],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Empresas vitivinícolas (pymes y personas físicas con actividad económica), organizaciones de productores y asociaciones del vino con instalaciones en Galicia o que las vayan a tener.",
+  "cuantia": "Hasta el 40 % de la inversión subvencionable para pymes (20 % o 10 % para empresas no pymes). Puede reducirse hasta 10 puntos según el presupuesto. Presupuesto total: 7.000.000 €.",
+  "requisitos": [
+   "Producir o comercializar productos vitivinícolas, o empezar a hacerlo con la inversión",
+   "Tener instalaciones en Galicia, o domicilio fiscal en Galicia en los casos de comercialización desvinculada de una bodega",
+   "Presupuesto de inversión de al menos 100.000 € por operación",
+   "Estar al corriente con Hacienda, Seguridad Social y la Xunta, y no estar en crisis ni en concurso",
+   "Presentar tres ofertas de proveedores distintos por cada gasto",
+   "No empezar la inversión antes de solicitar la ayuda"
+  ],
+  "plazo_texto": "Hasta el 31 de marzo de 2027, según el artículo 8 de las bases.",
+  "plazo_fin": "2027-03-31",
+  "como_solicitar": "Solo por vía electrónica con el formulario (anexo IV) en la sede electrónica de la Xunta de Galicia, https://sede.xunta.gal, con una solicitud por establecimiento.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "949440",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "ANDALUCÍA",
+  "publicada": "2026-12-17",
+  "presupuesto": 40057892,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949440",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones forestales para titulares de fincas privadas en Andalucía",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "particulares",
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias",
+   "propietarios_vivienda"
+  ],
+  "sectores_agrarios": [
+   "forestal"
+  ],
+  "publico": "ambos",
+  "solo_para": "",
+  "para_quien": "Personas físicas o jurídicas, comunidades de bienes y otras unidades económicas que sean titulares de terrenos forestales privados en Andalucía (propietarios, copropietarios, arrendatarios, usufructuarios o cesionarios). Se excluye al sector público.",
+  "cuantia": "Hasta el 100% de los costes subvencionables. Importe mínimo y máximo según la finca: hasta 100 ha, de 5.000 € a 50.000 €; de más de 100 a 400 ha, de 10.000 € a 150.000 €; más de 400 ha, de 15.000 € a 200.000 €. Límite de 2.500 €/ha. Dotación total: 40.057.892 €.",
+  "requisitos": [
+   "Ser titular de terrenos forestales de régimen privado.",
+   "Actuar en superficies continuas y homogéneas de entre 1 y 20 ha.",
+   "No haber iniciado los trabajos antes de presentar la solicitud.",
+   "Fincas de más de 400 ha: tener un IOF o PGID vigente.",
+   "No obtener aprovechamientos maderables ni de biomasa con los trabajos, ni actuar en choperas o eucaliptales en producción.",
+   "No recibir otra ayuda incompatible para la misma superficie (doble financiación)."
+  ],
+  "plazo_texto": "Tres meses a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOJA.",
+  "plazo_fin": null,
+  "como_solicitar": "Solo por vía electrónica en el Registro Electrónico Único de la Junta de Andalucía, a través de la oficina virtual de la Consejería de Sostenibilidad y Medio Ambiente, con el formulario del Anexo I y dibujando la superficie en la plataforma BINDIFO.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Andalucía",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "949374",
+  "plazo_pendiente": true,
+  "categoria": "Empleo y oposiciones",
+  "organismo": "TIVISSA",
+  "publicada": "2026-12-17",
+  "presupuesto": 2000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949374",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvención al empleo para empresas y autónomos de Tivissa",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Empresas y empresarios individuales (autónomos) que promocionen el empleo en el municipio de Tivissa, excluida la EMD de la Serra d'Almos.",
+  "cuantia": "50% del coste empresarial de la Seguridad Social del contrato o de la cuota de autónomo, hasta 12 meses y un máximo de 2.275,00 €. Crédito total: 2.000,00 €.",
+  "requisitos": [
+   "Ser empresa o empresario individual con actividad en Tivissa o sede/domicilio en el municipio",
+   "No estar en el ámbito de la EMD de la Serra d'Almos",
+   "Estar al corriente de pagos con la Agencia Tributaria y la Seguridad Social, si procede",
+   "Presentar memoria y presupuesto detallado de la actividad",
+   "Adjuntar DNI del representante, CIF y estatutos de la entidad"
+  ],
+  "plazo_texto": "Un mes desde la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Tarragona (BOPT).",
+  "plazo_fin": null,
+  "como_solicitar": "Con el modelo de solicitud del Anexo, dirigido a la alcaldía y presentado en el Registro del Ayuntamiento de Tivissa o por los medios del art. 16.4 de la Ley 39/2015.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Cataluña",
+   "provincia": "Tarragona",
+   "municipio": "Tivissa"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "949355",
+  "plazo_pendiente": false,
+  "categoria": "Campo y ganadería",
+  "organismo": "CANARIAS",
+  "publicada": "2026-12-17",
+  "presupuesto": 85000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949355",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones a la apicultura en Canarias 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "apicultura"
+  ],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Apicultores (personas físicas o jurídicas) y agrupaciones de apicultores con explotaciones apícolas inscritas en el REGAC en Canarias. Deben cumplir además los requisitos del artículo 4 del Real Decreto 906/2022.",
+  "cuantia": "Crédito total de 85.000,00 €. Cubre el 100% del gasto con estos límites: contratación de veterinarios, 0,35 €/colmena; tratamientos contra varroosis, 2,5 €/colmena en el 1er tratamiento y 2,5 €/colmena en el 2º; seguro de responsabilidad civil, 0,30 €/colmena.",
+  "requisitos": [
+   "Explotación apícola inscrita en el Registro de Explotaciones Ganaderas (REGAC)",
+   "Cumplir los requisitos del artículo 4 del Real Decreto 906/2022",
+   "Tener seguro de responsabilidad civil de las colmenas, con el recibo pagado",
+   "Estar al corriente con Hacienda y la Seguridad Social",
+   "Gastos realizados entre el 1 de agosto de 2026 y el 31 de julio de 2027",
+   "Agrupaciones que pidan medicamentos contra la varroosis: autorización para dispensar medicamentos veterinarios"
+  ],
+  "plazo_texto": "Un mes, del 13 de enero de 2027 al 12 de febrero de 2027. La convocatoria está condicionada a que haya crédito suficiente en 2027.",
+  "plazo_fin": "2027-02-12",
+  "como_solicitar": "Solo por vía electrónica, en la sede electrónica del Gobierno de Canarias, con el modelo normalizado (Anexo I) y la documentación exigida.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Canarias",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "949276",
   "plazo_pendiente": false,
   "categoria": "Autónomos y empresas",
@@ -4578,6 +5689,122 @@
    "comunidad": "Illes Balears",
    "provincia": "Illes Balears",
    "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "948944",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "PAÍS VASCO",
+  "publicada": "2026-12-15",
+  "presupuesto": 4948469,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948944",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas extraordinarias por sequía AESE 2026 en el País Vasco",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "vacuno",
+   "ovino_caprino",
+   "equino",
+   "agricultura"
+  ],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Titulares de explotaciones de vacuno de carne, caballos, ovejas o cabras, o de cultivos de patata, alubia, girasol, manzana de sidra y maíz, situadas en el País Vasco.",
+  "cuantia": "Importe por animal o hectárea: 60 € vacuno no lechero (>24 meses), 6 € oveja o cabra (>12 meses), 30 € caballo (>12 meses), 100 €/ha patata de consumo, 150 €/ha patata de siembra, 60 €/ha maíz para alimentación animal, 100 €/ha alubia, 40 €/ha girasol, 40 €/ha manzana de sidra. Máximo 15.000 € por beneficiario. +5 % si la titular es mujer y +5 % si es joven (menor de 41 años). Mínimo 300 €. Presupuesto de 4.948.469 €.",
+  "requisitos": [
+   "Ser titular el 21-06-2026 de una explotación ganadera o agrícola de los subsectores indicados, ubicada en el País Vasco",
+   "Tener domicilio fiscal en el País Vasco",
+   "Ser agricultor activo en la campaña PAC 2026",
+   "Explotación ganadera inscrita en REGA y animales identificados y registrados",
+   "Cumplir los límites de ayudas de minimis agrarias (50.000 € en tres años)",
+   "Haber sufrido pérdidas económicas por la sequía y estar al corriente con Hacienda y la Seguridad Social"
+  ],
+  "plazo_texto": "No hay solicitud ordinaria: la ayuda se calcula de oficio con datos de registros oficiales. Tras la publicación de la propuesta provisional hay 10 días hábiles para alegaciones. Los pagos deben hacerse antes del 31-12-2026.",
+  "plazo_fin": null,
+  "como_solicitar": "Se tramita solo por vía electrónica en «Mi carpeta» de la sede electrónica del Gobierno Vasco (euskadi.eus); la administración calcula la ayuda de oficio y se aporta una declaración responsable.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "País Vasco",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "948864",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "CINTRUÉNIGO",
+  "publicada": "2026-12-15",
+  "presupuesto": 70000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948864",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas al empleo, inversión y alquiler de local en Cintruénigo",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Autónomos, pymes y otras personas físicas o entidades con actividad económica y centro de trabajo en Cintruénigo (Navarra).",
+  "cuantia": "Empleo y autoempleo: 80 €/mes por puesto nuevo (115 €/mes en colectivos concretos), hasta 30.000 € en total. Nueva empresa: 50% de gastos, máximo 1.200 €. Reforma o apertura de local: hasta 20% (máx. 6.000 €); en casco antiguo hasta 40% (máx. 8.000 €); en local industrial, agrícola o ganadero hasta 3% (máx. 30.000 €). Alquiler: hasta 50%, máx. 250 €/mes (350 € en casco antiguo) durante 6 meses.",
+  "requisitos": [
+   "Tener el centro de trabajo en el término municipal de Cintruénigo",
+   "Estar al corriente de pagos con Hacienda, Seguridad Social y el Ayuntamiento",
+   "Tener la licencia de actividad o haberla solicitado",
+   "Mantener el empleo, la inversión o la actividad al menos 3 años (36 meses)",
+   "Empleo: contratar a una persona desempleada inscrita en el Servicio Navarro de Empleo y empadronada en Cintruénigo, con aumento de plantilla",
+   "No ser administración pública ni dedicarse a salones de juego o clubes de alterne"
+  ],
+  "plazo_texto": "Depende de la línea: empleo y autoempleo, 60 días hábiles desde el alta en la Seguridad Social; nueva empresa, 6 meses desde el alta en el IAE; reforma o apertura, 1 año desde la puesta en marcha; alquiler, 6 meses desde la firma del contrato. No hay fecha fija de convocatoria.",
+  "plazo_fin": null,
+  "como_solicitar": "En la sede electrónica del Ayuntamiento de Cintruénigo (obligatoria para empresas y entidades) o, si eres persona física, en el Registro del Ayuntamiento, con los Anexos 1 a 4 (y el 5 en empleo).",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Navarra",
+   "provincia": "Navarra",
+   "municipio": "Cintruénigo"
   },
   "criterios": {
    "edad_min": null,
@@ -5148,6 +6375,113 @@
   "confianza": "media"
  },
  {
+  "id": "948631",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "SAUCEDILLA",
+  "publicada": "2026-12-15",
+  "presupuesto": 100000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948631",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas al fomento del autoempleo en Saucedilla (Cáceres) 2026",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Autónomos y microempresas o pymes que han creado su propio puesto de trabajo, con domicilio fiscal y social en Saucedilla y empadronados allí al menos un año.",
+  "cuantia": "Hasta 2.500,00 € por persona. Si el alta en RETA dura menos del año 2026, se prorratea por días. Si se supera el presupuesto de 100.000,00 €, se reparte entre todos los beneficiarios.",
+  "requisitos": [
+   "Alta en el RETA antes de presentar la solicitud",
+   "Domicilio fiscal y social de la empresa en Saucedilla",
+   "Empadronado en Saucedilla al menos un año antes de la solicitud",
+   "Sin deudas con el Ayuntamiento, otras administraciones, Hacienda ni Seguridad Social",
+   "Acreditar actividad realizada (no basta con estar de alta)"
+  ],
+  "plazo_texto": "10 días hábiles desde el día siguiente a la publicación de la convocatoria en el tablón de anuncios del Ayuntamiento.",
+  "plazo_fin": null,
+  "como_solicitar": "Con el modelo de solicitud (Anexo I) y la documentación, en las oficinas del Ayuntamiento, en la sede electrónica https://saucedilla.sedelectronica.es o por cualquiera de los medios del art. 16.4 de la Ley 39/2015.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Extremadura",
+   "provincia": "Cáceres",
+   "municipio": "Saucedilla"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": 12,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "948621",
+  "plazo_pendiente": true,
+  "categoria": "Empleo y oposiciones",
+  "organismo": "MANCOMUNIDAD BETERRI-BURUNTZA",
+  "publicada": "2026-12-15",
+  "presupuesto": 115000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948621",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones a la contratación de personas desempleadas en Beterri-Buruntza (Gipuzkoa)",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica que contraten a personas desempleadas en la zona de la Mancomunidad Beterri-Buruntza (Gipuzkoa).",
+  "cuantia": "Según bases. Presupuesto total de la convocatoria: 115.000 €.",
+  "requisitos": [
+   "Ser pyme o persona física con actividad económica",
+   "Contratar a una persona desempleada",
+   "Actividad o centro de trabajo en el ámbito de la Mancomunidad Beterri-Buruntza",
+   "Otros requisitos, según bases"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa (BOG) y durante 30 días hábiles.",
+  "plazo_fin": null,
+  "como_solicitar": "Por la sede electrónica de la Mancomunidad Beterri-Buruntza.",
+  "zona": {
+   "ambito": "comarcal",
+   "comunidad": "País Vasco",
+   "provincia": "Gipuzkoa",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
   "id": "948619",
   "plazo_pendiente": false,
   "categoria": "Cultura y deporte",
@@ -5238,6 +6572,60 @@
    "comunidad": "Murcia",
    "provincia": "",
    "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "948469",
+  "plazo_pendiente": true,
+  "categoria": "Consumo local",
+  "organismo": "POSADAS",
+  "publicada": "2026-12-14",
+  "presupuesto": 700,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948469",
+  "sigue_siendo_relevante": true,
+  "titulo": "Concurso de escaparates de Navidad 2026 en Posadas",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Establecimientos comerciales abiertos al público en el municipio de Posadas (Córdoba), ya sean pymes o personas físicas con actividad económica.",
+  "cuantia": "Premios: 1.º 300 € y placa; 2.º 200 € y placa; 3.º 100 € y placa; 100 € al escaparate con más «Me gusta» en redes. No son acumulables. Total máximo: 700 €.",
+  "requisitos": [
+   "Tener un establecimiento comercial abierto al público en Posadas",
+   "Presentar la solicitud de participación según el modelo de las bases",
+   "Tener el escaparate decorado con temática navideña y expuesto desde el 21 de diciembre de 2026",
+   "Estar al corriente de obligaciones con Hacienda, Seguridad Social y Hacienda Local",
+   "Para el premio de redes: publicar foto con el hashtag #EscaparatesQueBrillanPosadas y etiquetar al Ayuntamiento"
+  ],
+  "plazo_texto": "5 días naturales a contar desde el día siguiente a la publicación de las bases en el BOP.",
+  "plazo_fin": null,
+  "como_solicitar": "Con el modelo de solicitud, por Registro Electrónico de la Sede Electrónica del Ayuntamiento de Posadas o directamente en el área de Desarrollo Local del Ayuntamiento.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Andalucía",
+   "provincia": "Córdoba",
+   "municipio": "Posadas"
   },
   "criterios": {
    "edad_min": null,
@@ -5490,6 +6878,61 @@
   "confianza": "alta"
  },
  {
+  "id": "948335",
+  "plazo_pendiente": false,
+  "categoria": "Empleo y oposiciones",
+  "organismo": "GERNIKA-LUMO",
+  "publicada": "2026-12-14",
+  "presupuesto": 179705,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948335",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a empresas por contratar en Busturialdea (Gernika-Lumo) 2026-2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Empresas, autónomos, comunidades de bienes y sociedades civiles con centro de trabajo y actividad en la comarca de Busturialdea que contraten a personas desempleadas de la comarca.",
+  "cuantia": "Contrato indefinido a jornada completa: 8.000 € (10.000 € si la persona es perceptora de RGI/IMV, menor de 35, parada de larga duración o mayor de 55). Contratos temporales de artistas y personal técnico de espectáculos: 3.000 € (3 meses) o 6.000 € (6 meses o más), y 7.500 € para colectivos prioritarios. +10 % si se contrata a una mujer. Presupuesto total: 179.705,00 €.",
+  "requisitos": [
+   "Centro de trabajo y actividad económica en la comarca de Busturialdea",
+   "Contratar a una persona desempleada, inscrita en Lanbide el día anterior al contrato y residente en Busturialdea",
+   "El contrato debe suponer creación neta de empleo sobre la plantilla media de los 6 meses anteriores",
+   "Contrato indefinido (o temporal de mínimo 3 meses para artistas y técnicos de espectáculos), con jornada mínima del 50 %",
+   "Estar al corriente con Hacienda y Seguridad Social y mantener el empleo al menos un año",
+   "No contratar a cónyuge ni parientes hasta segundo grado del empresario"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Bizkaia hasta el 28 de febrero de 2027. La justificación se presenta antes del 31 de julio de 2027.",
+  "plazo_fin": "2027-02-28",
+  "como_solicitar": "Por sede electrónica del Ayuntamiento de Gernika-Lumo (www.gernika-lumo.eus), con el Anexo I y la documentación de la empresa y de la persona contratada.",
+  "zona": {
+   "ambito": "comarcal",
+   "comunidad": "País Vasco",
+   "provincia": "Bizkaia",
+   "municipio": "Gernika-Lumo"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
   "id": "948307",
   "plazo_pendiente": false,
   "categoria": "Consumo local",
@@ -5542,6 +6985,174 @@
    "requiere_explotacion": null
   },
   "confianza": "media"
+ },
+ {
+  "id": "948255",
+  "plazo_pendiente": true,
+  "categoria": "Cultura y deporte",
+  "organismo": "PRINCIPADO DE ASTURIAS",
+  "publicada": "2026-12-11",
+  "presupuesto": 496000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948255",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones para festivales culturales en Asturias 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Profesionales (personas físicas) y empresas con domicilio social en Asturias que se dedican profesionalmente a organizar festivales y están de alta en el IAE. También hay líneas para entidades sin ánimo de lucro y entidades locales.",
+  "cuantia": "Hasta 25.000 € por proyecto, sin pasar del 60 % del presupuesto. Líneas para profesionales y empresas: festivales de más de 30.000 € hasta 250.000 € (bolsa de 100.000 €) y festivales de más de 6.000 € hasta 30.000 € (bolsa de 81.000 €). Presupuesto total de la convocatoria: 496.000 €.",
+  "requisitos": [
+   "Domicilio social en Asturias y actividad principal en el Principado",
+   "Dedicarse profesionalmente a organizar festivales y estar de alta en el IAE",
+   "Un solo proyecto por solicitante",
+   "Cumplir el artículo 13 de la Ley General de Subvenciones (sin prohibiciones, al corriente con Hacienda y Seguridad Social)",
+   "Actividad terminada antes del 31 de octubre de 2027",
+   "Obtener al menos 50 puntos en la valoración"
+  ],
+  "plazo_texto": "20 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "plazo_fin": null,
+  "como_solicitar": "Con la ficha de servicio AYUD0482T01 en la sede electrónica www.asturias.es; las personas físicas pueden presentarla también por los medios del artículo 16 de la Ley 39/2015.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Asturias",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "948253",
+  "plazo_pendiente": true,
+  "categoria": "Cultura y deporte",
+  "organismo": "PRINCIPADO DE ASTURIAS",
+  "publicada": "2026-12-11",
+  "presupuesto": 48000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948253",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones a la creación literaria 2027 en Asturias",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "particulares",
+   "autonomos"
+  ],
+  "sectores_agrarios": [],
+  "publico": "ambos",
+  "solo_para": "",
+  "para_quien": "Personas físicas mayores de edad, asturianas o residentes en Asturias, que quieran escribir una obra original e inédita. Hay dos líneas: profesionales (autónomos de alta en el IAE) y no profesionales.",
+  "cuantia": "3.000 € por beneficiario y proyecto. Máximo 8 ayudas en cada línea. Presupuesto total: 48.000 €.",
+  "requisitos": [
+   "Ser mayor de edad y asturiano o residente en Asturias",
+   "Línea 1: estar de alta en el IAE y en autónomos como profesional de la cultura. Línea 2: no estarlo",
+   "Presentar un proyecto de obra original e inédita en castellano, asturiano o eonaviego",
+   "Modalidades: narrativa, poesía, teatro, cómic, ensayo o literatura juvenil, con una extensión mínima",
+   "No presentar obras ya publicadas, autopublicadas ni presentadas a otros concursos o ayudas",
+   "Estar al corriente con Hacienda y la Seguridad Social"
+  ],
+  "plazo_texto": "20 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "plazo_fin": null,
+  "como_solicitar": "Por la sede electrónica de www.asturias.es (fichas AYUD0439T01 para profesionales y AYUD0439T02 para no profesionales) o presencialmente según el artículo 16 de la Ley 39/2015.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Asturias",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": 18,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "948197",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "CABILDO INSULAR DE EL HIERRO",
+  "publicada": "2026-12-11",
+  "presupuesto": 10000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948197",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvención gastos veterinarios en explotaciones ganaderas de El Hierro",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "vacuno",
+   "ovino_caprino"
+  ],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Personas físicas o jurídicas titulares de explotaciones ganaderas en la isla de El Hierro que contraten servicios de veterinarios colegiados.",
+  "cuantia": "100% de los gastos subvencionables, con un máximo de 1.000,00 € por beneficiario y explotación. Crédito total: 10.000,00 € (si no alcanza, se reparte proporcionalmente).",
+  "requisitos": [
+   "Residir en El Hierro y ser titular de una explotación ganadera en la isla",
+   "Tener el REGA actualizado",
+   "Tener los animales (ovino, caprino y bovino) identificados e inscritos en el RIIA",
+   "Gastos prestados por veterinario colegiado, con factura detallada, receta y anotación en el libro de explotación",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social, y haber justificado ayudas anteriores del Cabildo"
+  ],
+  "plazo_texto": "10 días hábiles desde el día siguiente a la publicación de las bases en el Boletín Oficial de la Provincia de Santa Cruz de Tenerife. Los gastos deben realizarse entre el 1 de enero y el 31 de diciembre de 2026; la justificación se presenta hasta el 31 de enero de 2027.",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía electrónica en la sede electrónica del Cabildo de El Hierro (https://elhierro.sedelectronica.es) con el modelo normalizado de solicitud.",
+  "zona": {
+   "ambito": "provincial",
+   "comunidad": "Canarias",
+   "provincia": "Santa Cruz de Tenerife",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "alta"
  },
  {
   "id": "948188",
@@ -5713,6 +7324,64 @@
   "confianza": "alta"
  },
  {
+  "id": "948040",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "PASO, EL",
+  "publicada": "2026-12-11",
+  "presupuesto": 20000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948040",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a explotaciones ganaderas de El Paso (La Palma)",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "vacuno",
+   "ovino_caprino"
+  ],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Titulares de explotaciones de ganado bovino, ovino y caprino registradas en el municipio de El Paso.",
+  "cuantia": "Presupuesto total de 20.000 €. La ayuda individual depende del número de cabezas de ganado acreditadas; el importe exacto, según bases.",
+  "requisitos": [
+   "Explotación de bovino, ovino o caprino registrada en El Paso",
+   "Estar al corriente con Hacienda, Seguridad Social y reintegros",
+   "No tener prohibiciones del artículo 13 de la Ley General de Subvenciones",
+   "Cumplir el régimen de minimis",
+   "Acreditar el número de cabezas de ganado"
+  ],
+  "plazo_texto": "10 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial. Si alguna publicación exigida es posterior, empieza tras la última.",
+  "plazo_fin": null,
+  "como_solicitar": "Con el Anexo I y la documentación de las Bases, por la sede electrónica del Ayuntamiento (https://sede.elpaso.es/), el Registro General u otros medios admitidos.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Canarias",
+   "provincia": "Santa Cruz de Tenerife",
+   "municipio": "El Paso"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "948018",
   "plazo_pendiente": false,
   "categoria": "Campo y ganadería",
@@ -5828,6 +7497,116 @@
   "confianza": "media"
  },
  {
+  "id": "947969",
+  "plazo_pendiente": true,
+  "categoria": "Consumo local",
+  "organismo": "IRURA",
+  "publicada": "2026-12-11",
+  "presupuesto": 5000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947969",
+  "sigue_siendo_relevante": true,
+  "titulo": "Bonos de compra para comercios y bares de Irura",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "Establecimientos de comercio, hostelería y servicios de Irura",
+  "para_quien": "Comercios, bares y pequeños servicios con local abierto en Irura (personas físicas o jurídicas) que se adhieran a la campaña de bonos de compra. La ciudadanía compra los bonos en el Ayuntamiento y los gasta en estos establecimientos.",
+  "cuantia": "El Ayuntamiento subvenciona el 20% de los bonos, hasta 50 € por persona. Paga a cada establecimiento el 100% del valor de los bonos canjeados. Presupuesto total: 5.000 €.",
+  "requisitos": [
+   "Tener abierto un comercio, bar o pequeño servicio en un local de Irura",
+   "Estar dado de alta en el Impuesto de Actividades Económicas",
+   "Estar al corriente con la Hacienda Foral, la Seguridad Social y el Ayuntamiento",
+   "Presentar la solicitud y la declaración responsable de adhesión (anexos 1 y 2)",
+   "Aportar datos bancarios (anexo 3) y DNI o CIF"
+  ],
+  "plazo_texto": "5 días hábiles desde el día siguiente a la publicación de las bases en el Boletín Oficial de Gipuzkoa. La justificación final se presenta hasta el 31 de marzo de 2027.",
+  "plazo_fin": null,
+  "como_solicitar": "Por el registro electrónico o presencialmente en el Ayuntamiento de Irura (www.irura.eus), con los anexos 1, 2 y 3.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "País Vasco",
+   "provincia": "Gipuzkoa",
+   "municipio": "Irura"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "947962",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "EXTREMADURA",
+  "publicada": "2026-12-11",
+  "presupuesto": 260000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947962",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a cotos privados de caza en Extremadura",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "Titulares de cotos de caza (privados o sociedades locales de cazadores)",
+  "para_quien": "Personas físicas o jurídicas titulares de cotos privados de caza en Extremadura que hagan mejoras para la caza. También pueden pedirla las sociedades locales de cazadores de cotos sociales.",
+  "cuantia": "Cubre el 80% del gasto subvencionable, con un máximo de 20.000 € por solicitud. Hay topes por unidad: 9.381,88 € por núcleo de aclimatación de conejos, 514,66 € por vivar, 900 € por introducción de conejos, 267,78 € por comedero-bebedero, 247,84 € por comedero de jabalí y 2.349,30 € por punto de agua. Crédito de la línea de cotos privados: 300.000 €.",
+  "requisitos": [
+   "Ser titular de un coto de caza con autorización en vigor y sin aprovechamientos suspendidos",
+   "Estar al corriente con Hacienda estatal, Hacienda de Extremadura y Seguridad Social",
+   "No estar en los casos que impiden ser beneficiario (art. 12 Ley 6/2011)",
+   "Hacer solo actuaciones de la convocatoria (vivares, conejos, comederos-bebederos, comederos de jabalí, puntos de agua, núcleos de aclimatación) acordes con el plan técnico de caza",
+   "Alcanzar al menos 5 puntos en la valoración",
+   "No haber recibido otras ayudas para la misma finalidad"
+  ],
+  "plazo_texto": "20 días hábiles desde el día siguiente a la publicación de la convocatoria en el Diario Oficial de Extremadura.",
+  "plazo_fin": null,
+  "como_solicitar": "Con el modelo del Anexo I, por la sede electrónica de la Junta de Extremadura (https://www.juntaex.es/w/0667723) o en las Oficinas de Asistencia a la Ciudadanía y otros registros.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Extremadura",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "media"
+ },
+ {
   "id": "947930",
   "plazo_pendiente": false,
   "categoria": "Empleo y oposiciones",
@@ -5929,6 +7708,61 @@
    "requiere_desempleo": null,
    "requiere_estudiante": null,
    "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "947820",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "SEVILLA",
+  "publicada": "2026-12-10",
+  "presupuesto": 150000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947820",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a comercios afectados por obras del carril bus, Sevilla",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "Negocios en las calles y números afectados por las obras del carril bus Santa Justa-Plaza del Duque de la Victoria",
+  "para_quien": "Microempresas, autónomos, sociedades civiles, comunidades de bienes y sociedades con un local abierto al público, a pie de calle y en planta baja, en las zonas de Sevilla afectadas por las obras del carril bus.",
+  "cuantia": "Importe máximo fijo por establecimiento según su zona, entre 400,00 € y 2.400,00 €. Crédito total: 150.000,00 €.",
+  "requisitos": [
+   "Ser microempresa (menos de 10 personas y volumen de negocios o balance de hasta 2 millones de euros)",
+   "Ser propietario o arrendatario de un local abierto al público, a pie de calle y en planta baja, en una zona afectada",
+   "Haber mantenido la actividad sin interrupción desde un mes antes del inicio de la afectación de su zona hasta la solicitud",
+   "Tener las licencias o autorizaciones municipales de la actividad",
+   "Estar al corriente con Hacienda y la Seguridad Social",
+   "No ser banca, hotel, alojamiento turístico, aseguradora, gestoría, despacho profesional, servicio sanitario ni construcción o promoción inmobiliaria"
+  ],
+  "plazo_texto": "20 días hábiles desde el día siguiente a la publicación del extracto en el BOP de Sevilla.",
+  "plazo_fin": null,
+  "como_solicitar": "Por el Registro Electrónico de la sede electrónica del Ayuntamiento de Sevilla o en las oficinas de asistencia en materia de registro, con el modelo del Anexo I y la documentación exigida.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Andalucía",
+   "provincia": "Sevilla",
+   "municipio": "Sevilla"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
    "meses_empadronamiento": null,
    "limite_ingresos": null,
    "limite_patrimonio": null,
@@ -6159,6 +7993,127 @@
   "confianza": "alta"
  },
  {
+  "id": "947715",
+  "plazo_pendiente": false,
+  "categoria": "Campo y ganadería",
+  "organismo": "GALICIA",
+  "publicada": "2026-12-10",
+  "presupuesto": 2092540,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947715",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a la sucesión de explotaciones agrarias en Galicia 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "agricultura",
+   "vacuno",
+   "ovino_caprino",
+   "porcino",
+   "avicola",
+   "apicultura",
+   "equino",
+   "jovenes_agricultores"
+  ],
+  "publico": "autonomos",
+  "solo_para": "Jefes de explotación agraria que cesan y ceden su explotación a otra persona (cedentes)",
+  "para_quien": "Agricultores y ganaderos de Galicia que se jubilan o tienen incapacidad permanente y ceden su explotación a otra persona que no sea familiar de primer grado, mediante un proyecto de cooperación. La persona cesionaria debe tener entre 18 y 55 años.",
+  "cuantia": "Pago anual durante 5 años según el tamaño de la explotación: 60 × (PET − 1.500) al año, con un máximo de 6.000 € al año y 30.000 € en total. Presupuesto total: 2.092.540 €.",
+  "requisitos": [
+   "Ser agricultor activo y titular de una explotación con producción estándar total (PET) de al menos 8.000 €",
+   "Haber estado de alta en el Reaga como titular de explotación 5 años seguidos antes de la solicitud",
+   "No tener más de 70 años y cotizar a la Seguridad Social por la actividad agraria",
+   "Poder jubilarse (o tener incapacidad permanente) en un máximo de 6 meses desde la solicitud",
+   "Firmar un proyecto de cooperación con una persona cesionaria que no sea familiar de primer grado",
+   "Tener la explotación inscrita en el Banco de Explotaciones o solicitar su inclusión un mes antes del fin del plazo"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación de la orden en el DOG hasta el 31 de marzo de 2027.",
+  "plazo_fin": "2027-03-31",
+  "como_solicitar": "Solo por vía electrónica, con el formulario de la sede electrónica de la Xunta (https://sede.xunta.gal) a través de la aplicación XEAGA; las oficinas rurales informan y asesoran.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": 70,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "947684",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "CASTILLA-LA MANCHA",
+  "publicada": "2026-12-10",
+  "presupuesto": 1190873,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947684",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas FEMPA transformación y comercialización de pesca en Castilla-La Mancha",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [
+   "pesca_acuicultura"
+  ],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Personas físicas o sociedades con tamaño de pyme, titulares (o futuros titulares) de industrias de transformación o comercialización de productos de la pesca y la acuicultura en Castilla-La Mancha. Quedan excluidas sociedades civiles, comunidades de bienes y agrupaciones sin personalidad jurídica.",
+  "cuantia": "50% del presupuesto subvencionable del proyecto. El presupuesto máximo subvencionable por proyecto es de 2.000.000 €. Presupuesto total de la convocatoria: 1.190.873 €.",
+  "requisitos": [
+   "Ser pyme y titular de una industria de transformación o comercialización de productos de la pesca y la acuicultura en Castilla-La Mancha (o futuro titular de una nueva)",
+   "Inscribir la industria en el Registro de Industrias Agroalimentarias de Castilla-La Mancha (o comprometerse a hacerlo si es nueva)",
+   "Disponer del terreno donde se harán las inversiones, si hay obra nueva, ampliación u ocupación de suelo",
+   "Estar al corriente con Hacienda y Seguridad Social, y no ser empresa en crisis",
+   "Mantener la actividad y los activos subvencionados 3 años tras el pago final",
+   "Alcanzar una puntuación mínima de 21,67 puntos en los criterios de selección"
+  ],
+  "plazo_texto": "2 meses desde el día siguiente a la publicación del extracto de la convocatoria en la Base de Datos Nacional de Subvenciones y en el DOCM.",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía telemática con firma electrónica en la sede electrónica de la Junta de Castilla-La Mancha (www.jccm.es), dirigida a la Delegación Provincial de Agricultura de la provincia donde esté el establecimiento.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "947512",
   "plazo_pendiente": false,
   "categoria": "Otras",
@@ -6325,6 +8280,60 @@
   "confianza": "alta"
  },
  {
+  "id": "947470",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "REGIÓN DE MURCIA",
+  "publicada": "2026-12-09",
+  "presupuesto": 21000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947470",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas para la feria NAVDEX Abu Dhabi 2027 (Murcia)",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "pymes",
+   "autonomos"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y autónomos con la actividad del proyecto en la Región de Murcia, de sectores de defensa, seguridad y tecnología naval (según CNAE indicados). Máximo 6 empresas beneficiarias.",
+  "cuantia": "Hasta 3.500 € de subvención bruta por beneficiario (80 % de intensidad). Presupuesto total: 21.000 €. Se puede pedir un anticipo de hasta el 100 % sin garantía.",
+  "requisitos": [
+   "Ser pyme o autónomo con la actividad del proyecto en la Región de Murcia",
+   "Tener una actividad con CNAE incluido en la convocatoria (metal, electrónica, maquinaria, naval, informática, comercio al por mayor, ingeniería, I+D, etc.)",
+   "Pagar la cuota de participación de 800 € + IVA y adjuntar el justificante a la solicitud",
+   "Disponer de certificado electrónico para presentar la solicitud por vía telemática",
+   "No ser empresa de producción primaria de pesca o acuicultura"
+  ],
+  "plazo_texto": "6 días hábiles desde el día siguiente a la publicación del extracto en el BORM. La fecha exacta depende de esa publicación.",
+  "plazo_fin": null,
+  "como_solicitar": "Por medios electrónicos en la sede electrónica del Instituto de Fomento (https://sede.institutofomentomurcia.es/infodirecto), con certificado electrónico.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Murcia",
+   "provincia": "Murcia",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "947402",
   "plazo_pendiente": false,
   "categoria": "Campo y ganadería",
@@ -6384,6 +8393,61 @@
    "limite_patrimonio": null,
    "requiere_vivienda_rural": null,
    "requiere_explotacion": true
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "947369",
+  "plazo_pendiente": true,
+  "categoria": "Vivienda",
+  "organismo": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+  "publicada": "2026-12-09",
+  "presupuesto": 42000000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947369",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a la construcción industrializada de vivienda para empresas en toda España",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "pymes",
+   "autonomos"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "Sociedades mercantiles con al menos 2 años de actividad en construcción industrializada de vivienda",
+  "para_quien": "Sociedades mercantiles constituidas en España con actividad en construcción industrializada de vivienda. La Línea 1 es solo para micropymes, pequeñas y medianas empresas. La Línea 3 admite empresas de cualquier tamaño. No pueden pedirla las administraciones ni el sector público.",
+  "cuantia": "Línea 1 (innovación en procesos): hasta el 50 % de los costes y un máximo de 5.000.000 € por proyecto; el proyecto debe tener un presupuesto mínimo de 500.000 €. Línea 3 (validación técnica de productos): hasta el 100 % de los costes y un máximo de 50.000 € por proyecto; presupuesto mínimo de 35.000 €. El presupuesto total es de 45.000.000 € (42 millones para la Línea 1 y 3 millones para la Línea 3).",
+  "requisitos": [
+   "Ser sociedad mercantil constituida en España e inscrita en el registro, y no formar parte del sector público",
+   "Acreditar al menos 2 años de actividad en construcción industrializada de vivienda",
+   "Haber depositado en el Registro Mercantil las cuentas anuales de los dos últimos ejercicios (auditadas si es obligatorio)",
+   "Línea 1: ser micropyme, pequeña o mediana empresa y no estar en crisis",
+   "Realizar el proyecto en España, en un mismo establecimiento industrial",
+   "Presentar la solicitud antes de empezar el proyecto"
+  ],
+  "plazo_texto": "Dos meses desde el día siguiente a la publicación del extracto de la convocatoria en el BOE.",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía electrónica en el registro de la sede electrónica del Ministerio de Vivienda y Agenda Urbana, con firma electrónica del representante legal y siguiendo la Guía de Solicitud.",
+  "zona": {
+   "ambito": "estatal",
+   "comunidad": "",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
   },
   "confianza": "alta"
  },
@@ -6881,6 +8945,60 @@
   "confianza": "alta"
  },
  {
+  "id": "947117",
+  "plazo_pendiente": true,
+  "categoria": "Transporte",
+  "organismo": "SANTIAGO DEL TEIDE",
+  "publicada": "2026-12-06",
+  "presupuesto": 50000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947117",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvención vehículos bajas emisiones para autotaxi en Santiago del Teide",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "Titulares de licencia municipal de autotaxi de Santiago del Teide",
+  "para_quien": "Personas físicas con licencia municipal de autotaxi en vigor en Santiago del Teide que compren un vehículo CERO o ECO nuevo, Km 0 o de segunda mano reciente.",
+  "cuantia": "25 % del coste sin impuestos, con máximos de 5.000 € (nuevo 5 plazas CERO/ECO), 2.500 € (segunda mano), 6.000 € (nuevo 7-9 plazas), 3.500 € (segunda mano 7-9 plazas), 2.500 € (nuevo GLP/GNC) y 1.250 € (usado GLP/GNC). 1.000 € más si el vehículo está adaptado para movilidad reducida. Presupuesto total: 50.000,00 €.",
+  "requisitos": [
+   "Tener licencia municipal de autotaxi en vigor en Santiago del Teide",
+   "Estar al corriente con Hacienda, Seguridad Social y Hacienda municipal",
+   "Comprar el vehículo entre el 1 de enero de 2026 y el fin del plazo de solicitud",
+   "Vehículo CERO o ECO (también híbrido, GLP o GNC), nuevo, Km 0 o de segunda mano con máximo 2 años y menos de 15.000 km",
+   "Pago total por banco, sin efectivo, y mantener el vehículo como taxi 4 años o 300.000 km",
+   "Una sola solicitud por titular de licencia"
+  ],
+  "plazo_texto": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Santa Cruz de Tenerife.",
+  "plazo_fin": null,
+  "como_solicitar": "Preferentemente en la sede electrónica del Ayuntamiento (https://sede.santiagodelteide.es/) con el modelo de solicitud, factura, justificante de pago, permiso de circulación y ficha técnica.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Canarias",
+   "provincia": "Santa Cruz de Tenerife",
+   "municipio": "Santiago del Teide"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "947054",
   "plazo_pendiente": false,
   "categoria": "Cultura y deporte",
@@ -7040,6 +9158,61 @@
   "confianza": "alta"
  },
  {
+  "id": "946938",
+  "plazo_pendiente": true,
+  "categoria": "Energía y suministros",
+  "organismo": "ZORITA DE LOS CANES",
+  "publicada": "2026-12-04",
+  "presupuesto": 9819.59,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946938",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a la factura de luz en Zorita de los Canes 2026",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "particulares",
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "ambos",
+  "solo_para": "",
+  "para_quien": "Vecinos empadronados en Zorita de los Canes desde hace al menos 6 meses, y autónomos y pymes con actividad y domicilio fiscal en el municipio desde hace al menos 6 meses.",
+  "cuantia": "Hasta 500,00 € por solicitud de particulares y hasta 2.000,00 € por solicitud de autónomos o pymes, sin IVA y dentro del gasto acreditado. Crédito total: 9.819,59 €.",
+  "requisitos": [
+   "Estar empadronado en la vivienda de Zorita de los Canes por la que se pide, con 6 meses de antigüedad (particulares).",
+   "Autónomos y pymes: actividad y domicilio fiscal en Zorita de los Canes con 6 meses de antigüedad.",
+   "Facturas de luz entre el 1/12/2025 y el 30/11/2026, pagadas y sin contar el IVA.",
+   "Una sola ayuda por vivienda; las facturas deben estar a nombre del titular de la vivienda (o cónyuge, hijo o progenitor con prueba del vínculo).",
+   "Estar al corriente de pago con el Ayuntamiento, Hacienda y la Seguridad Social."
+  ],
+  "plazo_texto": "20 días hábiles desde el día siguiente a la publicación del extracto en el BOP de Guadalajara.",
+  "plazo_fin": null,
+  "como_solicitar": "Con el modelo del Anexo I y la declaración del Anexo II, dirigidos al Alcalde, en el Registro del Ayuntamiento o por los medios del art. 16.4 de la Ley 39/2015.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "Guadalajara",
+   "municipio": "Zorita de los Canes"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": 6,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "946901",
   "plazo_pendiente": false,
   "categoria": "Autónomos y empresas",
@@ -7094,6 +9267,61 @@
   "confianza": "alta"
  },
  {
+  "id": "946819",
+  "plazo_pendiente": true,
+  "categoria": "Empleo y oposiciones",
+  "organismo": "PRINCIPADO DE ASTURIAS",
+  "publicada": "2026-12-03",
+  "presupuesto": 724726,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946819",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvención por contratar jóvenes desempleados en Asturias",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "PYMEs y autónomos con centro de trabajo en Asturias que contraten de forma indefinida a una persona desempleada de 16 a 29 años inscrita en el SEPEPA.",
+  "cuantia": "12.800 € por contrato indefinido a jornada completa (proporcional si es a tiempo parcial). Máximo 38.400 € por solicitud y beneficiario.",
+  "requisitos": [
+   "Ser PYME con centro de trabajo en el Principado de Asturias",
+   "Contrato indefinido por escrito, no fijo discontinuo, a persona de 16 a 29 años inscrita como desempleada al menos desde el día anterior",
+   "Contrato firmado entre el 1 de enero y el 30 de septiembre de 2027",
+   "Aumentar la plantilla respecto a la media de los 12 meses anteriores",
+   "Mantener el empleo al menos 18 meses",
+   "No contratar a socios, administradores ni familiares hasta segundo grado"
+  ],
+  "plazo_texto": "10 días hábiles desde el día siguiente a la firma del contrato. Hay tres periodos de selección en 2027 (ene-mar, abr-jun, jul-sep).",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía electrónica en https://miprincipado.asturias.es, ficha AYUD0585T01.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Asturias",
+   "provincia": "Asturias",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": 16,
+   "edad_max": 29,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": true,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "946783",
   "plazo_pendiente": false,
   "categoria": "Cultura y deporte",
@@ -7136,6 +9364,122 @@
    "requiere_hijos": null,
    "requiere_alquiler": null,
    "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "946763",
+  "plazo_pendiente": true,
+  "categoria": "Vivienda",
+  "organismo": "GUADALAJARA",
+  "publicada": "2026-12-03",
+  "presupuesto": 50000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946763",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvención estudios arqueológicos previos a obra en Casco Antiguo de Guadalajara",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "propietarios_vivienda",
+   "comunidades_propietarios",
+   "particulares",
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "ambos",
+  "solo_para": "",
+  "para_quien": "Propietarios únicos de solares o edificios, comunidades de propietarios, titulares de un derecho de ocupación, promotores autorizados por los propietarios y Agentes Edificadores del Casco Antiguo de Guadalajara.",
+  "cuantia": "Hasta el 90% de los primeros 6.000,00 € del presupuesto y hasta el 50% del resto. Crédito total estimado: 50.000,00 €, que se reparte entre los solicitantes si no alcanza. No se subvencionan impuestos ni tributos.",
+  "requisitos": [
+   "Obra de edificación o rehabilitación en el Casco Antiguo de Guadalajara",
+   "Ser propietario, titular de un derecho de ocupación, promotor autorizado o Agente Edificador",
+   "Estudio arqueológico autorizado y programado por la Consejería de patrimonio histórico de Castilla-La Mancha",
+   "Estar al corriente con Hacienda, Seguridad Social y el Ayuntamiento",
+   "Haber justificado las subvenciones anteriores del mismo tipo",
+   "Una sola solicitud por interesado"
+  ],
+  "plazo_texto": "Un mes desde el día siguiente a la publicación del extracto en el BOP de Guadalajara.",
+  "plazo_fin": null,
+  "como_solicitar": "Por la sede electrónica del Ayuntamiento de Guadalajara con el modelo normalizado 1139 y la documentación del inmueble y de la autorización autonómica.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "Guadalajara",
+   "municipio": "Guadalajara"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": true,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "946746",
+  "plazo_pendiente": true,
+  "categoria": "Vivienda",
+  "organismo": "GUADALAJARA",
+  "publicada": "2026-12-03",
+  "presupuesto": 100000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946746",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones obras en el Casco Antiguo de Guadalajara",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "particulares",
+   "autonomos",
+   "pymes",
+   "propietarios_vivienda",
+   "comunidades_propietarios"
+  ],
+  "sectores_agrarios": [],
+  "publico": "ambos",
+  "solo_para": "",
+  "para_quien": "Propietarios, comunidades de propietarios, cooperativas, titulares de un derecho de ocupación y empresas autorizadas por los propietarios que hagan obras de nueva construcción, sustitución o rehabilitación en el Casco Antiguo de Guadalajara.",
+  "cuantia": "Hasta el 5% del presupuesto de ejecución material (máximo 35 €/m² construido sobre rasante en obra nueva o sustitución), más un 5% adicional si la obra cumple criterios de eficiencia energética. Presupuesto total estimado: 100.000,00 €. Si hay crédito sobrante, se puede llegar hasta el 20%.",
+  "requisitos": [
+   "Obra en el ámbito del Casco Antiguo de Guadalajara, con licencia urbanística o declaración responsable",
+   "Ser propietario, titular de un derecho de ocupación o promotor autorizado por los propietarios",
+   "Estar al corriente con Hacienda, la Seguridad Social y el Ayuntamiento",
+   "Haber justificado las subvenciones municipales de años anteriores",
+   "Para el 5% adicional: certificado energético clase A (obra nueva) o reducción de la demanda energética de al menos un 30% (rehabilitación)",
+   "No tener otra subvención del Ayuntamiento para el mismo proyecto"
+  ],
+  "plazo_texto": "Un mes desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Guadalajara.",
+  "plazo_fin": null,
+  "como_solicitar": "Por la sede electrónica del Ayuntamiento de Guadalajara (https://sedeelectronica.guadalajara.es) con el modelo normalizado 1139 y la documentación del inmueble y las obras.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "Guadalajara",
+   "municipio": "Guadalajara"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": true,
    "requiere_discapacidad": null,
    "requiere_desempleo": null,
    "requiere_estudiante": null,
@@ -7317,6 +9661,69 @@
   "confianza": "media"
  },
  {
+  "id": "946637",
+  "plazo_pendiente": false,
+  "categoria": "Campo y ganadería",
+  "organismo": "DIPUTACIÓN PROV. DE GIRONA",
+  "publicada": "2026-12-03",
+  "presupuesto": 403500,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946637",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones proyectos Parque Natural del Montseny (Girona) 2027-2028",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "particulares",
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias",
+   "propietarios_vivienda"
+  ],
+  "sectores_agrarios": [
+   "agricultura",
+   "forestal",
+   "vacuno",
+   "ovino_caprino",
+   "ecologico"
+  ],
+  "publico": "ambos",
+  "solo_para": "",
+  "para_quien": "Propietarios, agricultores, ganaderos, titulares forestales, empresas de servicios y vecinos con proyectos dentro del Parque Natural y Reserva de la Biosfera del Montseny (parte de Girona).",
+  "cuantia": "Presupuesto total de 403.500,00 € (ampliable hasta un 50 %). El importe por solicitud depende de la línea y de la puntuación; según bases.",
+  "requisitos": [
+   "Actuación dentro del Parque Natural y Reserva de la Biosfera del Montseny",
+   "Encajar en una de las líneas: forestal, agrícola y ganadera, empresas de servicios, vivienda y patrimonio, biomasa y eficiencia energética, reservas forestales, aguas pluviales, etc.",
+   "Actuaciones hechas desde el 1 de octubre de 2027 hasta el fin del plazo de justificación (29 de septiembre de 2028)",
+   "Justificar los gastos una vez acabada la actuación",
+   "Si hay más solicitudes que fondos, solo una subvención por finca"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación de la convocatoria en el BOPG hasta el 12 de febrero de 2027 según el texto de la convocatoria (los datos oficiales indican 31 de octubre de 2028).",
+  "plazo_fin": "2027-02-12",
+  "como_solicitar": "Por la plataforma en línea del Portal de subvenciones de la Diputació de Girona (https://seu.ddgi.cat/subvencions); las personas físicas también pueden hacerlo presencialmente en el Registro General (Girona).",
+  "zona": {
+   "ambito": "provincial",
+   "comunidad": "Cataluña",
+   "provincia": "Girona",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
   "id": "946613",
   "plazo_pendiente": false,
   "categoria": "Autónomos y empresas",
@@ -7370,6 +9777,60 @@
    "requiere_explotacion": null
   },
   "confianza": "media"
+ },
+ {
+  "id": "946590",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "REGIÓN DE MURCIA",
+  "publicada": "2026-12-03",
+  "presupuesto": 250000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946590",
+  "sigue_siendo_relevante": true,
+  "titulo": "Cheque Internacionalización para pymes de la Región de Murcia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "pymes",
+   "autonomos"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica de la Región de Murcia que contraten servicios externos de internacionalización. Los beneficiarios exactos son los del artículo 2 de la Orden de 7 de mayo de 2024.",
+  "cuantia": "Subvención del 70% de los costes elegibles, con 15 puntos más (85%) si la actividad está en ámbitos de la RIS4 Murcia. Máximo: 10.000 € (servicios profesionales en mercados exteriores), 6.000 € (diagnóstico y estrategia) u 8.000 € (mercados públicos internacionales y compras corporativas).",
+  "requisitos": [
+   "Ser pyme o persona física con actividad económica en la Región de Murcia",
+   "Contratar el servicio a un proveedor externo especializado",
+   "Aportar con la solicitud al menos 3 certificados de buena ejecución del proveedor, de los últimos 5 años",
+   "No repetir proveedor ya elegido por 10 empresas que solicitaron antes",
+   "Para servicios en mercados exteriores: no tener ayuda previa para el mismo servicio y mercado"
+  ],
+  "plazo_texto": "Desde las 9:00 h del día siguiente a la publicación del extracto en el BORM hasta las 23:59 h del 30 de abril de 2027.",
+  "plazo_fin": "2027-04-30",
+  "como_solicitar": "Por vía electrónica en la sede del Instituto de Fomento de la Región de Murcia (https://sede.institutofomentomurcia.es), con los modelos normalizados.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Murcia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
  },
  {
   "id": "946559",
@@ -7577,6 +10038,173 @@
    "comunidad": "Castilla y León",
    "provincia": "",
    "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "946487",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "PRINCIPADO DE ASTURIAS",
+  "publicada": "2026-12-02",
+  "presupuesto": 400000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946487",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas por incorporar personas socias en cooperativas y sociedades laborales de Asturias",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "Cooperativas y sociedades laborales con domicilio fiscal o centro de trabajo en Asturias",
+  "para_quien": "Cooperativas y sociedades laborales que hayan incorporado personas socias trabajadoras o de trabajo con carácter indefinido entre el 1 de julio de 2025 y el 31 de diciembre de 2026.",
+  "cuantia": "Según bases (Base Octava), por cada persona incorporada. Presupuesto de 400.000 € y posible ampliación de 200.000 €. Si el dinero no alcanza, se reparte en proporción al capital aportado.",
+  "requisitos": [
+   "Ser cooperativa o sociedad laboral inscrita en su registro, con domicilio fiscal o centro de trabajo en Asturias",
+   "Haber incorporado personas socias con carácter indefinido entre el 01/07/2025 y el 31/12/2026",
+   "Las personas incorporadas deben estar de alta en la Seguridad Social antes de pedir la ayuda",
+   "La persona no debe haber sido socia indefinida de esa sociedad en los dos años anteriores",
+   "Estar al corriente con Hacienda y la Seguridad Social",
+   "Respetar el límite de ayudas de minimis (300.000 € en tres años)"
+  ],
+  "plazo_texto": "Un mes desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA.",
+  "plazo_fin": null,
+  "como_solicitar": "Por la sede electrónica del Principado (sede.asturias.es), con el código AYUD0037T01 y la documentación exigida.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Asturias",
+   "provincia": "Asturias",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "946486",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "PRINCIPADO DE ASTURIAS",
+  "publicada": "2026-12-02",
+  "presupuesto": 325000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946486",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas al capital social de socios trabajadores en cooperativas Asturias",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "particulares",
+   "autonomos"
+  ],
+  "sectores_agrarios": [],
+  "publico": "ambos",
+  "solo_para": "",
+  "para_quien": "Personas que se incorporan como socias trabajadoras o de trabajo a una cooperativa o sociedad laboral, o que hacen una ampliación de capital, o que pasan de socio temporal a indefinido en una cooperativa.",
+  "cuantia": "50% del capital aportado en metálico, con un máximo de 5.000 € por persona. Presupuesto total: 325.000 € (más 200.000 € adicionales si hay crédito).",
+  "requisitos": [
+   "Incorporarse a una cooperativa o sociedad laboral, ampliar capital, o pasar de socio temporal a indefinido entre el 1 de julio de 2024 y el 31 de diciembre de 2026",
+   "Haber desembolsado la aportación en metálico, con justificante de ingreso en la cuenta de la sociedad",
+   "Si es nueva incorporación, no haber formado parte de la sociedad en los dos años anteriores",
+   "No haber recibido esta ayuda en los tres años anteriores",
+   "Estar al corriente con Hacienda y la Seguridad Social",
+   "La sociedad debe tener domicilio fiscal o centro de trabajo en Asturias y estar inscrita en el registro público"
+  ],
+  "plazo_texto": "Un mes desde el día siguiente a la publicación del extracto de la convocatoria en el BOPA. La fecha exacta depende de esa publicación.",
+  "plazo_fin": null,
+  "como_solicitar": "Por la sede electrónica del Principado de Asturias (https://sede.asturias.es), con el código AYUD0485T01, usando el modelo de solicitud y la documentación exigida.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Asturias",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "946456",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "MELIANA",
+  "publicada": "2026-12-02",
+  "presupuesto": 9000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946456",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a agricultores de Meliana por gastos de actividad",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "agricultura"
+  ],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Agricultores de Meliana (personas físicas empadronadas o empresas con domicilio en Meliana) que cultivan tierras dentro del término municipal y están dados de alta en el régimen agrario.",
+  "cuantia": "Importe fijo según hanegadas cultivadas: hasta 10 hanegadas, 100 €; de 10 a 20, 200 €; 10 € por cada hanegada adicional. Más 50 € si se ha participado en ferias municipales de comercio de proximidad. Máximo 500 € por persona. Presupuesto total: 9.000 €.",
+  "requisitos": [
+   "Estar empadronado en Meliana (personas físicas) o tener domicilio fiscal en Meliana (personas jurídicas)",
+   "Explotar tierras dentro del término municipal de Meliana",
+   "Alta fiscal en el régimen especial agrario o asimilado, con al menos 6 meses de antigüedad",
+   "Alta en la Seguridad Social como trabajador agrario por cuenta propia (RETA agrario), con al menos 6 meses",
+   "Estar al corriente con Hacienda, la Seguridad Social y el Ayuntamiento",
+   "Acreditar la posesión de las parcelas cultivadas (propiedad, arrendamiento, precario)"
+  ],
+  "plazo_texto": "5 días hábiles a partir del día siguiente a la publicación de las bases en el Boletín Oficial de la Provincia de Valencia.",
+  "plazo_fin": null,
+  "como_solicitar": "Preferentemente por la sede electrónica del Ayuntamiento de Meliana (meliana.sede.dival.es) con el formulario normalizado; solo en casos justificados, de forma presencial.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Valencia",
+   "municipio": "Meliana"
   },
   "criterios": {
    "edad_min": null,
@@ -7883,6 +10511,61 @@
   "confianza": "media"
  },
  {
+  "id": "946219",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "REGIÓN DE MURCIA",
+  "publicada": "2026-12-02",
+  "presupuesto": 525000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946219",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas para exponer en feria Anuga 2027 (Región de Murcia)",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y autónomos con actividad en la Región de Murcia del sector de la alimentación (industria alimentaria, bebidas, comercio y restauración según CNAE). Deben haberse preinscrito en el espacio España de ICEX y haber sido seleccionados como expositores.",
+  "cuantia": "Hasta 10.500 € de subvención bruta por beneficiario, el 70 % del coste. Se puede pedir un anticipo de hasta el 100 % sin garantía. Presupuesto total: 525.000 €.",
+  "requisitos": [
+   "Ser pyme o autónomo con la actividad del proyecto en la Región de Murcia",
+   "Tener un CNAE de los sectores incluidos (alimentación, bebidas, comercio, restauración)",
+   "Haber hecho la preinscripción en el espacio España de ICEX y haber sido seleccionado como expositor",
+   "Pagar la cuota de participación de 4.700 € + 21 % de IVA y adjuntar el justificante",
+   "Tener certificado electrónico para presentar la solicitud",
+   "Máximo 50 empresas beneficiarias"
+  ],
+  "plazo_texto": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BORM.",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía electrónica con certificado digital en la sede del Instituto de Fomento (https://sede.institutofomentomurcia.es/infodirecto), dirigida a su Presidencia.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Murcia",
+   "provincia": "Murcia",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "946201",
   "plazo_pendiente": false,
   "categoria": "Autónomos y empresas",
@@ -8113,6 +10796,61 @@
   "confianza": "alta"
  },
  {
+  "id": "946024",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "COMUNIDAD FORAL DE NAVARRA",
+  "publicada": "2026-12-02",
+  "presupuesto": 1600000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946024",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones para pymes turísticas de Navarra 2027-2028",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "Pymes y autónomos inscritos en el Registro de Turismo de Navarra (alojamientos, restaurantes, agencias de viaje, turismo activo/cultural)",
+  "para_quien": "Pymes y personas físicas con actividad turística en Navarra, inscritas en el Registro de Turismo de Navarra. Alojamientos y restaurantes, con al menos 2 años de inscripción.",
+  "cuantia": "35% de la inversión subvencionable hasta 100.000 € y 40% del exceso. Máximo subvencionable por proyecto: 200.000 € (IVA excluido). Máximo de subvención por solicitud: 75.000 €. Presupuesto total: 1.600.000 €.",
+  "requisitos": [
+   "Ser pyme (según el Reglamento UE 651/2014) y estar inscrita en el Registro de Turismo de Navarra, con 2 años de antigüedad en alojamientos y restaurantes",
+   "Estar de alta en el epígrafe del IAE que corresponda a la actividad",
+   "Tener página web propia y correo electrónico operativos; los restaurantes, además, carta en tres idiomas en su web",
+   "Inversión mínima por solicitud (IVA excluido): desde 3.000 € en desarrollo tecnológico o en agencias y turismo activo (según tamaño); desde 15.000 € en el resto de establecimientos de carácter general",
+   "Factura mínima de 1.000 € (IVA excluido)",
+   "Ejecutar, facturar y pagar la inversión entre el 1-10-2026 y el 30-9-2027 (convocatoria 2027)"
+  ],
+  "plazo_texto": "Convocatoria 2027: un mes desde el día siguiente a la publicación en el Boletín Oficial de Navarra. Convocatoria 2028: del 15 de enero al 15 de febrero de 2028.",
+  "plazo_fin": "2028-02-15",
+  "como_solicitar": "Por internet, en la ficha del trámite del Portal del Gobierno de Navarra; las personas físicas también pueden hacerlo presencialmente en un registro oficial.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Navarra",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
   "id": "945896",
   "plazo_pendiente": false,
   "categoria": "Autónomos y empresas",
@@ -8224,39 +10962,40 @@
   "confianza": "alta"
  },
  {
-  "id": "945565",
+  "id": "945633",
   "plazo_pendiente": false,
-  "categoria": "Autónomos y empresas",
-  "organismo": "REGIÓN DE MURCIA",
+  "categoria": "Otras",
+  "organismo": "CONSORCIO PLAN ZONAL DE RESIDUOS 1 ÁREA DE GESTIÓN C1",
   "publicada": "2026-11-30",
-  "presupuesto": 126000,
-  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945565",
+  "presupuesto": 76111.98,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945633",
   "sigue_siendo_relevante": true,
-  "titulo": "Ayudas Feria Wine Paris & Vinexpo Paris 2027, Región de Murcia",
-  "apartado": "subvencion",
+  "titulo": "Descuento en la tasa de residuos por biorresiduos, Castellón norte (Consorcio C1)",
+  "apartado": "ayuda",
   "destinatarios": [
-   "pymes",
-   "autonomos"
+   "particulares",
+   "autonomos",
+   "pymes"
   ],
   "sectores_agrarios": [],
-  "publico": "autonomos",
-  "solo_para": "",
-  "para_quien": "Pymes y autónomos del sector del vino y actividades conexas con actividad en la Región de Murcia que participen en la feria de París.",
-  "cuantia": "Hasta 7.000 € de subvención bruta por beneficiario (75 % de intensidad). Cuota de participación de 2.600 €. Se puede pedir un anticipo de hasta el 100 % de la ayuda.",
+  "publico": "ambos",
+  "solo_para": "Contribuyentes de los padrones de residuos del Consorcio C1 que usaron en 2025 una recogida separada de biorresiduos con identificación individual",
+  "para_quien": "Vecinos y actividades (comercios, negocios) de los municipios del Consorcio de Residuos C1 (Castellón) que separaron biorresiduos en 2025. Se aplica como descuento en la tasa de 2026. No hace falta pedirla.",
+  "cuantia": "Viviendas: de 5 a 20 € por vivienda según el sistema de recogida y la calidad y frecuencia de uso. Actividades: de 20 a 70 € por actividad, hasta 140 € si computan más de dos cuotas. Presupuesto total: 76.111,98 €, ampliable hasta 150.000 € más. Máximo del 90 % de la tasa junto con la ayuda de ecoparques.",
   "requisitos": [
-   "Ser pyme o autónomo con la actividad del proyecto en la Región de Murcia",
-   "Actividad del sector vino y conexas (CNAE 10.8, 11.0, 46.1, 46.3, 46.9, 47.1, 47.2, 56.3)",
-   "Pagar la cuota de 2.600 € y adjuntar el justificante a la solicitud",
-   "Disponer de certificado electrónico para presentar la solicitud",
-   "Máximo 18 empresas beneficiarias, hasta agotar el crédito de 126.000 €"
+   "Figurar en los padrones de valorización y eliminación de residuos del Consorcio de 2025",
+   "Haber usado en 2025 compostaje doméstico o comunitario, puerta a puerta, ecoparque o contenedor cerrado informatizado, con identificación individual",
+   "Estar al corriente de las obligaciones tributarias y sin prohibiciones del art. 13 de la Ley General de Subvenciones",
+   "No cobrar otra ayuda municipal incompatible para biorresiduos",
+   "Quedan excluidos los vecinos de Cervera del Maestre, que no pagan esta tasa"
   ],
-  "plazo_texto": "10 días hábiles desde el día siguiente a la publicación del extracto en el BORM. Los datos oficiales indican como fin el 21 de diciembre de 2026.",
-  "plazo_fin": "2026-12-21",
-  "como_solicitar": "Por vía electrónica con certificado digital en la sede del Instituto de Fomento (https://sede.institutofomentomurcia.es/infodirecto), dirigida a la Presidencia del INFO.",
+  "plazo_texto": "No hay que presentar solicitud: la ayuda se aplica de oficio en la liquidación de la tasa de 2026. Si se paga por transferencia, los ayuntamientos deben entregar la documentación hasta el 15 de noviembre de 2026.",
+  "plazo_fin": "2026-12-31",
+  "como_solicitar": "No se solicita: el Consorcio la aplica de oficio en el recibo de 2026; si no puede, se ingresa por transferencia con la ficha de terceros y una declaración responsable a través del ayuntamiento.",
   "zona": {
-   "ambito": "autonómico",
-   "comunidad": "Murcia",
-   "provincia": "Murcia",
+   "ambito": "comarcal",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Castellón",
    "municipio": ""
   },
   "criterios": {
@@ -8275,7 +11014,7 @@
    "requiere_vivienda_rural": null,
    "requiere_explotacion": null
   },
-  "confianza": "alta"
+  "confianza": "media"
  },
  {
   "id": "945551",
@@ -8328,6 +11067,62 @@
    "limite_patrimonio": null,
    "requiere_vivienda_rural": null,
    "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "945546",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "CASTILLA-LA MANCHA",
+  "publicada": "2026-11-30",
+  "presupuesto": 2500000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945546",
+  "sigue_siendo_relevante": true,
+  "titulo": "Pago anual de reforestación en Castilla-La Mancha 2026",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "explotaciones_agrarias",
+   "autonomos",
+   "particulares"
+  ],
+  "sectores_agrarios": [
+   "forestal",
+   "agricultura"
+  ],
+  "publico": "ambos",
+  "solo_para": "Beneficiarios con compromisos de reforestación vigentes (Orden 178/2018, disposición transitoria primera)",
+  "para_quien": "Personas que ya tienen compromisos de reforestación y creación de superficies forestales en Castilla-La Mancha y piden cada año el pago de la prima.",
+  "cuantia": "Crédito total máximo de 2.500.000 €. La cuantía de cada prima, según bases.",
+  "requisitos": [
+   "Tener compromisos de reforestación vigentes de periodos anteriores",
+   "Solicitar el pago cada año en la solicitud única de la PAC 2026 (Orden 6/2026)",
+   "Cumplir los compromisos y pasar los controles administrativos y sobre el terreno"
+  ],
+  "plazo_texto": "Según el plazo de la solicitud única de la PAC 2026 (Orden 6/2026, de 28 de enero). Esta resolución solo publica el crédito.",
+  "plazo_fin": null,
+  "como_solicitar": "Con la solicitud única de la PAC 2026 ante la Junta de Comunidades de Castilla-La Mancha (sede electrónica: www.jccm.es).",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
   },
   "confianza": "media"
  },
@@ -8618,6 +11413,61 @@
   "confianza": "media"
  },
  {
+  "id": "945340",
+  "plazo_pendiente": true,
+  "categoria": "Cultura y deporte",
+  "organismo": "MINISTERIO DE CULTURA",
+  "publicada": "2026-11-27",
+  "presupuesto": 2194800,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945340",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones estatales para promover la lectura y las letras españolas 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Autónomos y empresas privadas con residencia fiscal en España cuya actividad incluya actividades culturales y que acrediten trayectoria en promoción de la lectura. También pueden pedirla entidades sin ánimo de lucro de ámbito estatal y ayuntamientos. Quedan excluidas las personas físicas que no sean autónomos.",
+  "cuantia": "Entre 10.000 € y 30.000 € por proyecto según la puntuación (de 50 a 100 puntos). Cubre como máximo el 80 % del coste del proyecto en el caso de autónomos y empresas. El presupuesto total de la convocatoria es de 2.194.800 €, con 600.000 € previstos para empresas privadas.",
+  "requisitos": [
+   "Residencia fiscal en España y objeto social o actividad que incluya actividades culturales",
+   "Acreditar actividades previas de promoción de la lectura y las letras españolas, salvo proyectos con trayectoria consolidada",
+   "Presentar un solo proyecto con alcance supraautonómico, nacional o internacional",
+   "Financiar por cuenta propia el 20 % restante del coste del proyecto",
+   "Estar al corriente con Hacienda y la Seguridad Social y no tener reintegros pendientes",
+   "Obtener al menos 50 puntos en la valoración del proyecto"
+  ],
+  "plazo_texto": "15 días hábiles desde el día siguiente a la publicación del extracto de la convocatoria en el BOE. La fecha exacta depende de esa publicación.",
+  "plazo_fin": null,
+  "como_solicitar": "Solo por vía electrónica, con certificado de firma electrónica, en la sede electrónica del Ministerio de Cultura (https://cultura.sede.gob.es/), apartado «Procedimientos / Ayudas».",
+  "zona": {
+   "ambito": "estatal",
+   "comunidad": "",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "945301",
   "plazo_pendiente": false,
   "categoria": "Autónomos y empresas",
@@ -8653,6 +11503,61 @@
    "comunidad": "Andalucía",
    "provincia": "",
    "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "945286",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "BENITACHELL/POBLE NOU DE BENITATXELL, EL",
+  "publicada": "2026-11-27",
+  "presupuesto": 21000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945286",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a autónomos y pymes por obras en calles Mayor y Pau, Benitachell",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "Negocios con local en las calles Mayor o Pau de Benitachell",
+  "para_quien": "Pymes, micropymes, autónomos y mutualistas con local en las calles Pau o Mayor de Benitachell que perdieron facturación por las obras de peatonalización.",
+  "cuantia": "100% de los gastos corrientes justificados y pagados (sin IVA), hasta 3.000,00 € por beneficiario. Presupuesto total: 21.000 €.",
+  "requisitos": [
+   "Local en la calle Pau o Mayor, abierto antes de las obras",
+   "Alta en el IAE y en autónomos o mutualidad a 1 de marzo de 2026",
+   "Bajada de facturación de al menos un 20% entre el 1-3-2025 y el 28-2-2026 respecto a 2024",
+   "Estar al corriente con Hacienda y la Seguridad Social",
+   "No haber recibido la ayuda de la convocatoria anterior para el mismo concepto",
+   "Gastos pagados por banco (no en efectivo) entre el 1-3-2025 y el 28-2-2026"
+  ],
+  "plazo_texto": "5 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia de Alicante.",
+  "plazo_fin": null,
+  "como_solicitar": "Con el modelo normalizado, en la Oficina de Atención al Ciudadano (C/ Les Escoles 2, de 9:00 a 14:00 h) o en la sede electrónica del Ayuntamiento de Benitachell.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "Alicante",
+   "municipio": "Benitachell/Poble Nou de Benitatxell, el"
   },
   "criterios": {
    "edad_min": null,
@@ -8780,6 +11685,173 @@
   "confianza": "alta"
  },
  {
+  "id": "945147",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "CANARIAS",
+  "publicada": "2026-11-26",
+  "presupuesto": 7366618.63,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945147",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas complementarias POSEI 2025 para agricultores y ganaderos de Canarias",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "agricultura",
+   "vacuno",
+   "ovino_caprino",
+   "avicola",
+   "apicultura"
+  ],
+  "publico": "autonomos",
+  "solo_para": "Quienes ya solicitaron las ayudas POSEI de la campaña 2025 (financiadas por FEAGA)",
+  "para_quien": "Agricultores, ganaderos y empresas del sector agrario de Canarias que pidieron y cobraron la ayuda POSEI de la campaña 2025 en las mismas medidas.",
+  "cuantia": "Presupuesto total de 7.366.618,63 €, repartido por acciones. Ejemplos: 2.082.133,71 € para comercialización de frutas y hortalizas; 1.096.308,92 € para leche de cabra y oveja; 56.149,00 € para miel de abeja negra. El importe por persona no figura en la orden: según bases.",
+  "requisitos": [
+   "Haber solicitado la ayuda de la campaña 2025 en las mismas medidas POSEI financiadas por FEAGA",
+   "Ser perceptor de esa ayuda comunitaria en la campaña 2025",
+   "Tener actividad agraria, ganadera o de comercialización/transformación en Canarias",
+   "Exponer el cartel normalizado de publicidad de la ayuda en la explotación o entidad"
+  ],
+  "plazo_texto": "No hay plazo de solicitud: se corresponde con las solicitudes ya presentadas en la campaña 2025. La resolución se dictará hasta el 31 de diciembre de 2026.",
+  "plazo_fin": null,
+  "como_solicitar": "No hay que presentar nueva solicitud: se usan las solicitudes ya presentadas para las mismas medidas en la campaña 2025 (sede electrónica del Gobierno de Canarias).",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Canarias",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "945103",
+  "plazo_pendiente": true,
+  "categoria": "Transporte",
+  "organismo": "ALCÁZARES, LOS",
+  "publicada": "2026-11-26",
+  "presupuesto": 3000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945103",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvención a taxistas de Los Alcázares para eurotaxi adaptado",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "Titulares en activo de licencia de autotaxi del Ayuntamiento de Los Alcázares",
+  "para_quien": "Personas físicas que son titulares en activo de una licencia de autotaxi de Los Alcázares y que, desde el 1 de enero de 2017, han comprado o adaptado un vehículo de taxi para personas con movilidad reducida (eurotaxi).",
+  "cuantia": "Hasta 3.000 € por la compra o adaptación del vehículo, sin superar el 100 % del coste. Solo se subvenciona un eurotaxi en total, con 3.000 € de crédito.",
+  "requisitos": [
+   "Ser titular en activo de una licencia de autotaxi de Los Alcázares el día de publicación en el BORM",
+   "Haber comprado o adaptado un vehículo como eurotaxi entre el 1 de enero de 2017 y la publicación de la convocatoria",
+   "Vehículo que cumpla el Real Decreto 1544/2007 y la norma UNE 26.494, y que haya prestado servicio como eurotaxi",
+   "Estar al corriente con Hacienda, la Seguridad Social y el Ayuntamiento",
+   "Una sola solicitud por titular, para un único vehículo no subvencionado antes",
+   "Mantener el servicio como eurotaxi durante un mínimo de 5 años"
+  ],
+  "plazo_texto": "15 días hábiles desde el día siguiente a la publicación del extracto en el BORM (publicado el 1 de diciembre de 2026). Aviso: la ficha de datos habla de días naturales, pero las bases y el extracto dicen hábiles.",
+  "plazo_fin": null,
+  "como_solicitar": "En el Registro Electrónico del Ayuntamiento de Los Alcázares o en cualquier registro del art. 16.4 de la Ley 39/2015, con solicitud, declaración responsable, ficha técnica, facturas con justificante de pago e IBAN.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Murcia",
+   "provincia": "Murcia",
+   "municipio": "Los Alcázares"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "945007",
+  "plazo_pendiente": true,
+  "categoria": "Consumo local",
+  "organismo": "URDUÑA/ORDUÑA",
+  "publicada": "2026-11-26",
+  "presupuesto": 2000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945007",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a la venta ambulante en fiestas patronales de Urduña-Orduña 2026",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica que hacen venta ambulante durante las fiestas patronales de Urduña/Orduña.",
+  "cuantia": "Según bases. Presupuesto total de la convocatoria: 2.000 €.",
+  "requisitos": [
+   "Ejercer una actividad económica de venta ambulante",
+   "Ser pyme o persona física con actividad económica",
+   "Participar en las fiestas patronales de Urduña/Orduña 2026",
+   "Resto de requisitos: según bases"
+  ],
+  "plazo_texto": "30 días naturales desde el día siguiente a la publicación de la convocatoria en el BOB.",
+  "plazo_fin": null,
+  "como_solicitar": "Por la sede electrónica del Ayuntamiento de Urduña/Orduña: https://www.urduna.com/es-ES/Tramites/Paginas/iniciar-tramite.aspx",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "País Vasco",
+   "provincia": "Bizkaia",
+   "municipio": "Urduña/Orduña"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
   "id": "944854",
   "plazo_pendiente": false,
   "categoria": "Cultura y deporte",
@@ -8831,6 +11903,64 @@
    "limite_patrimonio": null,
    "requiere_vivienda_rural": null,
    "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "944831",
+  "plazo_pendiente": false,
+  "categoria": "Campo y ganadería",
+  "organismo": "CASTILLA-LA MANCHA",
+  "publicada": "2026-11-25",
+  "presupuesto": 500000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944831",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas 2027 por entrar en regímenes de calidad agroalimentaria en Castilla-La Mancha",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "agricultura",
+   "ecologico"
+  ],
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Operadores agroalimentarios con explotación agropecuaria o industria agroalimentaria en Castilla-La Mancha que se incorporan por primera vez a un régimen de calidad (por ejemplo, denominaciones de origen o producción ecológica).",
+  "cuantia": "70% de los gastos subvencionables, con un máximo de 3.000 € por persona beneficiaria y año, durante un máximo de cinco años. Presupuesto total: 500.000 €.",
+  "requisitos": [
+   "Ser titular de una explotación agropecuaria o industria agroalimentaria ubicada en Castilla-La Mancha",
+   "Elaborar productos agrícolas y/o alimenticios",
+   "Incorporarse por primera vez a un régimen de calidad del Anexo I de la orden de bases",
+   "Gastos realizados y pagados entre el 1 de enero y el 31 de diciembre de 2027 (no se admiten pagos en metálico)",
+   "Estar al corriente con Hacienda, Seguridad Social y sin deudas por reintegro de subvenciones"
+  ],
+  "plazo_texto": "Del 1 al 31 de diciembre de 2026, ambos incluidos.",
+  "plazo_fin": "2026-12-31",
+  "como_solicitar": "Por vía telemática con firma electrónica, en la sede electrónica de la Junta de Comunidades de Castilla-La Mancha (www.jccm.es), dirigida a la Delegación Provincial correspondiente.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
   },
   "confianza": "alta"
  },
@@ -11399,63 +14529,6 @@
    "limite_patrimonio": null,
    "requiere_vivienda_rural": null,
    "requiere_explotacion": null
-  },
-  "confianza": "alta"
- },
- {
-  "id": "941903",
-  "plazo_pendiente": false,
-  "categoria": "Campo y ganadería",
-  "organismo": "CATALUÑA",
-  "publicada": "2026-11-13",
-  "presupuesto": 900000,
-  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941903",
-  "sigue_siendo_relevante": true,
-  "titulo": "Ayudas contra el caracol manzana con saponinas, Delta del Ebro",
-  "apartado": "subvencion",
-  "destinatarios": [
-   "autonomos",
-   "pymes",
-   "explotaciones_agrarias"
-  ],
-  "sectores_agrarios": [
-   "agricultura"
-  ],
-  "publico": "autonomos",
-  "solo_para": "",
-  "para_quien": "Titulares de explotaciones agrarias situadas en el Delta del Ebro que han comprado productos a base de saponinas contra el caracol manzana.",
-  "cuantia": "Hasta el 75% de la base imponible del gasto subvencionado. Presupuesto total de 900.000,00 €, repartido proporcionalmente entre los beneficiarios.",
-  "requisitos": [
-   "Ser titular de una explotación agraria en el Delta del Ebro",
-   "Haber comprado productos a base de saponinas entre el 30 de abril y el 19 de junio de 2026, o entre el 23 de septiembre y el 27 de noviembre de 2026",
-   "Haber pagado la compra antes de presentar la solicitud",
-   "Cumplir los requisitos de las bases reguladoras (Orden ACC/123/2021)",
-   "Presentar la justificación del gasto (facturas y pago) en el mismo plazo de la solicitud"
-  ],
-  "plazo_texto": "Del 30 de noviembre al 21 de diciembre de 2026.",
-  "plazo_fin": "2026-12-21",
-  "como_solicitar": "Por vía telemática, con los modelos de la Sede electrónica de la Generalitat de Catalunya, adjuntando la documentación de las bases y la justificación de los gastos.",
-  "zona": {
-   "ambito": "autonómico",
-   "comunidad": "Cataluña",
-   "provincia": "",
-   "municipio": ""
-  },
-  "criterios": {
-   "edad_min": null,
-   "edad_max": null,
-   "requiere_hijos": null,
-   "requiere_alquiler": null,
-   "requiere_propiedad": null,
-   "requiere_discapacidad": null,
-   "requiere_desempleo": null,
-   "requiere_estudiante": null,
-   "requiere_autonomo": null,
-   "meses_empadronamiento": null,
-   "limite_ingresos": null,
-   "limite_patrimonio": null,
-   "requiere_vivienda_rural": null,
-   "requiere_explotacion": true
   },
   "confianza": "alta"
  },
