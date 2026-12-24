@@ -1,5 +1,2193 @@
 [
  {
+  "id": "951583",
+  "plazo_pendiente": false,
+  "categoria": "Ayudas sociales",
+  "organismo": "VALLE DE MENA",
+  "publicada": "2026-12-23",
+  "presupuesto": 6000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951583",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas sociales individuales por discapacidad o dependencia, Valle de Mena",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Personas con discapacidad del 33% o más, o con grado de dependencia reconocido, empadronadas en el Valle de Mena (Burgos) y con renta familiar por debajo del umbral fijado.",
+  "cuantia": "Hasta 1.400 € en los tramos de renta más bajos y hasta 500 € en los tramos altos, según el tamaño de la familia. Crédito total: 6.000,00 €.",
+  "requisitos": [
+   "Discapacidad igual o superior al 33% o dependencia con grado reconocido",
+   "Empadronado en el Valle de Mena al menos un año seguido antes de la solicitud",
+   "Renta de la unidad convivencial (IRPF 2025) por debajo del umbral: 20.000 € si vive una persona, hasta 60.000 € con seis o más miembros",
+   "Gasto realizado en 2026 para rehabilitación, productos de apoyo, adaptación de vehículo, transporte y comedor complementarios o mobiliario funcional del hogar",
+   "Necesidad no cubierta por otros servicios públicos (Salud, Educación, Dependencia)"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación del extracto en el BOP de Burgos hasta el 1 de marzo de 2027.",
+  "plazo_fin": "2027-03-01",
+  "como_solicitar": "Con el modelo oficial de instancia (anexo I) dirigido al Ayuntamiento del Valle de Mena, con la documentación exigida (DNI, grado de discapacidad o dependencia, ingresos, renta 2025, facturas y justificantes de pago).",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Castilla y León",
+   "provincia": "Burgos",
+   "municipio": "Valle de Mena"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": true,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": 12,
+   "limite_ingresos": "Renta de la unidad convivencial (bases imponibles IRPF 2025): 20.000 € (1 miembro), 28.000 € (2), 36.000 € (3), 44.000 € (4), 52.000 € (5), 60.000 € (6 o más)",
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951565",
+  "plazo_pendiente": false,
+  "categoria": "Educación y becas",
+  "organismo": "UNIVERSIDAD DE VIGO",
+  "publicada": "2026-12-23",
+  "presupuesto": 200000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951565",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas al estudio propias de la Universidad de Vigo 2026/2027",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "Alumnado de Grado y Máster de la Universidad de Vigo",
+  "para_quien": "Estudiantes matriculados en 2026/2027 en Grado o Máster Universitario de la Universidad de Vigo (y en tres centros adscritos de Enfermería) con renta familiar baja y buen rendimiento académico.",
+  "cuantia": "Hasta 200.000 € en total. Máximo individual: precios públicos de matrícula en primera matrícula, más hasta 1.000 € por residencia y hasta 1.000 € por renta (500 € si se matriculan 42-59 créditos, 250 € si menos de 42).",
+  "requisitos": [
+   "Nacionalidad española, o residencia legal en España a 31/12/2025 (UE o extracomunitarios; refugiados a 30/06/2026)",
+   "Matrícula mínima de 42 créditos (salvo discapacidad igual o superior al 65%)",
+   "Haber superado entre el 55% y el 90% de los créditos del curso anterior, según estudios",
+   "Renta familiar por debajo de los límites por número de miembros (13.898 € para 1 miembro, 23.724 € para 2, 32.201 € para 3)",
+   "Patrimonio: capital mobiliario y ganancias hasta 1.900 € y valores catastrales urbanos (sin vivienda habitual) hasta 47.200 €",
+   "No tener otra ayuda para la misma finalidad (incompatible con la beca general del Ministerio)"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación de la convocatoria hasta el 15 de enero de 2027 a las 23:59 h.",
+  "plazo_fin": "2027-01-15",
+  "como_solicitar": "Por el formulario en línea de la secretaría virtual de la Universidad de Vigo (secretaria.uvigo.gal), en «bolsas propias de estudos/AXUDAS AO ESTUDO», con el Anexo II firmado por todos los miembros de la familia.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "Pontevedra",
+   "municipio": "Vigo"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": true,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": "Renta familiar máxima: 13.898 € (1 miembro), 23.724 € (2), 32.201 € (3), 38.242 € (4), 42.743 € (5), 46.142 € (6), 49.503 € (7), 52.850 € (8); +3.340 € por miembro desde el octavo",
+   "limite_patrimonio": "Rendimientos de capital mobiliario más ganancias patrimoniales hasta 1.900 €; valores catastrales de fincas urbanas (sin vivienda habitual) hasta 47.200 €",
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951563",
+  "plazo_pendiente": false,
+  "categoria": "Educación y becas",
+  "organismo": "VALLE DE MENA",
+  "publicada": "2026-12-23",
+  "presupuesto": 15000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951563",
+  "sigue_siendo_relevante": true,
+  "titulo": "Becas de inglés extraescolar en Valle de Mena",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Familias del Valle de Mena con hijos o alumnos que van a clases extraescolares de inglés en academias del municipio y cuya renta familiar no supera los límites fijados.",
+  "cuantia": "Beca del 50% o del 30% del coste mensual de las clases de inglés, según la renta y el tamaño de la familia. Presupuesto total: 15.000,00 €.",
+  "requisitos": [
+   "Unidad familiar empadronada en el Valle de Mena al menos un año",
+   "Renta de la unidad familiar en 2025 por debajo del máximo: 20.000 € (1 miembro) hasta 60.000 € (6 o más)",
+   "Asistir a clases de inglés en una academia domiciliada y con tributación en el Valle de Mena",
+   "Solo se subvenciona la asistencia a clase, no libros, material ni matrícula",
+   "Presentar facturas y justificantes de pago hasta el 31 de julio de 2027"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación del extracto en el BOP de Burgos hasta el 1 de marzo de 2027.",
+  "plazo_fin": "2027-03-01",
+  "como_solicitar": "Con instancia dirigida a la Alcaldía, en el SAC o la sede electrónica del Ayuntamiento, con DNI, libro de familia (si es menor) y declaración de la renta de 2025 de todos los miembros.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Castilla y León",
+   "provincia": "Burgos",
+   "municipio": "Valle de Mena"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": true,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": 12,
+   "limite_ingresos": "Suma de bases imponibles del IRPF 2025 (antes del mínimo personal y familiar): 20.000 € (1 miembro), 28.000 € (2), 36.000 € (3), 44.000 € (4), 52.000 € (5), 60.000 € (6 o más)",
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951559",
+  "plazo_pendiente": false,
+  "categoria": "Educación y becas",
+  "organismo": "VALLE DE MENA",
+  "publicada": "2026-12-23",
+  "presupuesto": 15000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951559",
+  "sigue_siendo_relevante": true,
+  "titulo": "Becas universitarias curso 2026-2027 Valle de Mena (Burgos)",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Estudiantes de grado en universidades españolas cuya familia esté empadronada en el Valle de Mena (Burgos) desde hace al menos un año y no supere el límite de renta.",
+  "cuantia": "Tres modalidades: transporte, material escolar y matrícula. Si la renta es baja, 300 € de transporte, 250 € de material y 300 € de matrícula. Con renta más alta, 200 €, 150 € y 200 €. Presupuesto total: 15.000 €.",
+  "requisitos": [
+   "Cursar estudios de grado en una universidad y titulación inscritas en el RUCT",
+   "Unidad familiar empadronada en el Valle de Mena al menos un año",
+   "Renta de la unidad familiar por debajo del límite: 20.000 € (1 miembro) hasta 60.000 € (6 o más miembros), con la base imponible del IRPF de 2025",
+   "No pedir la ayuda de matrícula si ya se tiene otra beca para ese fin",
+   "Justificar los gastos con facturas o matrícula y los pagos con transferencia o domiciliación, hasta el 31 de julio de 2027"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Burgos hasta el 1 de marzo de 2027.",
+  "plazo_fin": "2027-03-01",
+  "como_solicitar": "Solicitud dirigida a la Alcaldía, en el Servicio de Atención al Ciudadano o en la sede electrónica del Ayuntamiento del Valle de Mena, o por cualquiera de los medios del artículo 16 de la Ley 39/2015.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Castilla y León",
+   "provincia": "Burgos",
+   "municipio": "Valle de Mena"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": true,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": 12,
+   "limite_ingresos": "Según el número de miembros: 20.000 € (1), 28.000 € (2), 36.000 € (3), 44.000 € (4), 52.000 € (5), 60.000 € (6 o más), en base imponible del IRPF 2025",
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951550",
+  "plazo_pendiente": false,
+  "categoria": "Educación y becas",
+  "organismo": "VALLE DE MENA",
+  "publicada": "2026-12-23",
+  "presupuesto": 6000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951550",
+  "sigue_siendo_relevante": true,
+  "titulo": "Becas de estudios musicales en La Trova Menesa, Valle de Mena",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "Alumnos de la escuela de música La Trova Menesa",
+  "para_quien": "Alumnado de la escuela de música La Trova Menesa (curso 2026-2027) cuya familia esté empadronada en el Valle de Mena desde hace al menos un año y no supere el límite de renta.",
+  "cuantia": "Beca del 50% del coste (máximo 100 € al mes) o del 30% (máximo 60 € al mes), según la renta familiar. Presupuesto total: 6.000 €. Se paga en un único pago al terminar el curso.",
+  "requisitos": [
+   "Cursar estudios en la escuela de música La Trova Menesa",
+   "Unidad familiar empadronada en el Valle de Mena al menos 1 año",
+   "Renta familiar de 2025 por debajo del límite: 20.000 € (1 miembro) hasta 60.000 € (6 o más miembros)",
+   "Presentar facturas y justificantes de pago antes del 31 de julio de 2027",
+   "Presentar DNI, libro de familia si es menor y declaración de la renta de 2025 de toda la familia"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación del extracto en el BOP de Burgos hasta el 1 de marzo de 2027.",
+  "plazo_fin": "2027-03-01",
+  "como_solicitar": "Con instancia dirigida a la Alcaldía, en el SAC o la sede electrónica del Ayuntamiento del Valle de Mena, o por los medios del artículo 16 de la Ley 39/2015.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Castilla y León",
+   "provincia": "Burgos",
+   "municipio": "Valle de Mena"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": true,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": 12,
+   "limite_ingresos": "Suma de bases imponibles del IRPF 2025 de la unidad convivencial: 20.000 € (1 miembro), 28.000 € (2), 36.000 € (3), 44.000 € (4), 52.000 € (5), 60.000 € (6 o más)",
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951540",
+  "plazo_pendiente": false,
+  "categoria": "Educación y becas",
+  "organismo": "VALLE DE MENA",
+  "publicada": "2026-12-23",
+  "presupuesto": 6000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951540",
+  "sigue_siendo_relevante": true,
+  "titulo": "Becas Madrugadores, Siesta y Campamentos en Valle de Mena",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Madres, padres o tutores de niños de 0 a 12 años (Madrugadores) o de 0 a 3 años (Siesta y Campamentos) empadronados en el Valle de Mena, con renta familiar por debajo del límite.",
+  "cuantia": "Beca del 50% del coste (máximo 100 € al mes por niño) o del 30% (máximo 60 € al mes por niño), según la renta familiar. Se paga en un único pago al final del curso.",
+  "requisitos": [
+   "Renta de la unidad familiar (IRPF 2025) por debajo del máximo: 28.000 € con 2 miembros, 36.000 € con 3, 44.000 € con 4, 52.000 € con 5 y 60.000 € con 6 o más",
+   "Toda la unidad familiar empadronada en el Valle de Mena al menos un año",
+   "Contratar Madrugadores o Siesta como mínimo un mes completo; en Campamentos, al menos la mitad de los días de cada periodo vacacional",
+   "Presentar facturas y justificantes de pago antes del 31 de julio de 2027"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación del extracto en el BOP de Burgos hasta el 1 de marzo de 2027.",
+  "plazo_fin": "2027-03-01",
+  "como_solicitar": "Con instancia dirigida a la Alcaldía, en el SAC o la sede electrónica del Ayuntamiento del Valle de Mena, con DNI, libro de familia y declaración de la renta 2025 de todos los miembros.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Castilla y León",
+   "provincia": "Burgos",
+   "municipio": "Valle de Mena"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": true,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": 12,
+   "limite_ingresos": "Entre 28.000 € (2 miembros) y 60.000 € (6 o más miembros) de base imponible del IRPF 2025 de la unidad familiar",
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951517",
+  "plazo_pendiente": false,
+  "categoria": "Educación y becas",
+  "organismo": "ZARAGOZA",
+  "publicada": "2026-12-23",
+  "presupuesto": 74463,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951517",
+  "sigue_siendo_relevante": true,
+  "titulo": "Becas Erasmus+ de prácticas en el extranjero Zaragoza",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "Alumnos de cursos de Formación para el Empleo de Zaragoza Dinámica (y su personal)",
+  "para_quien": "Personas desempleadas, mayores de edad, que estudian o han estudiado en los últimos 12 meses un curso de Formación para el Empleo en Zaragoza Dinámica. También hay ayudas para personal docente y acompañantes.",
+  "cuantia": "Según país de destino y duración. Estudiantes: de 70 € al día (días 1-14) y 49 € (día 15 en adelante) en países del grupo 1, hasta 51 € y 36 € en el grupo 3. Más ayuda de viaje de 28 € a 1.735 € según distancia. Apoyo lingüístico de 150 € en estancias de más de 90 días. Presupuesto total: 74.463 €.",
+  "requisitos": [
+   "Ser mayor de edad y estar inscrito como desempleado en el INAEM antes de la partida",
+   "Estar cursando o haber hecho un curso de Formación para el Empleo en Zaragoza Dinámica en los últimos 12 meses",
+   "Ser nacional de la UE o residente permanente con permiso para viajar y permanecer en el país de destino",
+   "Tener conocimientos del idioma del país de destino o de inglés",
+   "Carta de aceptación de la empresa o entidad de acogida, presentada dentro del plazo",
+   "Estar al corriente con Hacienda y la Seguridad Social"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación en el BOPZ hasta el 15 de junio de 2027. Se resuelve por orden de entrada hasta agotar el presupuesto. Las estancias deben acabar antes del 31/08/2027.",
+  "plazo_fin": "2027-06-15",
+  "como_solicitar": "Preferiblemente por la sede electrónica de Zaragoza Dinámica con certificado digital, o presencialmente en el registro de Zaragoza Dinámica (C/ Albareda 4, 2ª planta, Zaragoza).",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Aragón",
+   "provincia": "Zaragoza",
+   "municipio": "Zaragoza"
+  },
+  "criterios": {
+   "edad_min": 18,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": true,
+   "requiere_estudiante": true,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951472",
+  "plazo_pendiente": false,
+  "categoria": "Ayudas sociales",
+  "organismo": "BANYERES DEL PENEDÈS",
+  "publicada": "2026-12-23",
+  "presupuesto": 7000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951472",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas de urgencia social 2027 en Banyeres del Penedès",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Personas, familias o unidades de convivencia en situación de necesidad social de Banyeres del Penedès que no desarrollan actividad económica.",
+  "cuantia": "Prestaciones económicas: hasta 300 €/año por persona, familia o unidad de convivencia. Tarjetas monedero: hasta 840 €/año. Solo en casos de extrema vulnerabilidad y grave riesgo social, justificados por Servicios Sociales, se puede superar. Presupuesto total: 7.000 €.",
+  "requisitos": [
+   "Estar en situación de necesidad social que acrediten los Servicios Sociales",
+   "Cumplir los requisitos de las bases (Ordenanza de ayudas de urgencia social de 2020), que no se detallan aquí",
+   "Presentar la documentación que piden las bases",
+   "Si se cobra directamente, presentar factura o tique del gasto en 2 meses desde la notificación"
+  ],
+  "plazo_texto": "Se puede pedir en cualquier momento de 2027, desde la publicación del extracto en el Boletín Oficial de la Provincia de Tarragona hasta el 31 de diciembre de 2027.",
+  "plazo_fin": "2027-12-31",
+  "como_solicitar": "En persona en el Registro General del Ayuntamiento en horario de atención al público, o por la sede electrónica (https://www.seu-e.cat/web/banyeresdelpenedes).",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Cataluña",
+   "provincia": "Tarragona",
+   "municipio": "Banyeres del Penedès"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "951246",
+  "plazo_pendiente": true,
+  "categoria": "Cultura y deporte",
+  "organismo": "ANDOAIN",
+  "publicada": "2026-12-23",
+  "presupuesto": 15000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951246",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones para los carnavales 2027 de Andoain",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Personas y entidades sin ánimo de lucro de Andoain que organicen actividades culturales en los carnavales de 2027, como comparsas o actos de carnaval.",
+  "cuantia": "Presupuesto total de 15.000 €: 11.500 € para comparsas y 3.500 € para actividades de carnaval. La cantidad de cada solicitud depende de los puntos obtenidos y no supera el déficit previsto del proyecto.",
+  "requisitos": [
+   "Ser persona física o entidad sin ánimo de lucro radicada en Andoain",
+   "Realizar actividades de interés cultural durante los carnavales de 2027",
+   "Garantizar igualdad de género, respeto al medio ambiente y presencia del euskera",
+   "En comparsas, todos los participantes deben tener 16 años cumplidos, o al menos los responsables del grupo",
+   "Presentar el modelo oficial de solicitud con DNI, proyecto, presupuesto de gastos e ingresos y declaraciones"
+  ],
+  "plazo_texto": "15 días naturales desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Gipuzkoa.",
+  "plazo_fin": null,
+  "como_solicitar": "En el servicio Ataria del Ayuntamiento de Andoain o por internet en www.andoain.eus (servicios telemáticos).",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "País Vasco",
+   "provincia": "Gipuzkoa",
+   "municipio": "Andoain"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951179",
+  "plazo_pendiente": false,
+  "categoria": "Educación y becas",
+  "organismo": "TOLOSA",
+  "publicada": "2026-12-23",
+  "presupuesto": 21000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951179",
+  "sigue_siendo_relevante": true,
+  "titulo": "Becas para gestionar Puntos de Información Juvenil de Tolosa",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Jóvenes de 14 a 30 años (según años naturales) que quieran gestionar un punto de información juvenil de Tolosa. Si son menores, necesitan autorización de su representante legal.",
+  "cuantia": "500,00 € por beca, igual para todas las personas beneficiarias. Presupuesto total de la convocatoria: 4.000,00 €. Se paga el 100 % tras justificar la actividad.",
+  "requisitos": [
+   "Tener entre 14 y 30 años (según años naturales)",
+   "Estar al corriente de obligaciones tributarias y de Seguridad Social",
+   "No tener deudas ni sanciones en periodo ejecutivo con el Ayuntamiento de Tolosa",
+   "No estar en las prohibiciones de la Ley General de Subvenciones",
+   "Obtener al menos 50 de 100 puntos en la valoración del proyecto",
+   "Presentar memoria y una foto mensual del punto de información como justificación"
+  ],
+  "plazo_texto": "Del 15 de mayo al 15 de junio de 2027. Las actividades se realizan del 1 de septiembre de 2027 al 30 de junio de 2028.",
+  "plazo_fin": "2027-06-15",
+  "como_solicitar": "Por la sede electrónica del Ayuntamiento de Tolosa (udala.tolosa.eus) o presencialmente en la oficina UDATE (Plaza Zaharra 6B), con el impreso de solicitud y el proyecto de actividad.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "País Vasco",
+   "provincia": "Gipuzkoa",
+   "municipio": "Tolosa"
+  },
+  "criterios": {
+   "edad_min": 14,
+   "edad_max": 30,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951162",
+  "plazo_pendiente": true,
+  "categoria": "Cultura y deporte",
+  "organismo": "BORNOS",
+  "publicada": "2026-12-23",
+  "presupuesto": 16200,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951162",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones Carnaval 2027 del Ayuntamiento de Bornos (Cádiz)",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Personas físicas y entidades que no desarrollan actividad económica y participan en el Carnaval de Bornos 2027. Los detalles exactos están en las bases.",
+  "cuantia": "Presupuesto total de 16.200 €. El importe por solicitante: según bases.",
+  "requisitos": [
+   "No desarrollar actividad económica (persona física o jurídica)",
+   "Actividad relacionada con el Carnaval 2027 de Bornos (según bases)",
+   "Presentar la solicitud dentro del plazo",
+   "Resto de requisitos: según bases"
+  ],
+  "plazo_texto": "10 días hábiles desde el día siguiente a la publicación del anuncio en el BOP de Cádiz.",
+  "plazo_fin": null,
+  "como_solicitar": "Ante el Ayuntamiento de Bornos, según las bases publicadas en el BOP (no consta sede electrónica en los datos).",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "Andalucía",
+   "provincia": "Cádiz",
+   "municipio": "Bornos"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": false,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "baja"
+ },
+ {
+  "id": "951156",
+  "plazo_pendiente": false,
+  "categoria": "Energía y suministros",
+  "organismo": "GALICIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 2400000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951156",
+  "sigue_siendo_relevante": true,
+  "titulo": "Plan Renova o Teu Vehículo 2027 en Galicia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "particulares",
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "ambos",
+  "solo_para": "",
+  "para_quien": "Personas con residencia habitual en Galicia, y también autónomos y empresas con domicilio o centro de trabajo en Galicia, que compren un vehículo nuevo eficiente y den de baja uno antiguo.",
+  "cuantia": "Ayuda del Inega de 2.600 € (turismo hasta 95 g CO2/km) o 1.800 € (turismo hasta 116 g CO2/km o furgoneta). Un 20 % más para familias numerosas. Además, descuento del concesionario de 1.000 €. Total: de 2.800 € a 4.120 €.",
+  "requisitos": [
+   "Residir en Galicia (personas físicas) o tener domicilio o centro de trabajo en Galicia (autónomos y empresas)",
+   "Comprar un vehículo nuevo (turismo M1 o furgoneta N1) con emisiones dentro de los límites y coste máximo de 42.000 € con impuestos (48.000 € si está adaptado para discapacidad o tiene 8-9 plazas)",
+   "Dar de baja definitiva un turismo de al menos 10 años o una furgoneta de al menos 5 años, con el impuesto de circulación al día",
+   "El vehículo a achatarrar debe ser del solicitante, su cónyuge o un familiar de primer grado desde antes de la publicación",
+   "Compra y achatarramiento entre el 1 de enero y el 30 de septiembre de 2027",
+   "No recibir otras ayudas para la misma finalidad"
+  ],
+  "plazo_texto": "Del 20 de enero de 2027 al 30 de septiembre de 2027, o hasta que se agote el dinero. Las solicitudes se resuelven por orden de entrada.",
+  "plazo_fin": "2027-09-30",
+  "como_solicitar": "Se pide a través de un concesionario o punto de venta adherido al plan, que tramita la solicitud por vía electrónica ante el Inega y aplica el descuento en la factura.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951781",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "REGIÓN DE MURCIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 297000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951781",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas servicios de apoyo en Defensa y Seguridad, Región de Murcia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "industria",
+   "tecnologia",
+   "servicios"
+  ],
+  "para_contratar": false,
+  "publico": "ambos",
+  "solo_para": "",
+  "para_quien": "Empresas y autónomos de cualquier tamaño con un centro de trabajo en la Región de Murcia, de los sectores (CNAE) permitidos en el Anexo I de la Orden. También comunidades de bienes.",
+  "cuantia": "85 % de los costes elegibles, con máximos según servicio: de 2.500 € (inscripción DGAM) hasta 20.000 € (licitaciones OTAN). Crédito total: 297.000 €.",
+  "requisitos": [
+   "Tener un centro de trabajo abierto en la Región de Murcia",
+   "Estar en un sector (CNAE) elegible del Anexo I de la Orden",
+   "Contratar el servicio a un proveedor externo que acredite experiencia (certificados de buena ejecución)",
+   "No tener ayuda concedida para el mismo servicio en convocatorias anteriores",
+   "Cumplir los requisitos particulares de cada servicio (p. ej. estar inscrito en la DGAM para la homologación)"
+  ],
+  "plazo_texto": "Desde las 9:00 h del día siguiente a la publicación del extracto en el BORM y hasta 3 meses después de esa publicación.",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía electrónica en la sede del INFO (https://sede.institutofomentomurcia.es/infodirecto) con los modelos normalizados.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Murcia",
+   "provincia": "Murcia",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951780",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "REGIÓN DE MURCIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 200000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951780",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas innovación abierta Defensa y Seguridad, Región de Murcia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Empresas y autónomos de cualquier sector (excepto pesca, acuicultura y producción agrícola primaria), con un centro de trabajo abierto en la Región de Murcia. También comunidades de bienes.",
+  "cuantia": "Subvención a fondo perdido del 100% de los costes elegibles, con un máximo de 40.000 € por beneficiario. Presupuesto total: 200.000 €.",
+  "requisitos": [
+   "Tener un centro de trabajo abierto en la Región de Murcia donde se desarrolle el proyecto",
+   "Presentar un proyecto que desarrolle un prototipo o producto mínimo viable que resuelva uno de los retos publicados",
+   "No dedicarse a pesca, acuicultura ni producción primaria agrícola",
+   "Comunidades de bienes: nombrar un representante o apoderado único",
+   "Ejecutar el proyecto en un máximo de 1 año desde la concesión"
+  ],
+  "plazo_texto": "Desde las 9:00 del día siguiente a la publicación del extracto en el BORM y hasta 2 meses después de esa publicación.",
+  "plazo_fin": null,
+  "como_solicitar": "Con los modelos normalizados, por la sede electrónica del INFO: https://sede.institutofomentomurcia.es/infodirecto",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Murcia",
+   "provincia": "Murcia",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951776",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "REGIÓN DE MURCIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 500000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951776",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvención inversiones productivas para autónomos y comunidades de bienes en Murcia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes que sean personas físicas (autónomos) o comunidades de bienes, de cualquier sector salvo pesca, acuicultura, producción agrícola primaria y algunos sectores industriales (acero, carbón, energía, transporte…). La inversión debe hacerse en la Región de Murcia.",
+  "cuantia": "Subvención a fondo perdido: hasta el 50% de los costes elegibles en pequeñas empresas y el 40% en medianas, con un máximo de 50.000 € por beneficiario. Crédito total: 500.000 €.",
+  "requisitos": [
+   "Ser pyme (persona física o comunidad de bienes) con la inversión en la Región de Murcia",
+   "Inversión elegible mínima de 50.000 €, en activos materiales nuevos comprados a terceros",
+   "Obtener al menos 30 puntos en el baremo de valoración",
+   "No estar en situación de crisis ni en otros supuestos de exclusión de las bases",
+   "Presentar la solicitud por vía electrónica con certificado electrónico"
+  ],
+  "plazo_texto": "Del 11 de enero de 2027 (9:00 h) al 11 de marzo de 2027 (23:59 h).",
+  "plazo_fin": "2027-03-11",
+  "como_solicitar": "Por vía electrónica con certificado digital, en la sede electrónica del Instituto de Fomento (www.institutofomentomurcia.es/infodirecto).",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Murcia",
+   "provincia": "Murcia",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951775",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "CÁMARA DE COMERCIO DE GUIPÚZCOA",
+  "publicada": "2026-12-23",
+  "presupuesto": 21641.82,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951775",
+  "sigue_siendo_relevante": true,
+  "titulo": "Misión comercial a Turquía 2027 para pymes de Gipuzkoa",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "pymes",
+   "autonomos"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica con domicilio social o centro productivo en Gipuzkoa. Máximo 6 empresas beneficiarias, por orden de registro de la solicitud.",
+  "cuantia": "Hasta 1.442,79 € por empresa (40% de los gastos con FEDER; el 60% restante lo paga la empresa). Gastos de viaje: 541 € de transporte, 220 €/día de alojamiento y manutención (máx. 4 días) y agenda individual de hasta 1.950 €, más 7% de costes indirectos.",
+  "requisitos": [
+   "Ser pyme con domicilio social o centro productivo en Gipuzkoa y alta en el IAE",
+   "Facturación mínima de 100.000 € en el último año",
+   "Plantilla media en 2026 de al menos 2 empleados por cuenta ajena",
+   "Estar al corriente con Hacienda y la Seguridad Social",
+   "No ser empresa en crisis y cumplir el límite de minimis (300.000 € en 3 años)",
+   "Excluidos: comunidades de bienes, sociedades civiles, autónomos societarios o colaboradores y entidades sin ánimo de lucro"
+  ],
+  "plazo_texto": "Del 4 de enero de 2027 (09:00) al 15 de enero de 2027 (14:00), o antes si se agota el crédito.",
+  "plazo_fin": "2027-01-15",
+  "como_solicitar": "Solo por internet en la sede electrónica de la Cámara de Gipuzkoa (https://sede.camara.es/sede/gipuzkoa), con certificado electrónico reconocido.",
+  "zona": {
+   "ambito": "provincial",
+   "comunidad": "País Vasco",
+   "provincia": "Gipuzkoa",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951568",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "DIPUTACIÓN PROV. DE PALENCIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 1282990,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951568",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a la inversión para empresas rurales en Palencia 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": true,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Autónomos, microempresas y pymes (también sociedades, cooperativas y comunidades de bienes) que inviertan en el medio rural de la provincia de Palencia, sin contar la capital, y creen o mantengan empleo estable.",
+  "cuantia": "Línea 1 (nuevas empresas): hasta el 40% de la inversión, más 5% extra en ciertos casos, máximo 50.000,00 €. Traspasos: hasta el 20%, máximo 20.000,00 €. Línea 2 (empresas existentes): 35% micro y pequeñas, 25% medianas, máximo 50.000,00 €. Línea 3 (alquiler): 75% de hasta 8 meses de alquiler, máximo 6.000,00 €.",
+  "requisitos": [
+   "Invertir en el medio rural de Palencia (excepto la capital), con el centro de trabajo allí",
+   "Inversión mínima de 6.000,00 € sin IVA en las Líneas 1 y 2",
+   "Crear o mantener empleo estable directo o empleo propio como autónomo",
+   "Línea 1 y 3: empresa creada desde el 1 de enero de 2026; Línea 2: empresa constituida antes de esa fecha",
+   "Quedan excluidas la producción agrícola y ganadera primaria y los servicios de apoyo a la agricultura",
+   "Mantener la actividad al menos 2 años tras la justificación (Líneas 1 y 2)"
+  ],
+  "plazo_texto": "Hasta el 26 de febrero de 2027.",
+  "plazo_fin": "2027-02-26",
+  "como_solicitar": "Por vía electrónica en la sede electrónica de la Diputación de Palencia (apartado «Subvenciones y ayudas»), con certificado electrónico del solicitante; también presencial con el modelo A-0 si no se está obligado a la vía electrónica.",
+  "zona": {
+   "ambito": "provincial",
+   "comunidad": "Castilla y León",
+   "provincia": "Palencia",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951516",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "DIPUTACIÓN FORAL DE BIZKAIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 4600000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951516",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones 3i innovación e inversión para empresas de Bizkaia 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "industria",
+   "construccion",
+   "transporte",
+   "servicios",
+   "comercio"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes con personalidad jurídica propia, con al menos 10 trabajadores y un centro productivo en Bizkaia. Deben ser de industria, construcción, transporte, servicios ligados a la industria o comercio al por mayor.",
+  "cuantia": "Según bases. El presupuesto total de la convocatoria es de 4.600.000 €.",
+  "requisitos": [
+   "Ser pyme con personalidad jurídica propia",
+   "Tener al menos un centro productivo en Bizkaia, o crearlo con el proyecto",
+   "Ejercer actividad en industria, construcción, transporte, servicios conexos con la industria o comercio al por mayor, y estar dada de alta en el IAE",
+   "Tener 10 o más personas en plantilla (equivalentes anuales a jornada completa)",
+   "Estar al corriente con Hacienda, la Seguridad Social y el reintegro de subvenciones"
+  ],
+  "plazo_texto": "Del 1 al 19 de febrero de 2027.",
+  "plazo_fin": "2027-02-19",
+  "como_solicitar": "Por vía electrónica en la sede electrónica de la Diputación Foral de Bizkaia (ebizkaia.eus).",
+  "zona": {
+   "ambito": "provincial",
+   "comunidad": "País Vasco",
+   "provincia": "Bizkaia",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "951505",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "REGIÓN DE MURCIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 4500000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951505",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvención a pymes para inversiones productivas en Murcia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes con personalidad jurídica, de cualquier sector, que hagan una inversión en la Región de Murcia. Quedan fuera la pesca, la acuicultura, la producción agrícola primaria y los sectores del acero, carbón, construcción naval, fibras sintéticas, transporte y energía.",
+  "cuantia": "Subvención a fondo perdido del 50% de los costes elegibles para pequeñas empresas y del 40% para medianas. Máximo 50.000 € por beneficiario. Crédito total de la convocatoria: 4.500.000 €.",
+  "requisitos": [
+   "Ser pyme con personalidad jurídica y hacer la inversión en la Región de Murcia",
+   "Inversión elegible mínima de 100.000 € en activos materiales nuevos comprados a terceros",
+   "No comprar terrenos, edificios, obra civil (salvo la imprescindible), formación ni dietas o desplazamientos",
+   "Sacar al menos 50 puntos en el baremo de valoración",
+   "Ejecutar la inversión desde la solicitud hasta 12 meses tras la concesión, ampliables 6 meses, y justificarla en 1 mes"
+  ],
+  "plazo_texto": "Desde las 9:00 h del 11 de enero de 2027 hasta las 23:59 h del 11 de marzo de 2027.",
+  "plazo_fin": "2027-03-11",
+  "como_solicitar": "Por vía electrónica con certificado digital, en la sede del Instituto de Fomento de la Región de Murcia (www.institutofomentomurcia.es/infodirecto).",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Murcia",
+   "provincia": "Murcia",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "951433",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "DIPUTACIÓN FORAL DE BIZKAIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 580000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951433",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a la transmisión de empresas en Bizkaia 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Empresas, autónomos y profesionales, comunidades de bienes y sociedades civiles con actividad en Bizkaia que se quedan con un negocio ya existente (transmisión empresarial).",
+  "cuantia": "Según bases. El texto disponible no recoge la cuantía del Área 3. El presupuesto total de la convocatoria es de 580.000 €.",
+  "requisitos": [
+   "Tener domicilio social, domicilio fiscal y centro de trabajo en Bizkaia.",
+   "Estar de alta en actividades económicas en la Hacienda Foral de Bizkaia y mantener el alta hasta el cierre del expediente.",
+   "La persona promotora debe ser autónoma o socia trabajadora de la empresa y dedicarse a ella en exclusiva (menos del 50% de la jornada trabajando por cuenta ajena).",
+   "Haber hecho el curso de la Escuela de Emprendimiento Bizkaia y haber recibido asesoramiento de una entidad del Área 1.",
+   "No estar en ninguna de las prohibiciones de la Norma Foral 5/2005 ni haber sido sancionado por discriminación por sexo."
+  ],
+  "plazo_texto": "Del 16 de marzo al 8 de abril de 2027.",
+  "plazo_fin": "2027-04-08",
+  "como_solicitar": "Por vía electrónica, en la sede electrónica de la Diputación Foral de Bizkaia (catálogo de trámites y servicios de ebizkaia.eus).",
+  "zona": {
+   "ambito": "provincial",
+   "comunidad": "País Vasco",
+   "provincia": "Bizkaia",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "951425",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "DIPUTACIÓN FORAL DE BIZKAIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 5408990,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951425",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas para crear y poner en marcha empresas en Bizkaia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Autónomos, profesionales, comunidades de bienes, sociedades civiles y empresas nuevas con sede y centro de trabajo en Bizkaia. Deben haberse dado de alta en actividades económicas entre el 31/07/2026 y el 30/07/2027.",
+  "cuantia": "Según bases. Se calcula según el cálculo y la cuantía de la Base 10, que no aparece en el texto disponible. Cubre los gastos de inicio y funcionamiento del primer año. Presupuesto total de la convocatoria: 5.408.990 €.",
+  "requisitos": [
+   "Domicilio social, domicilio fiscal y centro de trabajo en Bizkaia.",
+   "Alta en actividades económicas en la Hacienda Foral de Bizkaia entre el 31/07/2026 y el 30/07/2027, y mantenerla durante todo el trámite.",
+   "No tener otra alta vigente en actividades económicas a nombre de la persona promotora en la fecha del alta.",
+   "Dedicación exclusiva: no trabajar por cuenta ajena más del 50% de la jornada ordinaria.",
+   "La persona promotora debe haber hecho el curso de la Escuela de Emprendimiento Bizkaia y haber recibido asesoramiento de una entidad del Área 1."
+  ],
+  "plazo_texto": "Del 16 de marzo al 8 de abril de 2027.",
+  "plazo_fin": "2027-04-08",
+  "como_solicitar": "Por vía electrónica en la sede electrónica de la Diputación Foral de Bizkaia (ebizkaia.eus, catálogo de trámites y servicios).",
+  "zona": {
+   "ambito": "provincial",
+   "comunidad": "País Vasco",
+   "provincia": "Bizkaia",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": true,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "951273",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "GALICIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 29000000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951273",
+  "sigue_siendo_relevante": true,
+  "titulo": "Préstamos del IGAPE para pymes y autónomos en Galicia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica en Galicia. Según los datos oficiales, también pueden pedirla grandes empresas.",
+  "cuantia": "Presupuesto total de 29.000.000 €. La cuantía de cada préstamo y sus condiciones: según bases.",
+  "requisitos": [
+   "Tener actividad económica en Galicia (pyme o persona física con actividad)",
+   "Resto de requisitos: según bases, que no se pueden leer en los documentos disponibles"
+  ],
+  "plazo_texto": "Del 21 de enero al 22 de marzo de 2027.",
+  "plazo_fin": "2027-03-22",
+  "como_solicitar": "Según bases, a través del IGAPE. Los datos oficiales no indican la sede electrónica.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "baja"
+ },
+ {
+  "id": "951250",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "GALICIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 2000000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951250",
+  "sigue_siendo_relevante": true,
+  "titulo": "Préstamos directos del IGAPE para pymes y autónomos en Galicia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica en Galicia. Las bases también citan a la gran empresa, pero la ficha se centra en pymes y autónomos.",
+  "cuantia": "Según bases. Presupuesto total de la convocatoria: 2.000.000 €.",
+  "requisitos": [
+   "Tener actividad económica en Galicia",
+   "Ser pyme o persona física que desarrolla actividad económica",
+   "Cumplir el régimen de minimis general",
+   "Resto de requisitos según bases"
+  ],
+  "plazo_texto": "Del 12 de enero de 2027 al 1 de diciembre de 2027.",
+  "plazo_fin": "2027-12-01",
+  "como_solicitar": "Según bases. Se tramita ante el IGAPE (Instituto Gallego de Promoción Económica); no consta sede electrónica en los datos.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "baja"
+ },
+ {
+  "id": "951248",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "REGIÓN DE MURCIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 900000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951248",
+  "sigue_siendo_relevante": true,
+  "titulo": "Cheque Economía Circular para pymes de Murcia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "pymes",
+   "autonomos"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "industria",
+   "construccion",
+   "transporte",
+   "tecnologia",
+   "servicios"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y autónomos de la Región de Murcia de ciertos sectores (industria, energía, agua, construcción, transporte, información, finanzas, ingeniería y sanidad) que quieran contratar servicios externos para proyectos de economía circular.",
+  "cuantia": "70% del coste subvencionable, 85% si la actividad está en ámbitos de la estrategia RIS4 Murcia. Máximo 30.000 € por proyecto (hasta 5.000 € de asesoramiento jurídico y 8.000 € por patentes en el extranjero o 2.000 € en España).",
+  "requisitos": [
+   "Ser pyme o persona física con actividad económica en la Región de Murcia, en un CNAE elegible",
+   "Tener al menos un empleado con formación y competencias en la materia del proyecto",
+   "Contratar a un proveedor externo con 3 certificados de buena ejecución de los últimos 5 años",
+   "Proyecto que mejore demostrablemente la economía circular de la empresa o su cadena de valor",
+   "No se subvenciona compra de equipos, licencias, software ni tasas de patentes"
+  ],
+  "plazo_texto": "Desde las 9:00 h del día siguiente a la publicación del extracto en el BORM hasta el 15 de julio de 2027 según el texto de la resolución (los datos oficiales indican 2026-07-15).",
+  "plazo_fin": "2027-07-15",
+  "como_solicitar": "Por la sede electrónica del Instituto de Fomento de la Región de Murcia (https://sede.institutofomentomurcia.es) con los modelos normalizados.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Murcia",
+   "provincia": "Murcia",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "951244",
+  "plazo_pendiente": false,
+  "categoria": "Transporte",
+  "organismo": "GALICIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 100000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951244",
+  "sigue_siendo_relevante": true,
+  "titulo": "Plan Renueva tu Vehículo 2027 en Galicia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "particulares",
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "ambos",
+  "solo_para": "",
+  "para_quien": "Personas físicas residentes en Galicia, autónomos y empresas con domicilio o centro de trabajo en Galicia que compren un vehículo nuevo eficiente y den de baja un vehículo antiguo.",
+  "cuantia": "Entre 1.800 € y 2.600 € de ayuda del Inega según el tipo de vehículo. Familias numerosas: +20% (520 € o 360 € más). Además, el punto de venta aplica un descuento de 1.000 €. Total de 2.800 € a 4.120 €.",
+  "requisitos": [
+   "Residir en Galicia (particulares) o tener domicilio o centro de trabajo en Galicia (autónomos y empresas).",
+   "Comprar un vehículo nuevo de hasta 42.000 € con impuestos incluidos: turismo M1 de hasta 116 g CO2/km o furgoneta N1 con los límites de emisiones fijados. El límite sube 6.000 € si está adaptado para personas con discapacidad o tiene 8 o 9 plazas.",
+   "Dar de baja definitiva un turismo de al menos 10 años o una furgoneta de al menos 5 años, con el impuesto de circulación al día.",
+   "El vehículo a achatarrar debe ser del solicitante, su cónyuge o un familiar de primer grado desde antes de la publicación de la convocatoria.",
+   "Comprar el vehículo y achatarrar el antiguo entre el 1 de enero y el 30 de septiembre de 2027.",
+   "Particulares: un solo vehículo. Autónomos y empresas: máximo diez vehículos, sujetos al límite de minimis de 300.000 € en tres años."
+  ],
+  "plazo_texto": "Del 20 de enero de 2027 al 30 de septiembre de 2027 (20:00 h) o hasta agotar fondos. Se resuelve por orden de entrada.",
+  "plazo_fin": "2027-09-30",
+  "como_solicitar": "La solicitud la tramita electrónicamente un concesionario o punto de venta adherido al plan, que descuenta la ayuda en la factura.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951241",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "COMUNITAT VALENCIANA",
+  "publicada": "2026-12-23",
+  "presupuesto": 10000000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951241",
+  "sigue_siendo_relevante": true,
+  "titulo": "Subvenciones IVACE para proyectos de I+D de empresas, Comunitat Valenciana 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica que hagan proyectos de I+D en la Comunitat Valenciana. También pueden pedirla grandes empresas, según la convocatoria.",
+  "cuantia": "Según bases. La convocatoria tiene un presupuesto total de 10.000.000 €. El importe por proyecto no aparece en los textos recibidos.",
+  "requisitos": [
+   "Ser empresa o persona física con actividad económica y cumplir el tamaño de empresa que fije la convocatoria",
+   "Hacer el proyecto de I+D en la Comunitat Valenciana",
+   "Estar al corriente con Hacienda y la Seguridad Social",
+   "No estar en ninguna de las prohibiciones del artículo 13 de la Ley General de Subvenciones",
+   "Tener las licencias y registros que exija su actividad"
+  ],
+  "plazo_texto": "Del 21 de enero de 2027 al 2 de marzo de 2027.",
+  "plazo_fin": "2027-03-02",
+  "como_solicitar": "Por vía telemática en la sede electrónica del IVACE (www.ivace.es), con firma electrónica avanzada, adjuntando la memoria del proyecto.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Comunitat Valenciana",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "951238",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "GALICIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 60000000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951238",
+  "sigue_siendo_relevante": true,
+  "titulo": "Préstamos directos IGAPE 2027 para empresas y autónomos en Galicia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas que desarrollan una actividad económica en Galicia. Las bases también incluyen a la gran empresa, pero la ficha se centra en autónomos y pymes.",
+  "cuantia": "Según bases. El presupuesto total de la convocatoria es de 60.000.000 €.",
+  "requisitos": [
+   "Desarrollar una actividad económica en Galicia",
+   "Ser pyme o persona física con actividad económica",
+   "Cumplir las condiciones del Reglamento (UE) 651/2014 y de las bases",
+   "Según bases: tipo de proyecto de inversión financiable"
+  ],
+  "plazo_texto": "Del 12 de enero de 2027 al 1 de diciembre de 2027.",
+  "plazo_fin": "2027-12-01",
+  "como_solicitar": "Según bases. Se tramita ante el IGAPE; los documentos no detallan la sede electrónica.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "baja"
+ },
+ {
+  "id": "951234",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "EXTREMADURA",
+  "publicada": "2026-12-23",
+  "presupuesto": 450000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951234",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas contra la despoblación en Extremadura: servicios de ocio",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "cultura_ocio"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica que ofrezcan servicios de ocio en núcleos rurales de Extremadura con especiales dificultades demográficas.",
+  "cuantia": "Según bases. El presupuesto total de la convocatoria es de 450.000 €.",
+  "requisitos": [
+   "Ser pyme o persona física que desarrolla una actividad económica",
+   "Que la actividad sean servicios de ocio (línea 3 de la convocatoria)",
+   "Que la actividad se ubique en un núcleo de población rural con especiales dificultades demográficas en Extremadura",
+   "Resto de condiciones según bases (no se han podido leer en el texto de la resolución)"
+  ],
+  "plazo_texto": "Dos meses desde el día siguiente a la publicación de la convocatoria y su extracto en el DOE.",
+  "plazo_fin": null,
+  "como_solicitar": "Por la sede electrónica de la Junta de Extremadura: https://www.juntaex.es/w/0726025",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Extremadura",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "baja"
+ },
+ {
+  "id": "951233",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "EXTREMADURA",
+  "publicada": "2026-12-23",
+  "presupuesto": 450000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951233",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas al comercio y servicios contra la despoblación en Extremadura",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "comercio",
+   "servicios"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica (comercio y servicios) en núcleos de población rurales de Extremadura con especiales dificultades demográficas.",
+  "cuantia": "Según bases. El presupuesto total de la convocatoria es de 450.000 €.",
+  "requisitos": [
+   "Ser pyme o persona física que ejerce una actividad económica",
+   "Tener la actividad de comercio o servicios en un núcleo rural con especiales dificultades demográficas",
+   "Cumplir el resto de condiciones de las bases, que no se han podido leer"
+  ],
+  "plazo_texto": "Dos meses a contar desde el día siguiente a la publicación de la convocatoria y su extracto en el DOE.",
+  "plazo_fin": null,
+  "como_solicitar": "Por la sede electrónica de la Junta de Extremadura: https://www.juntaex.es/w/0726025.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Extremadura",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "baja"
+ },
+ {
+  "id": "951232",
+  "plazo_pendiente": true,
+  "categoria": "Autónomos y empresas",
+  "organismo": "EXTREMADURA",
+  "publicada": "2026-12-23",
+  "presupuesto": 550000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951232",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas al relevo empresarial contra la despoblación en Extremadura",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica que asumen el relevo de un negocio en núcleos rurales de Extremadura con especiales dificultades demográficas.",
+  "cuantia": "Según bases. El presupuesto total de la convocatoria es de 550.000 €.",
+  "requisitos": [
+   "Ser pyme o persona física que desarrolla actividad económica",
+   "Que el negocio esté en un núcleo de población rural de Extremadura con especiales dificultades demográficas",
+   "Que se trate de un relevo empresarial (línea 1 de las ayudas)",
+   "Resto de condiciones según bases"
+  ],
+  "plazo_texto": "Dos meses desde el día siguiente a la publicación de la convocatoria y su extracto en el DOE.",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía electrónica en la sede de la Junta de Extremadura: https://www.juntaex.es/w/0726025",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Extremadura",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "baja"
+ },
+ {
+  "id": "951230",
+  "plazo_pendiente": false,
+  "categoria": "Campo y ganadería",
+  "organismo": "GALICIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 250000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951230",
+  "sigue_siendo_relevante": true,
+  "titulo": "Préstamos directos IGAPE 2027 para agricultura en Galicia",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "agricultura"
+  ],
+  "sectores_actividad": [
+   "agrario"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica en el sector agrícola en Galicia. Los datos oficiales también citan a la gran empresa, pero las bases no se pueden leer con detalle.",
+  "cuantia": "Según bases. Presupuesto total: 250.000 €. Son préstamos directos, sujetos al régimen de mínimis agrícola.",
+  "requisitos": [
+   "Tener actividad económica en el sector agrícola en Galicia",
+   "Ser pyme o persona física con actividad económica",
+   "Cumplir el límite de ayudas de mínimis agrícola",
+   "Resto de condiciones según bases"
+  ],
+  "plazo_texto": "Del 12 de enero al 1 de diciembre de 2027.",
+  "plazo_fin": "2027-12-01",
+  "como_solicitar": "Según bases: se solicita ante el IGAPE; no consta la sede electrónica en los datos disponibles.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "baja"
+ },
+ {
+  "id": "951223",
+  "plazo_pendiente": false,
+  "categoria": "Campo y ganadería",
+  "organismo": "GALICIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 250000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951223",
+  "sigue_siendo_relevante": true,
+  "titulo": "Préstamos directos IGAPE para pesca en Galicia 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [
+   "pesca_acuicultura"
+  ],
+  "sectores_actividad": [
+   "pesca"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas con actividad económica en el sector de la pesca en Galicia. El título habla de ayudas de minimis; las bases también citan a grandes empresas, pero los documentos no se pueden leer.",
+  "cuantia": "Según bases. Presupuesto total de la convocatoria: 250.000 €.",
+  "requisitos": [
+   "Tener actividad económica en el sector de la pesca",
+   "Actuar en Galicia",
+   "Ser pyme o persona física con actividad económica",
+   "Cumplir el límite de ayudas de minimis",
+   "Resto de requisitos: según bases"
+  ],
+  "plazo_texto": "Del 12 de enero de 2027 al 1 de diciembre de 2027.",
+  "plazo_fin": "2027-12-01",
+  "como_solicitar": "Según bases. Se tramita ante el IGAPE; no consta sede electrónica en los datos.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "baja"
+ },
+ {
+  "id": "951222",
+  "plazo_pendiente": false,
+  "categoria": "Empleo y oposiciones",
+  "organismo": "LEIOA",
+  "publicada": "2026-12-23",
+  "presupuesto": 104200,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951222",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a contratar personas desempleadas en Leioa (2026)",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": true,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Personas físicas o empresas privadas con centro de trabajo y actividad económica en Leioa que contraten con contrato indefinido a personas desempleadas empadronadas en Leioa e inscritas en Lanbide.",
+  "cuantia": "8.000 € por contrato indefinido a jornada completa (máx. 75 % del coste salarial anual). 10.000 € si la persona contratada es perceptora de RGI/IMV, menor de 35 años, parada de larga duración o mayor de 55 (máx. 100 % del coste). +10 % si es una mujer. Jornada parcial: proporcional. Presupuesto total: 104.200 €.",
+  "requisitos": [
+   "Tener centro de trabajo y actividad económica en Leioa",
+   "Contrato indefinido formalizado entre el 1 de enero y el 31 de diciembre de 2026",
+   "Persona contratada desempleada, inscrita en Lanbide y empadronada en Leioa con residencia legal",
+   "El contrato debe suponer creación neta de empleo y mantenerse al menos 12 meses",
+   "No vale contratar a familiares hasta segundo grado del empresario ni repetir a una persona ya subvencionada",
+   "Estar al corriente con Hacienda y Seguridad Social"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Bizkaia hasta el 28 de febrero de 2027.",
+  "plazo_fin": "2027-02-28",
+  "como_solicitar": "Por vía electrónica en la sede electrónica del Ayuntamiento de Leioa (https://udaletxean.leioa.eus) con el modelo oficial, o por los medios del art. 16 de la Ley 39/2015.",
+  "zona": {
+   "ambito": "municipal",
+   "comunidad": "País Vasco",
+   "provincia": "Bizkaia",
+   "municipio": "Leioa"
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951187",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "CATALUÑA",
+  "publicada": "2026-12-23",
+  "presupuesto": 6700000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951187",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas FEMPA 2027-2028 para pesca y acuicultura en Cataluña",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [
+   "pesca_acuicultura"
+  ],
+  "sectores_actividad": [
+   "pesca"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pescadores, acuicultores y empresas de transformación y comercialización de productos pesqueros en Cataluña (autónomos y pymes). También pueden pedirla cofradías, organizaciones y grandes empresas, según las bases.",
+  "cuantia": "Hasta el 50% del presupuesto de la actividad. Según el caso puede subir al 60%, 75% o 100%. Presupuesto total de la convocatoria: 6.700.000 €.",
+  "requisitos": [
+   "Tener actividad de pesca, acuicultura o comercialización de productos pesqueros en Cataluña",
+   "Para inversiones a bordo, la embarcación debe tener puerto base en Cataluña",
+   "Cumplir los requisitos de beneficiario de los apartados 2.2 y 2.3 de las bases reguladoras",
+   "Presentar la solicitud por vía telemática",
+   "Ejecutar la actividad como máximo el 30 de septiembre de 2028"
+  ],
+  "plazo_texto": "2 meses desde el día siguiente a la publicación de la convocatoria en el Diari Oficial de la Generalitat de Catalunya.",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía telemática en la Sede electrónica de la Generalitat, con los modelos oficiales del Departamento de Agricultura, Ganadería, Pesca y Alimentación.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Cataluña",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "951181",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "GALICIA",
+  "publicada": "2026-12-23",
+  "presupuesto": 30000000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951181",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas del IGAPE para atraer empresas a Galicia 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "todos"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y personas físicas que desarrollan una actividad económica, para proyectos de atracción de empresas a Galicia.",
+  "cuantia": "Según bases. El presupuesto total de la convocatoria es de 30.000.000 €.",
+  "requisitos": [
+   "Ser pyme o persona física con actividad económica",
+   "Proyecto vinculado a Galicia",
+   "Resto de condiciones según bases"
+  ],
+  "plazo_texto": "Del 14 de enero de 2027 al 30 de septiembre de 2027.",
+  "plazo_fin": "2027-09-30",
+  "como_solicitar": "Según bases, ante el IGAPE (Instituto Gallego de Promoción Económica); los datos disponibles no indican la sede electrónica.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Galicia",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "baja"
+ },
+ {
+  "id": "951178",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "CATALUÑA",
+  "publicada": "2026-12-23",
+  "presupuesto": 2171508.16,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951178",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayuda por el coste de fertilizantes en explotaciones agrarias de Cataluña 2026",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "explotaciones_agrarias",
+   "autonomos",
+   "pymes",
+   "particulares"
+  ],
+  "sectores_agrarios": [
+   "agricultura"
+  ],
+  "sectores_actividad": [
+   "agrario"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "Titulares de explotaciones agrarias que presentaron la DUN 2026 en plazo",
+  "para_quien": "Titulares de explotaciones agrarias de Cataluña con tierras de cultivo o cultivos permanentes que presentaron la DUN 2026 en plazo y cumplen las bases.",
+  "cuantia": "92,50 € por hectárea de regadío y 38,33 € por hectárea de secano de superficie elegible. No se concede si el importe es inferior a 100 € por persona beneficiaria. Presupuesto máximo: 2.171.508,16 €.",
+  "requisitos": [
+   "Ser titular de una explotación agraria en Cataluña",
+   "Haber presentado la DUN 2026 dentro de plazo",
+   "Tener superficie elegible de cultivo o cultivos permanentes",
+   "Cumplir los requisitos de las bases reguladoras (Orden ARP/236/2026)",
+   "Cuenta bancaria declarada en la DUN 2026 a nombre de la persona beneficiaria"
+  ],
+  "plazo_texto": "No hay que presentar solicitud: con la publicación en el DOGC se consideran presentadas las de quienes hicieron la DUN 2026. Se puede renunciar en 10 días hábiles desde el día siguiente a la publicación.",
+  "plazo_fin": null,
+  "como_solicitar": "No hace falta solicitarla; se tramita de oficio con la DUN 2026. Para renunciar, se usa el trámite de la aplicación «La meva DUN».",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Cataluña",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "951170",
+  "plazo_pendiente": false,
+  "categoria": "Campo y ganadería",
+  "organismo": "CATALUÑA",
+  "publicada": "2026-12-23",
+  "presupuesto": 1200000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951170",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a pescadores de cerco por paralización temporal en Cataluña",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [
+   "pesca_acuicultura"
+  ],
+  "sectores_actividad": [
+   "pesca"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "Pescadores y armadores enrolados en barcos de cerco con puerto base en Roses, L'Escala, Sant Feliu de Guíxols, Palamós, Blanes, Arenys de Mar, Barcelona, Vilanova i la Geltrú, Cambrils, Tarragona o L'Ametlla de Mar",
+  "para_quien": "Pescadores, tanto trabajadores por cuenta ajena como armadores, enrolados en una embarcación de cerco con puerto base en Cataluña afectada por la parada temporal 2026-2027.",
+  "cuantia": "50 € por cada día subvencionable. Los días varían según el puerto, por ejemplo 52 días en Vilanova i la Geltrú (2.600 €). Presupuesto total: 1.200.000,00 €.",
+  "requisitos": [
+   "Estar enrolado en una embarcación de cerco con puerto base en uno de los 11 puertos de la convocatoria",
+   "Cumplir los requisitos de las bases reguladoras (base 6.6), acreditados con certificado de la cofradía de pescadores",
+   "Declaración firmada de no haber cometido infracciones graves de la política pesquera común, pesca ilegal ni fraude en el FEMP o el FEMPA",
+   "Haber realizado la parada entre el 9 de noviembre de 2026 y el 18 de abril de 2027"
+  ],
+  "plazo_texto": "Desde el día siguiente a la publicación en el DOGC hasta el 30 de abril de 2027, o hasta que se agote el presupuesto.",
+  "plazo_fin": "2027-04-30",
+  "como_solicitar": "Por vía telemática, con los modelos de la sede electrónica de la Generalitat de Catalunya, adjuntando el certificado de la cofradía y la declaración firmada.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Cataluña",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "media"
+ },
+ {
+  "id": "951138",
+  "plazo_pendiente": true,
+  "categoria": "Cultura y deporte",
+  "organismo": "EXTREMADURA",
+  "publicada": "2026-12-23",
+  "presupuesto": 270000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951138",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a la producción de teatro, danza y música en Extremadura 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "cultura_ocio"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Empresas y profesionales (también personas físicas con actividad económica) que producen teatro, danza, espectáculos multidisciplinares o música, con al menos un año de actividad o un montaje ya producido.",
+  "cuantia": "Entre 6.000 € y 50.000 € según el presupuesto del proyecto (de 10.000 € a más de 85.000 €). Máximo el 60 % del presupuesto aprobado, sin IVA. Presupuesto total de la convocatoria: 270.000 €.",
+  "requisitos": [
+   "Tener al menos un año de actividad profesional antes de la convocatoria, o haber producido al menos un montaje escénico o musical.",
+   "Presupuesto del proyecto superior a 10.000 € (IVA excluido).",
+   "Estar al corriente con Hacienda, la Seguridad Social y la Hacienda de Extremadura.",
+   "Invertir en Extremadura al menos el 75 % de la ayuda, contratando a personas y empresas de la región.",
+   "Ejercer actividad económica en Extremadura y tener sucursal u oficina en España al tramitar el pago.",
+   "Empezar el proyecto desde el 1 de enero de 2027 y terminarlo antes del 7 de noviembre de 2027."
+  ],
+  "plazo_texto": "15 días hábiles desde el día siguiente a la publicación de la convocatoria y su extracto en el Diario Oficial de Extremadura.",
+  "plazo_fin": null,
+  "como_solicitar": "Por vía telemática en la sede electrónica de la Junta de Extremadura (www.juntaex.es, ficha del trámite), con el modelo del Anexo I y certificado electrónico o DNIe; las personas físicas también pueden presentarla en un registro presencial.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Extremadura",
+   "provincia": "",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "951099",
   "plazo_pendiente": false,
   "categoria": "Cultura y deporte",
