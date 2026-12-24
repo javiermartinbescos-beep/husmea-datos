@@ -1,5 +1,190 @@
 [
  {
+  "id": "951828",
+  "plazo_pendiente": true,
+  "categoria": "Educación y becas",
+  "organismo": "COMUNIDAD FORAL DE NAVARRA",
+  "publicada": "2026-12-24",
+  "presupuesto": 585000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951828",
+  "sigue_siendo_relevante": true,
+  "titulo": "Becas y ayudas de educación especial en Navarra 2026/2027",
+  "apartado": "ayuda",
+  "destinatarios": [
+   "particulares"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [],
+  "para_contratar": false,
+  "publico": "particulares",
+  "solo_para": "",
+  "para_quien": "Familias de alumnado con necesidades educativas especiales o de apoyo educativo, de 3 a 21 años, escolarizado en Navarra y con renta per cápita familiar de 2025 de hasta 18.000 €.",
+  "cuantia": "Becas: comedor hasta 700 €, transporte hasta 1.300 €, residencia hasta 1.800 €. Ayudas de apoyo: hasta 1.300 € (altas capacidades hasta 700 €) y transporte al centro de apoyo hasta 500 €.",
+  "requisitos": [
+   "Alumnado con necesidad específica de apoyo educativo o matriculado en educación especial, con domicilio en Navarra",
+   "Edad entre 3 y 21 años a 31-12-2026 (ayudas de Infantil, Primaria y ESO: de 3 a 18 años)",
+   "Renta per cápita familiar de 2025 no superior a 18.000 € o no estar obligado a declarar la renta",
+   "Haber pedido la beca del Ministerio de Educación, o justificar por qué no (anexo V)",
+   "Gastos realizados entre septiembre de 2026 y junio de 2027",
+   "Informe psicopedagógico y, en su caso, informe médico que justifique la necesidad"
+  ],
+  "plazo_texto": "15 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de Navarra (BON).",
+  "plazo_fin": null,
+  "como_solicitar": "Por internet en www.navarra.es con certificado digital, DNI electrónico, Cl@ve o EDUCA, adjuntando la documentación escaneada; también por los medios del art. 16.4 de la Ley 39/2015.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Navarra",
+   "provincia": "Navarra",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": 3,
+   "edad_max": 21,
+   "requiere_hijos": true,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": true,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": "Renta per cápita familiar de 2025 no superior a 18.000 euros, o no obligados a declarar la renta",
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951840",
+  "plazo_pendiente": true,
+  "categoria": "Campo y ganadería",
+  "organismo": "COMUNIDAD FORAL DE NAVARRA",
+  "publicada": "2026-12-24",
+  "presupuesto": 105000,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951840",
+  "sigue_siendo_relevante": true,
+  "titulo": "Ayudas a productores en canales cortos en Navarra 2027",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes",
+   "explotaciones_agrarias"
+  ],
+  "sectores_agrarios": [
+   "agricultura",
+   "ecologico",
+   "vacuno",
+   "ovino_caprino",
+   "porcino",
+   "avicola",
+   "apicultura"
+  ],
+  "sectores_actividad": [
+   "agrario"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "Productores inscritos en el Registro de Canales Cortos de comercialización agroalimentaria de Navarra",
+  "para_quien": "Productores agroalimentarios (personas físicas o jurídicas) titulares de explotaciones inscritas en el Registro de Explotaciones Agrarias de Navarra, que venden sus productos propios en canal corto.",
+  "cuantia": "90% de los gastos subvencionables, hasta un máximo de 6.000 € por beneficiario. Hay límites por tipo de gasto (por ejemplo, 300 € por evento o 1.000 € para el cartel del punto de venta).",
+  "requisitos": [
+   "Estar inscrito en el Registro de Canales Cortos de comercialización agroalimentaria de Navarra",
+   "Ser titular de una explotación inscrita en el Registro de Explotaciones Agrarias de Navarra",
+   "Tener prevista la realización de un plan de actuación de promoción o desarrollo de canales cortos en Navarra",
+   "Estar al corriente de obligaciones tributarias y con la Seguridad Social",
+   "Gastos realizados entre el 1 de noviembre de 2026 y el 31 de octubre de 2027"
+  ],
+  "plazo_texto": "Un mes a partir del día siguiente a la publicación de la convocatoria en el Boletín Oficial de Navarra (BON).",
+  "plazo_fin": null,
+  "como_solicitar": "Solo por vía electrónica, en el Registro General Electrónico del Gobierno de Navarra (www.navarra.es), con el modelo oficial y la documentación exigida.",
+  "zona": {
+   "ambito": "autonómico",
+   "comunidad": "Navarra",
+   "provincia": "Navarra",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": true
+  },
+  "confianza": "alta"
+ },
+ {
+  "id": "951815",
+  "plazo_pendiente": false,
+  "categoria": "Autónomos y empresas",
+  "organismo": "CÁMARA DE COMERCIO DE CÁDIZ",
+  "publicada": "2026-12-24",
+  "presupuesto": 8878.86,
+  "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951815",
+  "sigue_siendo_relevante": true,
+  "titulo": "Visita a FRUIT LOGÍSTICA Berlín 2027 para pymes de Cádiz",
+  "apartado": "subvencion",
+  "destinatarios": [
+   "autonomos",
+   "pymes"
+  ],
+  "sectores_agrarios": [],
+  "sectores_actividad": [
+   "comercio",
+   "transporte",
+   "tecnologia",
+   "industria"
+  ],
+  "para_contratar": false,
+  "publico": "autonomos",
+  "solo_para": "",
+  "para_quien": "Pymes y autónomos con domicilio social o centro productivo en la provincia de Cádiz. Se dirige sobre todo a empresas de producto fresco, maquinaria, tecnología y logística. Otros sectores pueden participar si sobran ayudas.",
+  "cuantia": "Hasta 1.257,84 € por empresa (85% del gasto de viaje, cofinanciado por FEDER). La empresa paga el 15% restante y adelanta los gastos. Máximo 6 empresas beneficiarias.",
+  "requisitos": [
+   "Ser pyme o autónomo con actividad económica, de alta en el IAE y con sede o centro productivo en la provincia de Cádiz",
+   "Facturación mínima de 100.000 € en el último año",
+   "Plantilla media en 2026 de al menos 2 empleados por cuenta ajena",
+   "Estar al corriente con Hacienda y la Seguridad Social",
+   "Quedan excluidos autónomos societarios o colaboradores, comunidades de bienes, sociedades civiles y entidades sin ánimo de lucro",
+   "No se admite la producción primaria agrícola o pesquera, salvo que comercialice producto transformado"
+  ],
+  "plazo_texto": "Desde las 09:00 h del día hábil siguiente a la publicación del extracto en el BOP de Cádiz hasta el 18/01/2027 a las 14:00 h. Puede cerrar antes si se agota el crédito.",
+  "plazo_fin": "2027-01-18",
+  "como_solicitar": "Solo por la sede electrónica de la Cámara de Comercio de Cádiz (https://sede.camara.es/sede/cadiz), con certificado electrónico. Las ayudas se dan por orden de registro.",
+  "zona": {
+   "ambito": "provincial",
+   "comunidad": "Andalucía",
+   "provincia": "Cádiz",
+   "municipio": ""
+  },
+  "criterios": {
+   "edad_min": null,
+   "edad_max": null,
+   "requiere_hijos": null,
+   "requiere_alquiler": null,
+   "requiere_propiedad": null,
+   "requiere_discapacidad": null,
+   "requiere_desempleo": null,
+   "requiere_estudiante": null,
+   "requiere_autonomo": null,
+   "meses_empadronamiento": null,
+   "limite_ingresos": null,
+   "limite_patrimonio": null,
+   "requiere_vivienda_rural": null,
+   "requiere_explotacion": null
+  },
+  "confianza": "alta"
+ },
+ {
   "id": "951583",
   "plazo_pendiente": false,
   "categoria": "Ayudas sociales",

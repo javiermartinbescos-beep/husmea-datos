@@ -25,6 +25,31 @@
    "publicado": "2026-12-23"
   },
   {
+   "titulo": "Activa-T Joven: ayudas a ayuntamientos de Andalucía para contratar jóvenes desempleados",
+   "quien_contrata": "Ayuntamientos y entidades locales autónomas de Andalucía",
+   "resumen": "Los ayuntamientos y entidades locales autónomas de Andalucía pueden recibir una subvención para contratar a jóvenes desempleados de 18 a 29 años que estén en Garantía Juvenil, dentro de proyectos de interés general de hasta 12 meses. Los contratos duran seis meses a jornada completa.",
+   "colectivos": [
+    "jóvenes desempleados de 18 a 29 años",
+    "inscritos como demandantes de empleo no ocupados en el Servicio Andaluz de Empleo",
+    "beneficiarios del Sistema Nacional de Garantía Juvenil"
+   ],
+   "ambito": "autonomico",
+   "comunidad": "Andalucía",
+   "provincia": "",
+   "municipios": [],
+   "puestos": null,
+   "duracion": "6 meses por contrato, a jornada completa, dentro de un proyecto de hasta 12 meses",
+   "cuando": "Convocatoria para 2027. La solicitud se presenta desde el día siguiente a la publicación del extracto en el BOJA hasta el 15 de febrero de 2027.",
+   "como_acceder": "Los jóvenes deben estar inscritos como demandantes de empleo no ocupados en el Servicio Andaluz de Empleo y en el Sistema Nacional de Garantía Juvenil. Son los ayuntamientos los que solicitan la ayuda y los que contratan, y la oficina de empleo busca las candidaturas. Inscríbete y pregunta en tu ayuntamiento.",
+   "confianza": "alta",
+   "codigo": "950530",
+   "organismo": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO",
+   "presupuesto": 89999400,
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950530",
+   "sede": "",
+   "publicado": "2026-12-21"
+  },
+  {
    "titulo": "Plan de Empleo para Entidades Locales 2027 de la Diputación de Cáceres",
    "quien_contrata": "Ayuntamientos y Entidades Locales Menores de la provincia de Cáceres con menos de 20.000 habitantes",
    "resumen": "La Diputación de Cáceres financia con 4.999.178,88 € la creación de empleo en los ayuntamientos y entidades locales menores de la provincia con menos de 20.000 habitantes, para mantener servicios públicos. Son los ayuntamientos quienes solicitan la ayuda y quienes harían las contrataciones.",
@@ -706,6 +731,38 @@
    "publicado": "2026-09-10"
   },
   {
+   "titulo": "Subvenciones del Ayuntamiento de Guadalajara para fomentar el empleo e insertar a colectivos desfavorecidos 2026",
+   "quien_contrata": "Empresas que contraten a través de entidades sin ánimo de lucro colaboradoras del Ayuntamiento de Guadalajara",
+   "resumen": "El Ayuntamiento de Guadalajara financia contratos de personas desempleadas en riesgo de exclusión social. Las entidades sin ánimo de lucro con acuerdo previo con el Ayuntamiento reparten la ayuda entre las empresas que hagan los contratos, y las entidades no pueden contratar directamente a estas personas.",
+   "colectivos": [
+    "Parados de larga duración",
+    "Mayores de 45 años",
+    "Personas con discapacidad",
+    "Jóvenes sin cualificación profesional",
+    "Personas que hayan perdido su empleo en los últimos cuatro años",
+    "Personas sin hogar o en riesgo de perderlo",
+    "Personas cuyas rentas familiares no alcancen dos veces el IPREM",
+    "Mujeres víctimas de violencia de género"
+   ],
+   "ambito": "municipal",
+   "comunidad": "Castilla-La Mancha",
+   "provincia": "Guadalajara",
+   "municipios": [
+    "Guadalajara"
+   ],
+   "puestos": null,
+   "duracion": "Mínimo cuatro meses por contrato",
+   "cuando": "Acciones iniciadas hasta el 31 de diciembre de 2026",
+   "como_acceder": "Las personas interesadas deben estar inscritas como demandantes de empleo en la Oficina de Empleo de la Junta de Comunidades de Castilla-La Mancha y participar en procesos de orientación laboral de una entidad colaboradora del Ayuntamiento. Para el contrato, debe ser una empresa la que contrate. Consulta con las entidades colaboradoras del Ayuntamiento de Guadalajara o en el Registro General del Ayuntamiento.",
+   "confianza": "media",
+   "codigo": "928532",
+   "organismo": "AYUNTAMIENTO DE GUADALAJARA",
+   "presupuesto": 120000,
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/928532",
+   "sede": "",
+   "publicado": "2026-09-09"
+  },
+  {
    "titulo": "Programa Personas Jóvenes Investigadoras (Cantabria 2026)",
    "quien_contrata": "Entidades sin actividad económica (personas jurídicas) que desarrollen iniciativas de investigación e innovación en Cantabria",
    "resumen": "Ayudas del Servicio Cántabro de Empleo para que entidades sin actividad económica contraten a personas jóvenes demandantes de empleo para proyectos de investigación e innovación en Cantabria. La convocatoria tiene un presupuesto total de 2.500.000 euros.",
@@ -727,6 +784,31 @@
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/927249",
    "sede": "https://sede.cantabria.es/",
    "publicado": "2026-09-01"
+  },
+  {
+   "titulo": "Subvenciones municipales para la contratación indefinida de personas desempleadas \"Contrata-T\" 2026",
+   "quien_contrata": "Empresas privadas, personas autónomas y entidades privadas sin ánimo de lucro que contraten en Torredonjimeno",
+   "resumen": "El Ayuntamiento de Torredonjimeno da ayudas a empresas, autónomos y entidades privadas sin ánimo de lucro que hagan contratos indefinidos a personas desempleadas empadronadas en el municipio. La ayuda es de 3.000 euros por contrato a jornada completa y 1.500 euros a media jornada, para cubrir el primer año de salario y Seguridad Social.",
+   "colectivos": [
+    "personas desempleadas empadronadas en Torredonjimeno"
+   ],
+   "ambito": "municipal",
+   "comunidad": "Andalucía",
+   "provincia": "Jaén",
+   "municipios": [
+    "Torredonjimeno"
+   ],
+   "puestos": null,
+   "duracion": "Contrato indefinido; la empresa debe mantener la relación laboral al menos 12 meses consecutivos",
+   "cuando": "Contratos formalizados entre el 16 de noviembre de 2025 y el 15 de noviembre de 2026",
+   "como_acceder": "Quien quiera la ayuda es la empresa, autónomo o entidad que contrate, no la persona trabajadora. Debe presentar la solicitud en la sede electrónica del Ayuntamiento (https://tosiria.sedelectronica.es/info.1) entre el 1 de enero de 2026 y el 15 de noviembre de 2026. Las solicitudes se atienden por orden de presentación. Si buscas trabajo, inscríbete como demandante de empleo y pregunta a empresas o al Ayuntamiento de Torredonjimeno.",
+   "confianza": "alta",
+   "codigo": "926883",
+   "organismo": "AYUNTAMIENTO DE TORREDONJIMENO",
+   "presupuesto": 40000,
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/926883",
+   "sede": "https://tosiria.sedelectronica.es/info.1",
+   "publicado": "2026-08-28"
   },
   {
    "titulo": "Convocatoria extraordinaria del PFEA 2026 para contratar personas desempleadas en la provincia de Cádiz",
