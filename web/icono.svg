@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-labelledby="titulo">
+  <title id="titulo">husmea · sabueso</title>
+<defs><clipPath id="esquinas"><rect width="1254" height="1254" rx="305"/></clipPath></defs>
+<g id="icono" clip-path="url(#esquinas)">
+  <rect width="1254" height="1254" fill="#0B1630"/>
+  <g id="sabueso">
+  <path id="perfil" fill="#FFFFFF" d="M99 560.1C128 517.7 161 498 191 475C254 427 292 376 347 319C434 230 514 194 608 194C756 194 874 292 897 456C903 501 932 543 1035 687L977 794L920 817C813 839 689 756 664 646C661 634 654 629 644 629C632 629 623 639 626 653C643 745 715 805 801 825C701 844 613 797 572 726C414 880 297 1060 231 1254H0V1042C79 924 200 835.8 346 783.9L126 690Z"/>
+  <path id="oreja" fill="#ADC4EA" d="M684 336C628 283 519 283 429 341C366 382 315 441 189 493C112 524 75 577 75 639C75 737 173 810 288 797C379 788 465 727 506 622C548 517 545 398 615 349C636 335 659 331 684 336Z"/>
+  <circle id="ojo" fill="#0B1630" cx="801" cy="499" r="34"/>
+  <path id="nariz" fill="#FF5A47" d="M1002 665C1016 665 1025 673 1035 687C1056 715 1072 744 1072 765C1072 804 1028 834 959 834C929 834 911 821 915 791C922 742 965 665 1002 665Z"/>
+  <g id="olfato" fill="none" stroke="#FF5A47" stroke-width="40" stroke-linecap="round">
+    <path d="M958 906C1005 916 1050 895 1076 859"/>
+    <path d="M909 964C988 1013 1094 979 1139 897"/>
+    <path d="M862 1021C969 1097 1115 1073 1191 952"/>
+  </g>
+</g>
+</g>
+</svg>
