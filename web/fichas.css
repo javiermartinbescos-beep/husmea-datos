@@ -185,7 +185,8 @@ h2 { font-weight: 800; font-size: 21px; margin: 0 0 12px; }
 .av-enviar { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 16px; }
 .av-enviar button:disabled { opacity: .5; }
 .av-msg { font-size: 14.5px; color: var(--suave); }
-.av-msg.av-error { color: var(--coral2); font-weight: 600; }
+.av-msg.av-error { display: block; width: 100%; color: #fff; font-weight: 600; background: rgba(255,90,71,.22); border: 1px solid var(--coral); border-radius: 12px; padding: 12px 14px; font-size: 15.5px; }
+.av-msg.av-error::before { content: '⚠️ '; }
 .av-hecho b { font-size: 19px; }
 .av-hecho p { margin: 6px 0 0; color: var(--suave); }
 @media (max-width: 760px) { .av-enviar .btn { width: 100%; } }

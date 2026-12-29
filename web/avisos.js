@@ -50,10 +50,10 @@
         body: JSON.stringify({ correo: correo, provincia: provincia, secciones: secs, acepto: true, web: f.web.value, origen: location.pathname }) })
         .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
         .then(function (d) {
-          if (!d.ok) throw new Error(d.error || 'Ahora mismo no podemos apuntarte. Inténtalo en unos minutos.');
-          try { localStorage.setItem('husmea:avisos', JSON.stringify({ correo: correo, provincia: provincia })); } catch (e) { /* modo privado */ }
-          el.querySelector('.av-in').innerHTML = '<div class="av-hecho"><b>📬 Casi está: revisa tu correo</b><p>Te hemos enviado un mensaje a <b>' + esc(correo) +
-            '</b>. Pulsa «Sí, quiero los avisos» para activarlos. Si no lo ves en unos minutos, mira en spam o promociones.</p></div>';
+          if (!d.ok) { if (d.detalle) console.warn('Avisos:', d.detalle); throw new Error(d.error || 'Ahora mismo no podemos apuntarte. Inténtalo en unos minutos.'); }
+          var datos = JSON.stringify({ correo: correo, provincia: provincia, secciones: secs });
+          try { localStorage.setItem('husmea:avisos', datos); sessionStorage.setItem('husmea:apuntado', datos); } catch (e) { /* modo privado */ }
+          location.href = '/avisos/apuntado/';
         })
         .catch(function (e) { boton.disabled = false; msg.className = 'av-msg av-error'; msg.textContent = e.message || 'No se ha podido enviar. Inténtalo de nuevo.'; });
     });

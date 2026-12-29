@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisa tu correo | Husmea</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B1630">
+<link rel="icon" type="image/svg+xml" href="/web/icono.svg">
+<link rel="stylesheet" href="/web/fichas.css">
+</head>
+<body>
+<header class="cab"><div class="cab-in">
+<a href="/" class="marca"><img src="/web/logo-oscuro.svg" alt="husmea" width="132" height="32"></a>
+<nav class="nav"><a href="/ayudas/">Ayudas</a><a href="/subvenciones/">Subvenciones</a><a href="/empleo/">Empleo</a><a href="/oposiciones/">Oposiciones</a></nav>
+<a class="btn btn-coral btn-peq" href="/buscador/">Buscar lo mío</a>
+</div></header>
+<main class="cont">
+<section class="fch hub" style="padding:40px 0 20px">
+<p class="chips"><span class="chip chip-tipo">Avisos por correo</span></p>
+<h1>¡Hecho! Ya casi estás apuntado 📬</h1>
+<p class="entr" id="p1">Te acabamos de enviar un correo. Ábrelo y pulsa <b>«Sí, quiero los avisos»</b>: desde ese momento te avisaremos de todo lo nuevo que salga en tu provincia.</p>
+<div class="pasos" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:26px 0">
+<div class="cifras" style="display:block;padding:18px;border-radius:16px;background:rgba(17,31,66,.8);border:1px solid var(--linea)"><b style="color:var(--coral2)">1 · Abre tu correo</b><p style="margin:6px 0 0;color:var(--suave)">Llega de <b>hola@husmea.app</b> en un minuto. Si no lo ves, mira en spam o promociones.</p></div>
+<div class="cifras" style="display:block;padding:18px;border-radius:16px;background:rgba(17,31,66,.8);border:1px solid var(--linea)"><b style="color:var(--coral2)">2 · Confirma</b><p style="margin:6px 0 0;color:var(--suave)">Pulsa el botón del correo. Sin confirmar no te enviamos nada.</p></div>
+<div class="cifras" style="display:block;padding:18px;border-radius:16px;background:rgba(17,31,66,.8);border:1px solid var(--linea)"><b style="color:var(--coral2)">3 · Olvídate</b><p style="margin:6px 0 0;color:var(--suave)">Husmea mira los boletines cada mañana y te escribe solo cuando haya algo nuevo para ti.</p></div>
+</div>
+<p style="margin-top:10px"><a class="btn btn-coral btn-grande" href="/buscador/">Mientras tanto, ver lo que me encaja</a></p>
+<p class="priv" style="margin-top:20px">Puedes darte de baja cuando quieras con el enlace que va al final de cada aviso.</p>
+</section>
+<script>
+try {
+  var d = JSON.parse(sessionStorage.getItem('husmea:apuntado') || 'null');
+  if (d && d.correo) {
+    var esc = function (t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+    document.getElementById('p1').innerHTML = 'Te acabamos de enviar un correo a <b>' + esc(d.correo) + '</b>. Ábrelo y pulsa <b>«Sí, quiero los avisos»</b>: desde ese momento te avisaremos de todo lo nuevo que salga en <b>' + esc(d.provincia || 'tu provincia') + '</b>.';
+  }
+} catch (e) {}
+</script>
+</main>
+<footer class="pie"><div class="pie-in">
+<a href="/"><img src="/web/logo-oscuro.svg" alt="husmea" width="110" height="27"></a>
+<nav><a href="/ayudas/">Ayudas</a><a href="/subvenciones/">Subvenciones</a><a href="/empleo/">Empleo</a><a href="/oposiciones/">Oposiciones</a><a href="/provincia/">Por provincia</a><a href="/privacidad">Privacidad</a><a href="mailto:hola@husmea.app">hola@husmea.app</a></nav>
+<p>Servicio independiente. No es una web oficial.</p>
+</div></footer>
+</body>
+</html>
