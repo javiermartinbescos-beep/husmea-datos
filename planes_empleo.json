@@ -1,6 +1,32 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "planes": [
+  {
+   "titulo": "Proyectos singulares de empleo local en Castilla y León (SINGULAR 2026)",
+   "quien_contrata": "Ayuntamientos de La Bañeza (León) y Villalón de Campos (Valladolid)",
+   "resumen": "La Junta de Castilla y León autoriza ayudas directas a dos ayuntamientos para contratar personas desempleadas e inscritas como demandantes de empleo en obras y servicios de interés general y social. La Bañeza recibe 144.000 euros y Villalón de Campos 72.000 euros.",
+   "colectivos": [
+    "personas desempleadas inscritas como demandantes de empleo en el Servicio Público de Empleo de Castilla y León"
+   ],
+   "ambito": "autonomico",
+   "comunidad": "Castilla y León",
+   "provincia": "León y Valladolid",
+   "municipios": [
+    "La Bañeza",
+    "Villalón de Campos"
+   ],
+   "puestos": null,
+   "duracion": "Entre 90 y 180 días por puesto",
+   "cuando": "Periodo subvencionable desde la resolución de concesión hasta el 31 de diciembre de 2027",
+   "como_acceder": "Las personas interesadas no solicitan directamente esta subvención. Los ayuntamientos seleccionan a las personas trabajadoras entre las candidatas inscritas como demandantes de empleo. Inscríbete en el Servicio Público de Empleo de Castilla y León y pregunta en el ayuntamiento de La Bañeza o de Villalón de Campos.",
+   "confianza": "alta",
+   "codigo": "951916",
+   "organismo": "SERVICIO PÚBLICO DE EMPLEO DE CASTILLA Y LEÓN",
+   "presupuesto": 216000,
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951916",
+   "sede": "",
+   "publicado": "2026-12-28"
+  },
   {
    "titulo": "Convocatoria anticipada 2027 de subvenciones para contratar con formación en campañas agrarias en Lleida",
    "quien_contrata": "Entidades beneficiarias del ámbito de Lleida, como entidades locales y organizaciones empresariales y sindicales, según las bases reguladoras",
