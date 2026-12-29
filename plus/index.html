@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Husmea Plus: prepara tu oposición con el temario oficial | Husmea</title>
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://husmea.app/plus/">
+<meta name="theme-color" content="#0B1630">
+<link rel="icon" type="image/svg+xml" href="/web/icono.svg">
+<link rel="stylesheet" href="/web/fichas.css">
+<script src="/web/plus.js"></script>
+</head>
+<body>
+<header class="cab"><div class="cab-in">
+<a href="/" class="marca"><img src="/web/logo-oscuro.svg" alt="husmea" width="132" height="32"></a>
+<nav class="nav"><a href="/ayudas/">Ayudas</a><a href="/subvenciones/">Subvenciones</a><a href="/empleo/">Empleo</a><a href="/oposiciones/">Oposiciones</a></nav>
+<a class="btn btn-coral btn-peq" href="/buscador/">Buscar lo mío</a>
+</div></header>
+<main class="cont">
+<section class="hub plus-hero">
+<p class="chips"><span class="chip chip-tipo">Husmea Plus</span></p>
+<h1>Prepara tu oposición con el temario oficial, sin perderte nada</h1>
+<p class="entr">Husmea lee cada día las bases de las convocatorias de toda España. Con Plus conviertes ese temario oficial en tu plan de estudio.</p>
+<div id="aviso-pago" class="plus-aviso" hidden></div>
+</section>
+
+<section class="plus-cols">
+<div class="plus-que">
+<h2>Qué incluye</h2>
+<ul class="plus-lista">
+<li><b>Ya disponible · Tu avance en cada oposición.</b> Marca los temas del temario oficial que llevas estudiados y mira tu porcentaje, en cualquier convocatoria con temario.</li>
+<li><b>Ya disponible · El temario oficial ordenado</b>, con cada ley enlazada a su texto consolidado en el BOE.</li>
+<li><b>Muy pronto · Resumen de cada tema</b>, hecho a partir de la ley que cita.</li>
+<li><b>Muy pronto · Tests de práctica</b> por tema y simulacros.</li>
+<li><b>Muy pronto · Avisos de las oposiciones que sigues:</b> listas de admitidos, fechas de examen y notas, en cuanto salen en el boletín.</li>
+</ul>
+<p class="priv">Mientras sumamos funciones, el precio no cambia para quien ya está suscrito. Cancela cuando quieras desde tu cuenta, en dos clics.</p>
+</div>
+
+<div class="plus-cuenta" id="cuenta">
+<div class="plus-precios">
+<button type="button" class="precio" data-plan="anual"><span class="etq">Ahorra 44 %</span><b>19,99 €</b><small>al año · 1,67 €/mes</small></button>
+<button type="button" class="precio" data-plan="mensual"><b>2,99 €</b><small>al mes</small></button>
+</div>
+<div id="caja-cuenta" class="caja-cuenta"><p class="priv">Cargando…</p></div>
+</div>
+</section>
+
+<script>
+(function () {
+  var P = window.HusmeaPlus, caja = document.getElementById('caja-cuenta'), plan = 'anual';
+  var q = new URLSearchParams(location.search);
+  var botones = document.querySelectorAll('.precio');
+  function marcar() { Array.prototype.forEach.call(botones, function (b) { b.classList.toggle('on', b.dataset.plan === plan); }); }
+  Array.prototype.forEach.call(botones, function (b) { b.addEventListener('click', function () { plan = b.dataset.plan; marcar(); pintar(); }); });
+  marcar();
+  var aviso = document.getElementById('aviso-pago');
+  if (q.get('bienvenida')) { aviso.hidden = false; aviso.className = 'plus-aviso ok'; aviso.innerHTML = '🎉 <b>¡Bienvenido a Husmea Plus!</b> Tu suscripción está activa. Entra en cualquier oposición con temario para empezar a marcar tu avance.'; }
+  if (q.get('cancelado')) { aviso.hidden = false; aviso.className = 'plus-aviso'; aviso.innerHTML = 'No se ha hecho ningún cargo. Puedes suscribirte cuando quieras.'; }
+  fetch('https://avisos.husmea.app/').then(function (r) { return r.json(); }).then(function (d) {
+    if (d.plus === 'pruebas') { var p = document.createElement('p'); p.className = 'plus-aviso'; p.innerHTML = '🧪 <b>Pagos en modo de prueba.</b> No se cobra dinero real: usa la tarjeta 4242 4242 4242 4242, cualquier fecha futura y cualquier CVC.'; document.querySelector('.plus-hero').appendChild(p); }
+  }).catch(function () {});
+  var est = null;
+  function error(m) { var e = caja.querySelector('.av-msg'); if (e) { e.className = 'av-msg av-error'; e.textContent = m; } }
+  function pintar() {
+    if (!est) return;
+    var precio = plan === 'anual' ? '19,99 € al año' : '2,99 € al mes';
+    if (!est.conectado) {
+      caja.innerHTML = '<h3 id="entrar">Entra o crea tu cuenta</h3><p>Te mandamos un enlace a tu correo para entrar, sin contraseñas.</p>' +
+        '<form id="f-entrar" class="av-form" novalidate><label class="av-campo"><span>Tu correo</span><input type="email" name="correo" autocomplete="email" required placeholder="tucorreo@ejemplo.com"></label>' +
+        '<input type="text" name="web" tabindex="-1" autocomplete="off" class="av-trampa" aria-hidden="true">' +
+        '<div class="av-enviar"><button class="btn btn-coral" type="submit">Enviarme el enlace</button><span class="av-msg" role="status" aria-live="polite"></span></div></form>';
+      caja.querySelector('form').addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var c = this.correo.value.trim(); if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(c)) { error('Revisa el correo.'); return; }
+        var b = this.querySelector('button'); b.disabled = true;
+        P.pedirEnlace(c, q.get('desde') && /^\/oposiciones\/[a-z0-9-]+\/$/.test(q.get('desde')) ? q.get('desde') : '/plus/').then(function (d) {
+          if (!d.ok) throw new Error(d.error || 'No hemos podido enviarte el enlace.');
+          caja.innerHTML = '<div class="av-hecho"><b>📬 Revisa tu correo</b><p>Te hemos enviado un enlace a <b>' + P.esc(c) + '</b> para entrar. Caduca en una hora. Si no lo ves, mira en spam o promociones.</p></div>';
+        }).catch(function (e) { b.disabled = false; error(e.message); });
+      });
+      return;
+    }
+    if (!est.plus) {
+      caja.innerHTML = '<p class="plus-yo">Has entrado como <b>' + P.esc(est.correo) + '</b> · <a href="#" id="salir">Salir</a></p>' +
+        '<button type="button" class="btn btn-coral btn-grande" id="pagar">Suscribirme por ' + precio + '</button>' +
+        '<span class="av-msg" role="status" aria-live="polite"></span>' +
+        '<p class="priv">El pago lo hace Stripe en su página segura: tus datos de tarjeta nunca pasan por Husmea. Se renueva solo y puedes cancelar cuando quieras.</p>';
+      caja.querySelector('#pagar').addEventListener('click', function () { this.disabled = true; var b = this; P.pagar(plan).catch(function (e) { b.disabled = false; error(e.message); }); });
+    } else {
+      caja.innerHTML = '<p class="plus-yo">Has entrado como <b>' + P.esc(est.correo) + '</b> · <a href="#" id="salir">Salir</a></p>' +
+        '<div class="plus-activo"><b>✓ Husmea Plus activo</b><p>Plan ' + (est.plan || '') + (est.hasta ? (est.cancela ? ' · termina el ' : ' · se renueva el ') + new Date(est.hasta + 'T12:00:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' }) : '') + '</p></div>' +
+        '<button type="button" class="btn btn-borde" id="gestionar">Gestionar o cancelar la suscripción</button><span class="av-msg" role="status" aria-live="polite"></span>' +
+        '<p class="priv">Desde ahí puedes cambiar la tarjeta, descargar tus facturas o cancelar.</p>';
+      caja.querySelector('#gestionar').addEventListener('click', function () { this.disabled = true; var b = this; P.portal().catch(function (e) { b.disabled = false; error(e.message); }); });
+      document.querySelector('.plus-precios').hidden = true;
+    }
+    var s = caja.querySelector('#salir'); if (s) s.addEventListener('click', function (ev) { ev.preventDefault(); P.salir(); });
+  }
+  P.estado(!!q.get('bienvenida')).then(function (e) { est = e; pintar(); });
+})();
+</script>
+</main>
+<footer class="pie"><div class="pie-in">
+<a href="/"><img src="/web/logo-oscuro.svg" alt="husmea" width="110" height="27"></a>
+<nav><a href="/ayudas/">Ayudas</a><a href="/subvenciones/">Subvenciones</a><a href="/empleo/">Empleo</a><a href="/oposiciones/">Oposiciones</a><a href="/provincia/">Por provincia</a><a href="/privacidad">Privacidad</a><a href="mailto:hola@husmea.app">hola@husmea.app</a></nav>
+<p>Servicio independiente. No es una web oficial.</p>
+</div></footer>
+</body>
+</html>

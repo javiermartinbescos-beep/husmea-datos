@@ -190,3 +190,42 @@ h2 { font-weight: 800; font-size: 21px; margin: 0 0 12px; }
 .av-hecho b { font-size: 19px; }
 .av-hecho p { margin: 6px 0 0; color: var(--suave); }
 @media (max-width: 760px) { .av-enviar .btn { width: 100%; } }
+
+/* ── Husmea Plus ── */
+.plus-ficha { margin: 26px 0 6px; }
+.plus-in { padding: 20px 22px; border-radius: 20px; border: 1px solid rgba(255,138,122,.35); background: linear-gradient(135deg, rgba(255,90,71,.12), rgba(17,31,66,.92) 60%); }
+.plus-in h3 { margin: 10px 0 6px; font-size: 20px; }
+.plus-in p { margin: 0; color: var(--suave); }
+.plus-acc { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 16px; }
+.plus-entrar { font-weight: 600; font-size: 15px; }
+.plus-barra { height: 10px; border-radius: 999px; background: rgba(173,196,234,.15); overflow: hidden; margin: 10px 0 12px; }
+.plus-barra i { display: block; height: 100%; background: linear-gradient(90deg, #FF5A47, #FF8A7A); border-radius: 999px; transition: width .3s; }
+.temario li.tema-marcable { cursor: pointer; border-radius: 10px; transition: background .15s; }
+.temario li.tema-marcable:hover { background: rgba(173,196,234,.06); }
+.temario li.tema-marcable .n::after { content: ''; display: inline-block; width: 16px; height: 16px; margin-left: 8px; vertical-align: -3px; border-radius: 5px; border: 2px solid var(--gris); }
+.temario li.hecho .n::after { background: #8FE3B0; border-color: #8FE3B0; }
+.temario li.hecho > span:last-child { color: var(--gris); text-decoration: line-through; text-decoration-color: rgba(132,148,182,.5); }
+.plus-hero h1 { max-width: 820px; }
+.plus-aviso { margin: 14px 0 0; padding: 14px 18px; border-radius: 14px; background: rgba(17,31,66,.85); border: 1px solid var(--linea); color: var(--suave); }
+.plus-aviso.ok { border-color: #8FE3B0; color: #fff; }
+.plus-cols { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; margin-top: 30px; align-items: start; }
+.plus-lista { padding: 0; list-style: none; margin: 0; }
+.plus-lista li { padding: 12px 0 12px 30px; border-bottom: 1px solid var(--linea); position: relative; color: #D6E0F3; }
+.plus-lista li::before { content: '✓'; position: absolute; left: 4px; color: var(--coral2); font-weight: 800; }
+.plus-cuenta { padding: 22px; border-radius: 22px; background: rgba(17,31,66,.85); border: 1px solid var(--linea); position: sticky; top: 84px; }
+.plus-precios { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 18px; }
+.precio { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 16px; border-radius: 16px; cursor: pointer; text-align: left;
+  background: rgba(7,14,32,.6); border: 2px solid var(--linea); color: var(--tinta); font: inherit; }
+.precio b { font-size: 26px; font-weight: 800; }
+.precio small { color: var(--gris); font-size: 13.5px; }
+.precio.on { border-color: var(--coral); background: rgba(255,90,71,.12); }
+.precio .etq { position: absolute; top: -10px; right: 10px; font-size: 11.5px; font-weight: 800; background: var(--coral); color: #fff; border-radius: 999px; padding: 3px 9px; }
+.caja-cuenta h3 { margin: 0 0 4px; font-size: 19px; }
+.caja-cuenta > p { color: var(--suave); margin: 0 0 12px; }
+.plus-yo { font-size: 14.5px; color: var(--suave) !important; }
+.plus-activo { padding: 14px 16px; border-radius: 14px; border: 1px solid #8FE3B0; margin: 6px 0 14px; }
+.plus-activo b { color: #8FE3B0; }
+.plus-activo p { margin: 4px 0 0; color: var(--suave); }
+#pagar { width: 100%; margin: 6px 0 10px; }
+@media (max-width: 860px) { .plus-cols { grid-template-columns: 1fr; } .plus-cuenta { position: static; } }
+.temario li.tema-marcable .n { flex: 0 0 auto; white-space: nowrap; }
