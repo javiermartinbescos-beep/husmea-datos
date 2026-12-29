@@ -108,3 +108,58 @@ h2 { font-weight: 800; font-size: 21px; margin: 0 0 12px; }
   .cta { flex-direction: column; align-items: flex-start; }
   .btn-grande { width: 100%; }
 }
+
+/* ── Buscador («¿Qué te encaja?») ── */
+.btn-borde { border: 1px solid var(--linea); color: var(--tinta); background: rgba(17,31,66,.6); }
+.btn-borde:hover { border-color: var(--coral2); color: #fff; }
+.bus-cab h1 { margin-top: 4px; }
+.pestanas { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 14px; scrollbar-width: none; position: sticky; top: 64px; z-index: 3;
+  background: linear-gradient(var(--marino) 75%, rgba(11,22,48,0)); }
+.pestanas::-webkit-scrollbar { display: none; }
+.pestanas button { flex: 0 0 auto; font: 600 15px/1 PJS, sans-serif; color: var(--suave); background: rgba(17,31,66,.8); border: 1px solid var(--linea);
+  border-radius: 999px; padding: 12px 18px; cursor: pointer; }
+.pestanas button:hover { color: #fff; border-color: rgba(255,138,122,.5); }
+.pestanas button.on { background: var(--coral); border-color: var(--coral); color: #fff; }
+.pestanas i { font-style: normal; font-size: 13px; opacity: .85; }
+.panel { min-height: 300px; }
+.panel .intro { font-size: 18px; color: var(--tinta); max-width: 760px; margin: 6px 0 4px; }
+.pr { border: 0; padding: 0; margin: 24px 0 0; }
+.pr legend { font-weight: 800; font-size: 17px; margin-bottom: 10px; padding: 0; }
+.pr-nota { margin: -4px 0 10px; font-size: 14px; color: var(--gris); }
+.ops { display: flex; flex-wrap: wrap; gap: 8px; }
+.op { font: 600 15px/1.25 PJS, sans-serif; color: var(--tinta); background: rgba(17,31,66,.78); border: 1px solid var(--linea); border-radius: 12px;
+  padding: 11px 15px; cursor: pointer; text-align: left; transition: border-color .15s, background .15s; }
+.op:hover { border-color: rgba(255,138,122,.55); }
+.op.on { background: rgba(255,90,71,.18); border-color: var(--coral); color: #fff; }
+.op.on::before { content: '✓ '; color: var(--coral2); }
+.fila { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; }
+.num, .txt { display: flex; flex-direction: column; gap: 8px; font-weight: 800; font-size: 17px; }
+.num { width: 200px; }
+.txt { margin-top: 24px; max-width: 460px; }
+.txt small { font-weight: 400; color: var(--gris); font-size: 14px; }
+.num input, .txt input { font: 400 17px PJS, sans-serif; color: #fff; background: rgba(7,14,32,.7); border: 1px solid var(--linea); border-radius: 12px;
+  min-height: 50px; padding: 0 16px; }
+.num input:focus, .txt input:focus { outline: 2px solid var(--coral); outline-offset: 1px; border-color: transparent; }
+.enviar { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 32px; }
+.enviar [aria-disabled="true"] { opacity: .45; box-shadow: none; }
+.falta { color: var(--gris); font-size: 15px; }
+.falta.aviso { color: var(--coral2); font-weight: 600; }
+.priv { font-size: 14px; color: var(--gris); margin: 14px 0 0; max-width: 760px; }
+.cargando, .vacio { color: var(--suave); font-size: 17px; padding: 30px 0; }
+.resp { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 18px; border-radius: var(--r);
+  background: rgba(17,31,66,.78); border: 1px solid var(--linea); margin: 4px 0 6px; }
+.resp span { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--gris); font-weight: 600; }
+.resp p { margin: 2px 0 0; font-weight: 600; }
+.cuantas { font-size: 24px; margin: 26px 0 16px; }
+.sub { font-size: 19px; margin: 34px 0 12px; }
+.tj { display: flex; flex-direction: column; }
+.tj > a:first-child { flex: 1; }
+.tj-motivo { font-size: 14px; font-weight: 600; color: #8FE3B0; }
+.tj a.tj-fuente { display: block; height: auto; background: none; border: 0; border-radius: 0; padding: 7px 18px 0; font-size: 13px; color: var(--gris); }
+.tj a.tj-fuente:hover { transform: none; color: var(--suave); text-decoration: underline; }
+@media (max-width: 760px) {
+  .pestanas { top: 64px; margin: 0 -16px; padding-left: 16px; padding-right: 16px; }
+  .num { width: calc(50% - 7px); }
+  .resp { flex-direction: column; align-items: flex-start; }
+  .enviar .btn { width: 100%; }
+}

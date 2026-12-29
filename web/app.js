@@ -184,7 +184,7 @@ function pintarLista() {
       <h4>${it.ficha ? `<a class="a-ficha" href="${esc(it.ficha)}">${esc(corta(it.titulo, 140))}</a>` : esc(corta(it.titulo, 140))}</h4>
       ${it.org ? `<p class="org">${esc(corta(it.org, 90))}</p>` : ''}
       ${it.dato ? `<p class="dato">${esc(corta(it.dato, 170))}</p>` : ''}
-      <div class="enlaces">${urlOk(it.url) ? `<a class="oficial" href="${esc(it.url)}" target="_blank" rel="noopener">Fuente oficial: ${esc(dominio(it.url))} ↗</a>` : ''}${it.ficha ? `<a href="${esc(it.ficha)}">Ver ficha completa →</a>` : `<a href="/buscador/">¿Encaja contigo? →</a>`}</div>
+      <div class="enlaces">${urlOk(it.url) ? `<a class="oficial" href="${esc(it.url)}" target="_blank" rel="noopener">Fuente oficial: ${esc(dominio(it.url))} ↗</a>` : ''}${it.ficha ? `<a href="${esc(it.ficha)}">Ver ficha completa →</a>` : `<a href="/buscador/#${{ subsidio: 'subsidios', deduccion: 'renta', ayuda: 'ayudas', subvencion: 'subvenciones', empleo: 'empleo', oposicion: 'oposiciones' }[it.tipo] || 'ayudas'}">¿Encaja contigo? →</a>`}</div>
     </li>`;
   }).join('') || (vacioRenta ? '' : '<li class="vacio">Ahora mismo no hay nada abierto con esos filtros. Prueba con otra zona o quita la búsqueda.</li>');
   $('#mas').hidden = res.length <= estado.mostrar;

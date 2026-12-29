@@ -1,44 +1,40 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>Husmea · Busca las ayudas y oposiciones que son para ti</title>
-    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
-    <style id="expo-reset">
-      /* These styles make the body full-height */
-      html,
-      body {
-        height: 100%;
-      }
-      /* These styles disable body scrolling if you are using <ScrollView> */
-      body {
-        overflow: hidden;
-      }
-      /* These styles make the root element full-height */
-      #root {
-        display: flex;
-        height: 100%;
-        flex: 1;
-      }
-    </style>
-  <link rel="icon" href="/buscador/favicon.ico"/><style id="husmea-web">
-html,body{background:#0B1630 radial-gradient(120% 90% at 70% 10%,#16285A 0%,#0B1630 60%) fixed;}
-@media (min-width:700px){#root{max-width:540px;margin:0 auto;box-shadow:0 0 0 1px rgba(173,196,234,.18),0 40px 120px rgba(0,0,0,.55);}
- .volver{display:flex!important}}
-.volver{display:none;position:fixed;left:28px;top:24px;z-index:99;align-items:center;gap:10px;color:#EAF0FB;text-decoration:none;font:600 15px/1 system-ui,sans-serif;padding:10px 16px 10px 10px;border-radius:999px;background:rgba(173,196,234,.1);border:1px solid rgba(173,196,234,.25)}
-.volver img{width:28px;height:28px;border-radius:8px}
-</style>
-<meta name="description" content="Contesta unas preguntas y Husmea te enseña las ayudas, subsidios, subvenciones, empleos y oposiciones que encajan contigo. Servicio independiente, no oficial.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qué ayudas, subvenciones y oposiciones te encajan | Husmea</title>
+<meta name="description" content="Contesta unas preguntas y Husmea te enseña las ayudas, subsidios, subvenciones, empleos temporales, oposiciones y deducciones de la Renta abiertas que encajan contigo. Gratis y sin registrarte.">
+<link rel="canonical" href="https://husmea.app/buscador/">
+<meta property="og:title" content="¿Qué te encaja? · Husmea">
+<meta property="og:description" content="Ayudas, subvenciones, empleo y oposiciones abiertas que encajan contigo. Gratis y sin registrarte.">
+<meta property="og:url" content="https://husmea.app/buscador/">
+<meta name="theme-color" content="#0B1630">
 <link rel="icon" type="image/svg+xml" href="/web/icono.svg">
+<link rel="stylesheet" href="/web/fichas.css">
+<script type="module" src="/web/buscador.min.js"></script>
 </head>
-
-  <body><a class="volver" href="/"><img src="/web/icono.svg" alt="">Volver a husmea.app</a>
-    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript> You need to enable JavaScript to run this app. </noscript>
-    <!-- The root element for your Expo app. -->
-    <div id="root"></div>
-  <script src="/buscador/expo/static/js/web/metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/buscador/expo/static/js/web/common-62aed63f39a13ab9496c13d15413cf56.js" defer></script><script src="/buscador/expo/static/js/web/entry-f3bb5e707aac857cb217a0ad68ebad88.js" defer></script>
+<body>
+<header class="cab"><div class="cab-in">
+<a href="/" class="marca"><img src="/web/logo-oscuro.svg" alt="husmea" width="132" height="32"></a>
+<nav class="nav"><a href="/ayudas/">Ayudas</a><a href="/subvenciones/">Subvenciones</a><a href="/empleo/">Empleo</a><a href="/oposiciones/">Oposiciones</a></nav>
+<a class="btn btn-borde btn-peq" href="/#explorar">Ver el mapa</a>
+</div></header>
+<main class="cont">
+<header class="hub bus-cab">
+<h1>¿Qué te encaja?</h1>
+<p class="entr">Elige qué buscas, contesta unas preguntas rápidas y te enseñamos solo lo que está abierto y es para ti. Gratis, sin registrarte y sin que tus respuestas salgan de tu navegador.</p>
+</header>
+<section id="buscador" class="bus">
+<div id="pestanas" class="pestanas" role="tablist" aria-label="Qué buscas"></div>
+<div id="panel" class="panel" aria-live="polite"><noscript><p>Para usar el buscador necesitas JavaScript. Puedes ver todo lo abierto en <a href="/ayudas/">ayudas</a>, <a href="/subvenciones/">subvenciones</a>, <a href="/empleo/">empleo</a> y <a href="/oposiciones/">oposiciones</a>.</p></noscript></div>
+</section>
+<aside class="aviso">Husmea es un servicio independiente: <b>no es una web oficial</b> ni representa a ninguna administración. Resumimos de forma automática lo publicado en fuentes oficiales; antes de solicitar nada, confirma los requisitos y el plazo en la publicación oficial. <a href="/#fuentes">Fuentes oficiales</a></aside>
+</main>
+<footer class="pie"><div class="pie-in">
+<a href="/"><img src="/web/logo-oscuro.svg" alt="husmea" width="110" height="27"></a>
+<nav><a href="/ayudas/">Ayudas</a><a href="/subvenciones/">Subvenciones</a><a href="/empleo/">Empleo</a><a href="/oposiciones/">Oposiciones</a><a href="/provincia/">Por provincia</a><a href="/privacidad">Privacidad</a><a href="mailto:hola@husmea.app">hola@husmea.app</a></nav>
+<p>Servicio independiente. No es una web oficial.</p>
+</div></footer>
 </body>
 </html>
