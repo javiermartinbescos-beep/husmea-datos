@@ -107,6 +107,8 @@ h3 { font-size: 24px; line-height: 1.2; }
 .chip-tipo { background: rgba(255,90,71,.16); color: var(--coral2); }
 .chip-urge { background: var(--coral); color: #fff; }
 .ficha h4 { margin: 0; font-size: 16.5px; line-height: 1.3; font-weight: 600; color: #fff; }
+.ficha h4 .a-ficha { color: inherit; text-decoration: none; }
+.ficha h4 .a-ficha:hover { color: var(--coral2); }
 .ficha .org { margin: 4px 0 0; font-size: 13.5px; color: var(--gris); }
 .ficha .dato { margin: 8px 0 0; font-size: 14.5px; color: var(--suave); }
 .ficha .enlaces { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 10px; font-size: 14px; font-weight: 600; }
