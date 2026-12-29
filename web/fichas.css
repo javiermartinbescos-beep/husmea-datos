@@ -163,3 +163,29 @@ h2 { font-weight: 800; font-size: 21px; margin: 0 0 12px; }
   .resp { flex-direction: column; align-items: flex-start; }
   .enviar .btn { width: 100%; }
 }
+
+/* ── Avisos por correo ── */
+.avisame { margin: 34px 0 0; }
+.av-in { padding: 22px 24px; border-radius: 20px; background: linear-gradient(135deg, rgba(255,90,71,.14), rgba(17,31,66,.92) 55%); border: 1px solid rgba(255,90,71,.32); }
+.av-t { font-size: 19px; }
+.av-txt p { margin: 4px 0 0; color: var(--suave); font-size: 15px; }
+.av-ok { margin: 12px 0 0; font-size: 14px; color: #8FE3B0; }
+.av-form { margin-top: 16px; }
+.av-fila { display: flex; flex-wrap: wrap; gap: 12px; }
+.av-campo { display: flex; flex-direction: column; gap: 6px; flex: 1 1 230px; font-size: 13px; font-weight: 600; color: var(--gris); text-transform: uppercase; letter-spacing: .06em; }
+.av-campo input, .av-campo select { font: 400 16px PJS, sans-serif; color: #fff; background: rgba(7,14,32,.75); border: 1px solid var(--linea); border-radius: 12px; min-height: 48px; padding: 0 14px; text-transform: none; letter-spacing: 0; }
+.av-campo select option { color: #0B1630; }
+.av-campo input:focus, .av-campo select:focus { outline: 2px solid var(--coral); outline-offset: 1px; border-color: transparent; }
+.av-secs { border: 0; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 15px; }
+.av-secs legend { font-size: 13px; font-weight: 600; color: var(--gris); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 6px; padding: 0; }
+.av-secs label, .av-acepto { display: flex; align-items: flex-start; gap: 8px; cursor: pointer; }
+.av-secs input, .av-acepto input { accent-color: #FF5A47; width: 18px; height: 18px; margin: 2px 0 0; flex: none; }
+.av-acepto { margin: 14px 0 0; font-size: 13.5px; color: var(--suave); line-height: 1.45; }
+.av-trampa { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.av-enviar { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 16px; }
+.av-enviar button:disabled { opacity: .5; }
+.av-msg { font-size: 14.5px; color: var(--suave); }
+.av-msg.av-error { color: var(--coral2); font-weight: 600; }
+.av-hecho b { font-size: 19px; }
+.av-hecho p { margin: 6px 0 0; color: var(--suave); }
+@media (max-width: 760px) { .av-enviar .btn { width: 100%; } }

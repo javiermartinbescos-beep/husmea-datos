@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baja de los avisos | Husmea</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B1630">
+<link rel="icon" type="image/svg+xml" href="/web/icono.svg">
+<link rel="stylesheet" href="/web/fichas.css">
+</head>
+<body>
+<header class="cab"><div class="cab-in">
+<a href="/" class="marca"><img src="/web/logo-oscuro.svg" alt="husmea" width="132" height="32"></a>
+<nav class="nav"><a href="/ayudas/">Ayudas</a><a href="/subvenciones/">Subvenciones</a><a href="/empleo/">Empleo</a><a href="/oposiciones/">Oposiciones</a></nav>
+<a class="btn btn-coral btn-peq" href="/buscador/">Buscar lo mío</a>
+</div></header>
+<main class="cont">
+<section class="fch hub" style="padding:40px 0 20px">
+<p class="chips"><span class="chip chip-tipo">Avisos por correo</span></p>
+<h1 id="t">Te has dado de baja</h1>
+<p class="entr" id="p">Hemos borrado tu correo de los avisos de Husmea. No volverás a recibir ningún mensaje nuestro.</p>
+<p style="margin-top:26px"><a class="btn btn-coral btn-grande" href="/">Volver a husmea.app</a></p>
+</section>
+<script>
+if (/[?&]error=1/.test(location.search)) {
+  document.getElementById('t').textContent = 'No hemos podido completar la baja';
+  document.getElementById('p').innerHTML = 'El enlace no es válido o ha caducado. Escríbenos a <a href="mailto:hola@husmea.app?subject=Baja%20de%20los%20avisos">hola@husmea.app</a> con el asunto «Baja» y te borramos a mano el mismo día.';
+}
+try { localStorage.removeItem('husmea:avisos'); } catch (e) {}
+</script>
+</main>
+<footer class="pie"><div class="pie-in">
+<a href="/"><img src="/web/logo-oscuro.svg" alt="husmea" width="110" height="27"></a>
+<nav><a href="/ayudas/">Ayudas</a><a href="/subvenciones/">Subvenciones</a><a href="/empleo/">Empleo</a><a href="/oposiciones/">Oposiciones</a><a href="/provincia/">Por provincia</a><a href="/privacidad">Privacidad</a><a href="mailto:hola@husmea.app">hola@husmea.app</a></nav>
+<p>Servicio independiente. No es una web oficial.</p>
+</div></footer>
+</body>
+</html>
