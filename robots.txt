@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /temarios/
+Disallow: /estudio/
+Disallow: /leyes/
 
 Sitemap: https://husmea.app/sitemap.xml
