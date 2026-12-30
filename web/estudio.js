@@ -69,8 +69,14 @@
   }
   function preguntas(md) {
     var t = secciones(md).test || '', m = t.match(/```(?:json)?\s*([\s\S]*?)```/), crudo = m ? m[1] : t.slice(t.indexOf('['), t.lastIndexOf(']') + 1);
+    var lista;
+    try { lista = JSON.parse(crudo); } catch (e) {
+      // por si el test llegó cortado: se aprovechan las preguntas completas
+      var k = crudo.lastIndexOf('},');
+      try { lista = k > -1 ? JSON.parse(crudo.slice(0, k + 1) + ']') : []; } catch (e2) { lista = []; }
+    }
     try {
-      return JSON.parse(crudo).filter(function (q) { return q && q.p && q.o && q.o.length >= 2 && typeof q.c === 'number' && q.c < q.o.length; });
+      return lista.filter(function (q) { return q && q.p && q.o && q.o.length >= 2 && typeof q.c === 'number' && q.c < q.o.length; });
     } catch (e) { return []; }
   }
 
