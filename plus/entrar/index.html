@@ -28,7 +28,7 @@
 (function () {
   var h = location.hash.slice(1), i = h.indexOf('~');
   var token = i > -1 ? h.slice(0, i) : h, vuelta = i > -1 ? decodeURIComponent(h.slice(i + 1)) : '/plus/';
-  if (!/^\/(plus|buscador)\/$|^\/oposiciones\/[a-z0-9-]+\/$/.test(vuelta)) vuelta = '/plus/';
+  if (!/^\/(plus|buscador)\/$|^\/oposiciones\/[a-z0-9-]+\/$|^\/estudio\/#[a-z0-9-]+(\/(\d+|simulacro|pdf))?$/.test(vuelta)) vuelta = '/plus/';
   history.replaceState(null, '', location.pathname);
   if (!token) { document.getElementById('t').textContent = 'Falta el enlace'; document.getElementById('p').textContent = 'Abre el botón del correo que te enviamos.'; document.getElementById('b').hidden = false; return; }
   window.HusmeaPlus.canjear(token).then(function (d) {

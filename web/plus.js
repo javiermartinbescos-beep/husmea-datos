@@ -55,49 +55,39 @@
   }
   function salir() { guardar(null); location.reload(); }
 
-  // ───────── Herramienta de progreso en las fichas de oposición ─────────
+  // ───────── En las fichas de oposición: acceso al aula de estudio ─────────
   function progresoClave(id) { return 'husmea:progreso:' + id; }
   function leerProgreso(id) { try { return JSON.parse(localStorage.getItem(progresoClave(id)) || '[]'); } catch (e) { return []; } }
 
   function montarFicha(caja) {
-    var id = caja.dataset.id, temas = Array.prototype.slice.call(document.querySelectorAll('.temario > li'));
-    var total = temas.length;
+    var id = caja.dataset.id, carpeta = caja.dataset.carpeta, temas = Array.prototype.slice.call(document.querySelectorAll('.temario > li'));
+    var total = temas.length, aula = '/estudio/#' + carpeta;
+    // cada tema del temario abre ese tema en el aula
+    temas.forEach(function (li) {
+      var i = li.dataset.i; if (i == null || !carpeta) return;
+      li.classList.add('tema-enlace'); li.setAttribute('role', 'link'); li.setAttribute('tabindex', '0');
+      function ir(ev) { if (ev.target.closest('a')) return; location.href = aula + '/' + i; }
+      li.addEventListener('click', ir);
+      li.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') ir(ev); });
+    });
+    if (!carpeta) return;
     estado().then(function (e) {
       if (!e.plus) {
         caja.innerHTML = '<div class="plus-in"><span class="chip chip-tipo">Husmea Plus</span>' +
-          '<h3>Prepárala con Husmea Plus</h3>' +
-          '<p>Marca los temas que llevas estudiados y mira tu avance, con el temario oficial de esta convocatoria' +
-          (total ? ' (' + total + ' temas)' : '') + ' siempre a mano. Pronto también: resumen de cada tema, tests de práctica y avisos de examen y listas de admitidos.</p>' +
-          '<div class="plus-acc"><a class="btn btn-coral" href="/plus/?desde=' + encodeURIComponent(location.pathname) + '">Ver Husmea Plus · desde 1,67 €/mes</a>' +
+          '<h3>Estudia esta oposición tema a tema</h3>' +
+          '<p>Cada tema del temario oficial' + (total ? ' (' + total + ')' : '') + ' desarrollado a partir de la ley vigente, con esquema, claves del examen, los artículos del BOE, test con explicaciones, simulacros, PDF y avisos de listas y fechas de examen.</p>' +
+          '<div class="plus-acc"><a class="btn btn-coral" href="' + aula + '/0">Ver el tema 1 gratis</a>' +
+          '<a class="plus-entrar" href="/plus/?desde=' + encodeURIComponent(location.pathname) + '">Husmea Plus · desde 1,67 €/mes</a>' +
           (e.conectado ? '' : '<a class="plus-entrar" href="/plus/?desde=' + encodeURIComponent(location.pathname) + '#entrar">Ya soy Plus: entrar</a>') + '</div></div>';
         return;
       }
-      var hechos = leerProgreso(id);
-      function pintar() {
-        var n = temas.filter(function (li, i) { return hechos.indexOf(i) > -1; }).length;
-        var pct = total ? Math.round(n * 100 / total) : 0;
-        caja.innerHTML = '<div class="plus-in plus-on"><span class="chip chip-tipo">Husmea Plus</span>' +
-          '<h3>Tu avance: ' + n + ' de ' + total + ' temas (' + pct + ' %)</h3>' +
-          '<div class="plus-barra"><i style="width:' + pct + '%"></i></div>' +
-          '<p>Toca cada tema del temario oficial para marcarlo como estudiado. Se guarda en este navegador.</p></div>';
-      }
-      temas.forEach(function (li, i) {
-        li.classList.add('tema-marcable');
-        if (hechos.indexOf(i) > -1) li.classList.add('hecho');
-        li.setAttribute('role', 'checkbox'); li.setAttribute('tabindex', '0');
-        li.setAttribute('aria-checked', hechos.indexOf(i) > -1 ? 'true' : 'false');
-        function alternar(ev) {
-          if (ev.target.closest('a')) return;
-          var k = hechos.indexOf(i);
-          if (k > -1) hechos.splice(k, 1); else hechos.push(i);
-          li.classList.toggle('hecho', k === -1); li.setAttribute('aria-checked', k === -1 ? 'true' : 'false');
-          try { localStorage.setItem(progresoClave(id), JSON.stringify(hechos)); } catch (e2) { /* sin espacio */ }
-          pintar();
-        }
-        li.addEventListener('click', alternar);
-        li.addEventListener('keydown', function (ev) { if (ev.key === ' ' || ev.key === 'Enter') { ev.preventDefault(); alternar(ev); } });
-      });
-      pintar();
+      var hechos = leerProgreso(id), n = hechos.filter(function (i) { return i < total; }).length, pct = total ? Math.round(n * 100 / total) : 0;
+      temas.forEach(function (li) { if (hechos.indexOf(+li.dataset.i) > -1) li.classList.add('hecho'); });
+      caja.innerHTML = '<div class="plus-in plus-on"><span class="chip chip-tipo">Husmea Plus</span>' +
+        '<h3>Tu avance: ' + n + ' de ' + total + ' temas (' + pct + ' %)</h3>' +
+        '<div class="plus-barra"><i style="width:' + pct + '%"></i></div>' +
+        '<p>Tema desarrollado, esquema, ley, test y PDF de cada tema, simulacros y avisos de esta oposición.</p>' +
+        '<div class="plus-acc"><a class="btn btn-coral" href="' + aula + '">Abrir el aula de estudio</a></div></div>';
     });
   }
 

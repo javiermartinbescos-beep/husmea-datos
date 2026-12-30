@@ -229,3 +229,6 @@ h2 { font-weight: 800; font-size: 21px; margin: 0 0 12px; }
 #pagar { width: 100%; margin: 6px 0 10px; }
 @media (max-width: 860px) { .plus-cols { grid-template-columns: 1fr; } .plus-cuenta { position: static; } }
 .temario li.tema-marcable .n { flex: 0 0 auto; white-space: nowrap; }
+.temario li.tema-enlace { cursor: pointer; border-radius: 10px; transition: background .15s; }
+.temario li.tema-enlace:hover { background: rgba(173,196,234,.07); }
+.temario li.tema-enlace.hecho .n::after { content: ' ✓'; color: #8FE3B0; background: none; border: 0; width: auto; height: auto; margin-left: 2px; }

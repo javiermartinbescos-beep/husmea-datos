@@ -29,13 +29,15 @@
 <div class="plus-que">
 <h2>Qué incluye</h2>
 <ul class="plus-lista">
-<li><b>Ya disponible · Tu avance en cada oposición.</b> Marca los temas del temario oficial que llevas estudiados y mira tu porcentaje, en cualquier convocatoria con temario.</li>
-<li><b>Ya disponible · El temario oficial ordenado</b>, con cada ley enlazada a su texto consolidado en el BOE.</li>
-<li><b>Muy pronto · Resumen de cada tema</b>, hecho a partir de la ley que cita.</li>
-<li><b>Muy pronto · Tests de práctica</b> por tema y simulacros.</li>
-<li><b>Muy pronto · Avisos de las oposiciones que sigues:</b> listas de admitidos, fechas de examen y notas, en cuanto salen en el boletín.</li>
+<li><b>Cada tema del temario oficial, desarrollado.</b> Explicado como en un buen manual y redactado a partir de los artículos vigentes de la ley que cita, en cualquier oposición con temario.</li>
+<li><b>Esquema y claves del examen</b> de cada tema: lo que más se pregunta, plazos, cifras y las trampas típicas de los tests.</li>
+<li><b>La ley de verdad:</b> los artículos del BOE que corresponden a cada tema, en texto consolidado vigente.</li>
+<li><b>Tests con explicaciones</b> en cada tema y <b>simulacros de examen</b> que mezclan los temas, con tu nota guardada.</li>
+<li><b>Temario en PDF:</b> descarga un tema o el temario completo para imprimir o estudiar sin conexión.</li>
+<li><b>Tu avance:</b> temas estudiados, notas de los tests y lo que te queda, en cada oposición.</li>
+<li><b>Avisos de las oposiciones que sigues:</b> listas de admitidos, fechas de examen y notas, en cuanto salen en el boletín.</li>
 </ul>
-<p class="priv">Mientras sumamos funciones, el precio no cambia para quien ya está suscrito. Cancela cuando quieras desde tu cuenta, en dos clics.</p>
+<p class="priv">¿Quieres verlo antes? En cualquier oposición con temario, el tema 1 es gratis. Cancela cuando quieras desde tu cuenta, en dos clics.</p>
 </div>
 
 <div class="plus-cuenta" id="cuenta">
@@ -51,12 +53,17 @@
 (function () {
   var P = window.HusmeaPlus, caja = document.getElementById('caja-cuenta'), plan = 'anual';
   var q = new URLSearchParams(location.search);
+  var RE_VUELTA = /^\/oposiciones\/[a-z0-9-]+\/$|^\/estudio\/#[a-z0-9-]+(\/(\d+|simulacro|pdf))?$/;
+  var desde = q.get('desde') && RE_VUELTA.test(q.get('desde')) ? q.get('desde') : null;
+  try { if (desde) localStorage.setItem('husmea:desde', desde); } catch (e) {}
+  var volver = desde; try { volver = volver || localStorage.getItem('husmea:desde'); } catch (e) {}
+  if (volver && !RE_VUELTA.test(volver)) volver = null;
   var botones = document.querySelectorAll('.precio');
   function marcar() { Array.prototype.forEach.call(botones, function (b) { b.classList.toggle('on', b.dataset.plan === plan); }); }
   Array.prototype.forEach.call(botones, function (b) { b.addEventListener('click', function () { plan = b.dataset.plan; marcar(); pintar(); }); });
   marcar();
   var aviso = document.getElementById('aviso-pago');
-  if (q.get('bienvenida')) { aviso.hidden = false; aviso.className = 'plus-aviso ok'; aviso.innerHTML = '🎉 <b>¡Bienvenido a Husmea Plus!</b> Tu suscripción está activa. Entra en cualquier oposición con temario para empezar a marcar tu avance.'; }
+  if (q.get('bienvenida')) { aviso.hidden = false; aviso.className = 'plus-aviso ok'; aviso.innerHTML = '🎉 <b>¡Bienvenido a Husmea Plus!</b> Tu suscripción está activa.' + (volver ? ' <a href="' + volver + '">Volver a tu aula de estudio →</a>' : ' Entra en cualquier oposición con temario y abre su aula de estudio.'); }
   if (q.get('cancelado')) { aviso.hidden = false; aviso.className = 'plus-aviso'; aviso.innerHTML = 'No se ha hecho ningún cargo. Puedes suscribirte cuando quieras.'; }
   fetch('https://avisos.husmea.app/').then(function (r) { return r.json(); }).then(function (d) {
     if (d.plus === 'pruebas') { var p = document.createElement('p'); p.className = 'plus-aviso'; p.innerHTML = '🧪 <b>Pagos en modo de prueba.</b> No se cobra dinero real: usa la tarjeta 4242 4242 4242 4242, cualquier fecha futura y cualquier CVC.'; document.querySelector('.plus-hero').appendChild(p); }
@@ -75,7 +82,7 @@
         ev.preventDefault();
         var c = this.correo.value.trim(); if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(c)) { error('Revisa el correo.'); return; }
         var b = this.querySelector('button'); b.disabled = true;
-        P.pedirEnlace(c, q.get('desde') && /^\/oposiciones\/[a-z0-9-]+\/$/.test(q.get('desde')) ? q.get('desde') : '/plus/').then(function (d) {
+        P.pedirEnlace(c, desde || '/plus/').then(function (d) {
           if (!d.ok) throw new Error(d.error || 'No hemos podido enviarte el enlace.');
           caja.innerHTML = '<div class="av-hecho"><b>📬 Revisa tu correo</b><p>Te hemos enviado un enlace a <b>' + P.esc(c) + '</b> para entrar. Caduca en una hora. Si no lo ves, mira en spam o promociones.</p></div>';
         }).catch(function (e) { b.disabled = false; error(e.message); });
@@ -92,7 +99,8 @@
       caja.innerHTML = '<p class="plus-yo">Has entrado como <b>' + P.esc(est.correo) + '</b> · <a href="#" id="salir">Salir</a></p>' +
         '<div class="plus-activo"><b>✓ Husmea Plus activo</b><p>Plan ' + (est.plan || '') + (est.hasta ? (est.cancela ? ' · termina el ' : ' · se renueva el ') + new Date(est.hasta + 'T12:00:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' }) : '') + '</p></div>' +
         '<button type="button" class="btn btn-borde" id="gestionar">Gestionar o cancelar la suscripción</button><span class="av-msg" role="status" aria-live="polite"></span>' +
-        '<p class="priv">Desde ahí puedes cambiar la tarjeta, descargar tus facturas o cancelar.</p>';
+        '<p class="priv">Desde ahí puedes cambiar la tarjeta, descargar tus facturas o cancelar.</p>' +
+        (volver ? '<a class="btn btn-coral" href="' + volver + '" style="margin-top:10px">Ir a tu aula de estudio</a>' : '');
       caja.querySelector('#gestionar').addEventListener('click', function () { this.disabled = true; var b = this; P.portal().catch(function (e) { b.disabled = false; error(e.message); }); });
       document.querySelector('.plus-precios').hidden = true;
     }
