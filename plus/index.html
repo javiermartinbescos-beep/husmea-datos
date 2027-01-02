@@ -10,6 +10,7 @@
 <link rel="icon" type="image/svg+xml" href="/web/icono.svg">
 <link rel="stylesheet" href="/web/fichas.css">
 <script src="/web/plus.js"></script>
+<script defer src="/web/contador.js"></script>
 </head>
 <body>
 <header class="cab"><div class="cab-in">
@@ -37,7 +38,7 @@
 <li><b>Tu avance:</b> temas estudiados, notas de los tests y lo que te queda, en cada oposición.</li>
 <li><b>Avisos de las oposiciones que sigues:</b> listas de admitidos, fechas de examen y notas, en cuanto salen en el boletín.</li>
 </ul>
-<p class="priv">¿Quieres verlo antes? En cualquier oposición con temario, el tema 1 es gratis. Cancela cuando quieras desde tu cuenta, en dos clics.</p>
+<p class="priv">¿Quieres verlo antes? En cualquier oposición con temario, el tema 1 es gratis. Cancela cuando quieras desde tu cuenta, en dos clics, y si no te convence tienes 14 días para pedir que te devolvamos el dinero. <a href="/condiciones-plus">Condiciones</a>.</p>
 </div>
 
 <div class="plus-cuenta" id="cuenta">
@@ -93,7 +94,7 @@
       caja.innerHTML = '<p class="plus-yo">Has entrado como <b>' + P.esc(est.correo) + '</b> · <a href="#" id="salir">Salir</a></p>' +
         '<button type="button" class="btn btn-coral btn-grande" id="pagar">Suscribirme por ' + precio + '</button>' +
         '<span class="av-msg" role="status" aria-live="polite"></span>' +
-        '<p class="priv">El pago lo hace Stripe en su página segura: tus datos de tarjeta nunca pasan por Husmea. Se renueva solo y puedes cancelar cuando quieras.</p>';
+        '<p class="priv">El pago lo hace Stripe en su página segura: tus datos de tarjeta nunca pasan por Husmea. Se renueva solo y puedes cancelar cuando quieras. Al suscribirte aceptas las <a href="/condiciones-plus">condiciones de Husmea Plus</a>; tienes 14 días para pedir la devolución íntegra.</p>';
       caja.querySelector('#pagar').addEventListener('click', function () { this.disabled = true; var b = this; P.pagar(plan).catch(function (e) { b.disabled = false; error(e.message); }); });
     } else {
       caja.innerHTML = '<p class="plus-yo">Has entrado como <b>' + P.esc(est.correo) + '</b> · <a href="#" id="salir">Salir</a></p>' +
@@ -112,7 +113,7 @@
 </main>
 <footer class="pie"><div class="pie-in">
 <a href="/"><img src="/web/logo-oscuro.svg" alt="husmea" width="110" height="27"></a>
-<nav><a href="/ayudas/">Ayudas</a><a href="/subvenciones/">Subvenciones</a><a href="/empleo/">Empleo</a><a href="/oposiciones/">Oposiciones</a><a href="/provincia/">Por provincia</a><a href="/privacidad">Privacidad</a><a href="mailto:hola@husmea.app">hola@husmea.app</a></nav>
+<nav><a href="/ayudas/">Ayudas</a><a href="/subvenciones/">Subvenciones</a><a href="/empleo/">Empleo</a><a href="/oposiciones/">Oposiciones</a><a href="/provincia/">Por provincia</a><a href="/privacidad">Privacidad</a><a href="/aviso-legal">Aviso legal</a><a href="/condiciones-plus">Condiciones de Plus</a><a href="mailto:hola@husmea.app">hola@husmea.app</a></nav>
 <p>Servicio independiente. No es una web oficial.</p>
 </div></footer>
 </body>
